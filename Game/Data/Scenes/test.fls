@@ -1,0 +1,40 @@
+{
+  "active": 1,
+  "list": [
+    {
+      "archetype": "Background",
+      "name": "Background"
+    },
+    {
+      "archetype": "Player",
+      "name": "PlayerParent",
+      "components": [
+        {
+          "type": "Children",
+          "children": [
+            {
+              "archetype": "PlayerLowerBody",
+              "name": "PlayerLowerBody"
+            },
+            {
+              "archetype": "PlayerUpperBody",
+              "name": "PlayerUpperBody"
+            },
+            {
+              "archetype": "Camera",
+              "name": "PlayerCamera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "archetype": "Enemy",
+      "name": "Enemy1"
+    },
+    {
+      "archetype": "Block",
+      "name":  "WallSeg"
+    }
+  ]
+}

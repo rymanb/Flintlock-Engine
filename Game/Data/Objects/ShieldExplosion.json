@@ -1,0 +1,45 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": 0.0,
+      "PosY": 0.0,
+      "ScaleX": 375.0,
+      "ScaleY": 375.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "prx_fx_ss_PlayerSheildBreak",
+      "Cols": 3,
+      "Rows": 3
+    },
+    {
+      "type": "Animation"
+    },
+    {
+      "type": "BehaviourRadialForce",
+      "Curr": -1,
+      "Next": 0,
+      "MaxRange": 375,
+      "Magnitude": 250,
+      "Radius": 0,
+      "Time": 0.7,
+      "Frame": 9,
+      "Rate": 2.5
+    },
+    {
+      "type": "ColliderHurt",
+      "cType": 4,
+      "cRidgidBody": 1
+    },
+    {
+      "type": "Tag",
+      "Tag": "Shield Explosion"
+    }
+  ]
+}
+
+    

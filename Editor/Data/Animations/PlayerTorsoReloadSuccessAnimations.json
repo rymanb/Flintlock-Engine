@@ -1,0 +1,133 @@
+{
+  "SpriteSheet": "PlayerReloadSuccess",
+  "Animation": [
+    {
+      "Name": "ReloadSuccess_0",
+      "StartingFrame": 0,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_1",
+      "StartingFrame": 15,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_2",
+      "StartingFrame": 30,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_3",
+      "StartingFrame": 45,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_4",
+      "StartingFrame": 60,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_5",
+      "StartingFrame": 75,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_6",
+      "StartingFrame": 90,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_7",
+      "StartingFrame": 105,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_8",
+      "StartingFrame": 120,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_9",
+      "StartingFrame": 135,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_10",
+      "StartingFrame": 150,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_11",
+      "StartingFrame": 165,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_12",
+      "StartingFrame": 180,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_13",
+      "StartingFrame": 195,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_14",
+      "StartingFrame": 210,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadSuccess_15",
+      "StartingFrame": 225,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+//******************************************************************************//
+// Include		  																//
+//******************************************************************************//
+#include "stdafx.h"
+#include "Scene.h"
+#include "Entity.h"
+#include "EntityFactory.h"
+#include "rapidjson/prettywriter.h"
+#include <cstdio>
+#include <filesystem>
+
+#include "Sprite.h"
+
+#include "BehaviorPlayer.h"
+#include "BehaviourBackgroundAudio.h"
+#include "Physics.h"
+#include "Script.h"
+#include "Animation.h"
+#include <thread>
+#include <algorithm>
+#include <chrono>
+#include <execution>
+#include <mutex>
+#include<omp.h>
+#include <thread>
+
+
+//******************************************************************************//
+// Public variables																//
+//******************************************************************************//
+
+<<<<<<< HEAD
+inline Scene::Scene() : name()
+{
+	mInternalECS = new ECS;
+	mInternalECS->mParentScene = this;
+	mArchetypeECS = new ECSArchetype;
+	mArchetypeECS->SetParent(this);
+}
+
+inline Scene::~Scene()
+=======
+Scene::~Scene()
+>>>>>>> development
+{
+	for (auto ent : mInternalECS->mComponentManagers)
+	{
+		delete ent;
+	}
+<<<<<<< HEAD
+
+	delete mInternalECS;
+	delete mArchetypeECS;
+}
+
+inline void Scene::AddName(const std::string& sceneN)
+{
+	name = sceneN;
+}
+
+inline std::string Scene::GetName()
+{
+	return name;
+}
+
+inline ECS* Scene::GetECS()
+{
+	return mInternalECS;
+}
+
+inline ECSArchetype* Scene::GetArchetypeECS()
+{
+	return mArchetypeECS;
+=======
+	FLEngine::Instance().Get<FLCameraController>()->Shutdown();
+>>>>>>> development
+}
+
+int Scene::SceneSerialize(bool temp)
+{
+	std::string fileP;
+	if (!temp)
+	{
+		fileP = std::string("./Data/Scenes/") + name + std::string(".fls");
+	}
+	else
+	{
+		fileP = std::string("./Data/Scenes/temp") + name + std::string(".fls");
+	}
+
+	Stream file;
+	file.OpenTruc(fileP);
+
+	rapidjson::StringBuffer sb;
+	rapidjson::PrettyWriter<rapidjson::StringBuffer> writer(sb);
+
+	writer.StartObject();
+
+	writer.Key("active");
+	writer.Int(active);
+
+	writer.Key("list");
+	writer.StartArray();
+
+
+	std::unordered_map< EntityID, EntityComponents> ids = mInternalECS->mEntityManager.ID();
+
+	for (auto id : ids)
+	{
+
+		writer.StartObject();
+		writer.Key("name");
+		writer.String(mInternalECS->mEntityManager.Names(id.first).c_str());
+
+
+
+		writer.Key("components");
+		writer.StartArray();
+
+		EntityComponents components = id.second;
+		for (auto component : components)
+		{
+			if (component == "Transform")
+			{
+				Transform& trans = mInternalECS->GetComponentFrommanager<Transform>(id.first);
+
+				writer.StartObject();
+				writer.Key("type");
+				writer.String(trans.TypeName().c_str());
+
+				writer.Key("PosX");
+				writer.Double(trans.Translation()._x);
+				writer.Key("PosY");
+				writer.Double(trans.Translation()._y);
+
+				writer.Key("ScaleX");
+				writer.Double(trans.Scale()._x);
+				writer.Key("ScaleY");
+				writer.Double(trans.Scale()._y);
+
+				writer.Key("Rotation");
+				writer.Double(trans.Rotation());
+
+
+
+				writer.EndObject();
+			}
+			else if (component == "Physics")
+			{
+				Physics& phys = mInternalECS->GetComponentFrommanager<Physics>(id.first);
+
+				writer.StartObject();
+				writer.Key("type");
+				writer.String(phys.TypeName().c_str());
+
+				writer.EndObject();
+			}
+			else if (component == "Sprite")
+			{
+				Sprite& sprite = mInternalECS->GetComponentFrommanager<Sprite>(id.first);
+				writer.StartObject();
+				writer.Key("type");
+				writer.String(sprite.TypeName().c_str());
+
+				writer.Key("Alpha");
+				writer.Double(sprite.Alpha());
+
+				writer.Key("Frame Index");
+				writer.Int(sprite.FrameIndex());
+
+				writer.Key("Texture");
+				std::filesystem::path path = std::filesystem::path(sprite.GetSpriteSource()->GetTexture()->GetPath());
+				std::string base = path.filename().replace_extension().string();
+				writer.String(base.c_str());
+
+				writer.Key("Cols");
+				writer.Int(sprite.GetSpriteSource()->GetCols());
+
+				writer.Key("Rows");
+				writer.Int(sprite.GetSpriteSource()->GetRows());
+				writer.EndObject();
+			}
+			else if (component == "Script")
+			{
+				Script& script = mInternalECS->GetComponentFrommanager<Script>(id.first);
+				writer.StartObject();
+				writer.Key("type");
+				writer.String(script.TypeName().c_str());
+
+				writer.Key("name");
+				writer.String(script.fileName().c_str());
+
+				writer.EndObject();
+			}
+
+		}
+
+			
+
+		writer.EndArray();
+
+		writer.EndObject();
+		
+	}
+
+	writer.EndArray();
+
+	writer.EndObject();
+
+	file.WriteToken(sb.GetString());
+
+	file.Close();
+
+	return 0;
+
+}
+
+int Scene::SceneDeserialize(const std::string& path, bool temp)
+{
+
+	name = path;
+
+	// Create path to file
+	std::string fileP;
+	if (!temp)
+	{
+		fileP = std::string("./Data/Scenes/") + name + std::string(".fls");
+	}
+	else
+	{
+		fileP = std::string("./Data/Scenes/temp") + name + std::string(".fls");
+	}
+
+	// Open file
+	Stream file;
+	file.Open(fileP);
+
+	// Open it as a Json document
+	rapidjson::Document doc;
+	rapidjson::IStreamWrapper is(*file.File());
+
+	// Parse it into Document
+	doc.ParseStream(is);
+
+	// Make sure file is open
+	if (file.File()->is_open())
+	{
+		// And no parse errors
+		if (!doc.HasParseError())
+		{
+			active = doc["active"].GetInt(); // Is the scene active
+
+			rapidjson::Value& list = doc["list"];  // Object array
+
+			// Make sure it read an array
+			if (list.IsArray())
+			{
+				// multi thread objects
+				const auto processor_count = std::thread::hardware_concurrency();
+				//#pragma omp parallel num_threads (1)
+				{
+
+					int size = list.Size();
+					// read each object
+					//#pragma omp for schedule(static)
+					for (int i = 0; i < size; i++)
+					{
+						ReadObject(list[i], mInternalECS, mArchetypeECS);
+					}
+
+					//#pragma omp barrier 
+				}
+			}
+
+			file.Close();
+		}
+		else
+		{
+			//scene json parse error
+			file.Close();
+			assert(false);
+		}
+		file.Close();
+		if (temp)
+		{
+			remove(fileP.c_str());
+		}
+	}
+
+	//SceneSerialize();
+	FLEngine::Instance().Get<FLCameraController>()->InitCameras();
+	return 1;
+}
+
+EntityID Scene::ReadObject(rapidjson::Value& list, ECS* mInternalECS, ECSArchetype* mArchetypeECS)
+{
+
+	// Read it into object using template
+	std::string name;
+	if (list.HasMember("name"))
+	{
+		rapidjson::GenericMemberIterator itr = list.FindMember("name");
+		rapidjson::Value& v = itr->value;
+		name = v.GetString();
+	}
+
+
+	Entity newObj = CreateEntity(mInternalECS, name);
+
+	std::string archetype;
+	if (list.HasMember("archetype"))
+	{
+		rapidjson::GenericMemberIterator itr = list.FindMember("archetype");
+		rapidjson::Value& v = itr->value;
+		archetype = v.GetString();
+		newObj.Read(mInternalECS, mArchetypeECS, archetype);
+	}
+	if (list.HasMember("components"))
+	{
+		rapidjson::Value& components = list["components"];
+		mInternalECS->Read(&newObj, components);
+	}
+	return newObj.ID();
+}
+//******************************************************************************//
+// Private Functions		  													//
+//******************************************************************************//
+
+
+
+//******************************************************************************//
+// Public Functions		  														//
+//******************************************************************************//

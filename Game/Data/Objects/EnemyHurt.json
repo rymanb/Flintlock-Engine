@@ -1,0 +1,29 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": -50.0,
+      "PosY": 0.0,
+      "ScaleX": 125.0,
+      "ScaleY": 125.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Collider",
+      "cType": 2,
+      "cRidgidBody": 1,
+      "Width": 25,
+      "Height": 70,
+      "OffsetX": 0,
+      "OffsetY": 25
+    },
+    {
+      "type": "Script",
+      "name": "EnemyHurt"
+    },
+    {
+      "type": "Tag",
+      "Tag": "Enemy Hurt"
+    }
+  ]
+}

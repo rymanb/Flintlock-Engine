@@ -1,0 +1,171 @@
+{
+    "list": [
+        {
+            "name": "Button",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -831.0,
+                    "PosY": -480.0,
+                    "ScaleX": 500.0,
+                    "ScaleY": 500.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": -1,
+                    "Active": true,
+                    "cType": 2,
+                    "Width": 500.0,
+                    "Height": 500.0,
+                    "OffsetX": 0.0,
+                    "OffsetY": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "Setting_Small_Menu_Button",
+                    "Cols": 3,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 0,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "Animation"
+                },
+                {
+                    "type": "Button",
+                    "OnHover": "ToHoverFrame, Grow",
+                    "OnHold": "ToDownFrame",
+                    "OnRelease": "GoToMainMenu"
+                }
+            ]
+        },
+        {
+            "name": "Cursor",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -1048.1861572265625,
+                    "PosY": -303.75,
+                    "ScaleX": 75.0,
+                    "ScaleY": 75.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "prx_ui_ss_Reticles1024PURPLE",
+                    "Cols": 4,
+                    "Rows": 1,
+                    "Transparent": true,
+                    "DrawOrder": 2,
+                    "UILayer": 6,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": 1,
+                    "Active": true,
+                    "cType": 1,
+                    "Width": 5.0,
+                    "Height": 5.0,
+                    "OffsetX": 0.0,
+                    "OffsetY": 0.0
+                },
+                {
+                    "type": "Animation"
+                },
+                {
+                    "type": "Animator",
+                    "filename": []
+                },
+                {
+                    "type": "BehaviourCursor",
+                    "Curr": -1,
+                    "Next": 0
+                },
+                {
+                    "type": "Tag",
+                    "Tag": "Cursor",
+                    "SecondaryTags": {}
+                }
+            ]
+        },
+        {
+            "name": "Text",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -803.0,
+                    "PosY": -483.0,
+                    "ScaleX": 63.75,
+                    "ScaleY": 63.75,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "Font_Sheet",
+                    "Cols": 16,
+                    "Rows": 6,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 0,
+                    "TintColorR": 1.0,
+                    "TintColorG": 1.0,
+                    "TintColorB": 1.0,
+                    "TintColorA": 1.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0,
+                    "Text": "back"
+                },
+                {
+                    "type": "Button",
+                    "OnHover": "GrowText",
+                    "OnHold": "ShrinkText"
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": -1,
+                    "Active": true,
+                    "cType": 2,
+                    "Width": 500.0,
+                    "Height": 500.0,
+                    "OffsetX": 0.0,
+                    "OffsetY": 0.0
+                }
+            ]
+        }
+    ]
+}

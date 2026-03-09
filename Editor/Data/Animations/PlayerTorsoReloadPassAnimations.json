@@ -1,0 +1,133 @@
+{
+  "SpriteSheet": "PlayerReloadPass",
+  "Animation": [
+    {
+      "Name": "ReloadPass_0",
+      "StartingFrame": 0,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_1",
+      "StartingFrame": 15,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_2",
+      "StartingFrame": 30,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_3",
+      "StartingFrame": 45,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_4",
+      "StartingFrame": 60,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_5",
+      "StartingFrame": 75,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_6",
+      "StartingFrame": 90,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_7",
+      "StartingFrame": 105,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_8",
+      "StartingFrame": 120,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_9",
+      "StartingFrame": 135,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_10",
+      "StartingFrame": 150,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_11",
+      "StartingFrame": 165,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_12",
+      "StartingFrame": 180,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_13",
+      "StartingFrame": 195,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_14",
+      "StartingFrame": 210,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadPass_15",
+      "StartingFrame": 225,
+      "FrameCount": 15,
+      "Duration": 1,
+      "Reverse": false,
+      "Loop": false
+    }
+  ]
+}

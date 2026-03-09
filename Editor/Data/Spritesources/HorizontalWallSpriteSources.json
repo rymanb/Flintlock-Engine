@@ -1,0 +1,27 @@
+{
+    "Entry": "PowerOn",
+    "SpriteSource": [
+      {
+        "Name": "PowerOn",
+        "Texture": "Lazerdoor_Horizontal_Entrerence",
+        "Cols": 2,
+        "Rows": 3,
+        "Transparent": true
+      },
+      {
+        "Name": "Idle",
+        "Texture": "Lazerdoor_Horizontal_On",
+        "Cols": 3,
+        "Rows": 4,
+        "Transparent": true
+      },
+      {
+        "Name": "PowerOff",
+        "Texture": "Lazerdoor_Horizontal_Entrerence",
+        "Cols": 2,
+        "Rows": 3,
+        "Transparent": true
+      }
+    ]
+}
+  

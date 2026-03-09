@@ -1,0 +1,76 @@
+{
+    "active": 0,
+    "list": [
+        {
+            "name": "Tutorial",
+            "archetype": "Tutorial",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -379.71240234375,
+                    "PosY": -1250.8177490234375,
+                    "ScaleX": 500.0,
+                    "ScaleY": 500.0,
+                    "Rotation": 0.0
+                }
+            ]
+        },
+        {
+            "name": "PlayerParent",
+            "archetype": "Player",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -410.2308044433594,
+                    "PosY": -1728.728759765625,
+                    "ScaleX": 100.0,
+                    "ScaleY": 100.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Children",
+                    "children": [
+                        {
+                            "archetype": "PlayerLowerBody",
+                            "name": "PlayerLowerBody",
+                            "components": [
+                                {
+                                    "type": "Transform",
+                                    "PosX": -410.2308044433594,
+                                    "PosY": -1728.728759765625,
+                                    "ScaleX": 150.0,
+                                    "ScaleY": 150.0,
+                                    "Rotation": 0.0
+                                }
+                            ]
+                        },
+                        {
+                            "archetype": "Camera",
+                            "name": "Camera",
+                            "components": [
+                                {
+                                    "type": "CameraHandler"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "BGM",
+            "components": [
+                {
+                    "type": "BehaviourBackgroundAudio",
+                    "Curr": -1,
+                    "Next": 0,
+                    "EventName": "PLAY_AMBIENCE"
+                },
+                {
+                    "type": "Audio",
+                    "Name": "LevelMusic"
+                }
+            ]
+        }
+    ]
+}

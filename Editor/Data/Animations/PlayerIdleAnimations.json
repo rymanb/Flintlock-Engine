@@ -1,0 +1,133 @@
+{
+  "SpriteSheet": "PlayerIdle",
+  "Animation": [
+    {
+      "Name": "PlayerIdle_0",
+      "StartingFrame": 0,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_1",
+      "StartingFrame": 1,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_2",
+      "StartingFrame": 2,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_3",
+      "StartingFrame": 3,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_4",
+      "StartingFrame": 4,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_5",
+      "StartingFrame": 5,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_6",
+      "StartingFrame": 6,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_7",
+      "StartingFrame": 7,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_8",
+      "StartingFrame": 8,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_9",
+      "StartingFrame": 9,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_10",
+      "StartingFrame": 10,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_11",
+      "StartingFrame": 11,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_12",
+      "StartingFrame": 12,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_13",
+      "StartingFrame": 13,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_14",
+      "StartingFrame": 14,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_15",
+      "StartingFrame": 15,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    }
+  ]
+}

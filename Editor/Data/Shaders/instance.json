@@ -1,0 +1,5 @@
+{
+  "name": "instance",
+  "vertex": "instanceV",
+  "fragment": "instanceF"
+}

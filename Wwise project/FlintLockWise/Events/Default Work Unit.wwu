@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{77E7D899-9FF1-40A8-BD93-0BB998C72C69}" SchemaVersion="103">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{77E7D899-9FF1-40A8-BD93-0BB998C72C69}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="State_Switch_Test" ID="{A54A9864-5302-4589-AA7A-E5C468655269}">
+					<ChildrenList>
+						<Action Name="" ID="{454DE2C4-503A-4035-BC44-4BF8237CD3B8}" ShortID="674302675">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="41"/>
+							</PropertyList>
+							<ReferenceList/>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Folder Name="BGM" ID="{53872800-F7A4-46C5-BE97-332D2FB03C56}" ShortID="1012189920">
+					<ChildrenList>
+						<Event Name="BGM_Set_Switch_Bright" ID="{9D7A9EA4-A264-42E3-8DB3-4DD20F45F69B}">
+							<ChildrenList>
+								<Action Name="" ID="{B3793CFF-30A1-4E55-84C1-009698485139}" ShortID="524521546">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="23"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="bright" ID="{865477BF-C50B-48AB-A146-7F003A74CDA2}" WorkUnitID="{6C647BBE-3E71-4F46-914B-823F42BFFABA}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BGM_Volume_Set" ID="{525FE9D4-29C5-4B67-8C0E-7CA7685FA245}">
+							<ChildrenList>
+								<Action Name="" ID="{76443E56-80D4-4FCD-8D1C-0E50008F9455}" ShortID="612581206">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="38"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BGM_Volume" ID="{6794305F-D0FB-4362-938C-D046A89095E4}" WorkUnitID="{46F50534-6878-4C48-8EB0-A625AD2FB640}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{9B0D07B3-7B6C-4DD5-B815-2DC587FA4353}" ShortID="546570300">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="12"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BGM_Test_Normal" ID="{9A3EFC6C-DE29-4115-8959-7A4BB9BEB6C7}" WorkUnitID="{99452F45-12C1-40D4-B92D-EC4A69481632}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BGM_Set_Switch_Spooky" ID="{B1446F4A-8EDD-4A77-A98B-B435886AFB18}">
+							<ChildrenList>
+								<Action Name="" ID="{8A98B7F9-9941-4628-8C44-C1DAF5FC44A0}" ShortID="717405027">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="23"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Spooky" ID="{AAC010C5-CF42-457F-9BE6-AB0B8A1AB208}" WorkUnitID="{6C647BBE-3E71-4F46-914B-823F42BFFABA}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BGM_Set_Switch_Normal" ID="{073E0309-A845-429B-A2FD-C6715F6A87E5}">
+							<ChildrenList>
+								<Action Name="" ID="{AB32CCB0-0716-47EF-A0C9-5572531B3007}" ShortID="413852989">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="23"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Normal" ID="{7074B15B-6DC7-4783-A3A8-0DF5291E0CDF}" WorkUnitID="{6C647BBE-3E71-4F46-914B-823F42BFFABA}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BGM_Switch_Play" ID="{EFD4BBA1-DCE9-4444-8B4D-C716D2A7F1BD}">
+							<ChildrenList>
+								<Action Name="" ID="{0DF3F1C7-A086-40F2-A6D5-6EAC81F90F20}" ShortID="309420286">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BGM_Test_Switches" ID="{367AC6B2-DC6E-4C5D-9164-8C8CBBFADD3D}" WorkUnitID="{99452F45-12C1-40D4-B92D-EC4A69481632}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BGM_State_Play" ID="{BF9458EC-6A79-43FF-AA0E-E06E1A21D79D}">
+							<ChildrenList>
+								<Action Name="" ID="{8D8CA326-15A3-4FC0-98A0-8643BCCEBEA7}" ShortID="472040808">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BGM_Test_Normal" ID="{9A3EFC6C-DE29-4115-8959-7A4BB9BEB6C7}" WorkUnitID="{99452F45-12C1-40D4-B92D-EC4A69481632}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Reset_Voice_Volume_BGM_Test" ID="{F64382A1-F214-4C89-BDC2-9F8AACC5A9F3}">
+							<ChildrenList>
+								<Action Name="" ID="{987E960F-741C-4049-8921-5C93B1E8A14E}" ShortID="459318389">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="12"/>
+										<Property Name="FadeInCurve" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BGM_Test" ID="{7F22468D-CF32-4396-8952-27BE38F01EA8}" WorkUnitID="{3345B537-9F45-4A2F-8BA0-328D5E3A3D37}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Increase_Voice_Volume_BGM_Test" ID="{8DB2E941-2096-4D6E-9B60-08298B0AB7EE}">
+							<ChildrenList>
+								<Action Name="" ID="{9C579870-C7C9-4A84-9069-B6E88852DB92}" ShortID="126758404">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="12"/>
+										<Property Name="FadeInCurve" Type="int16" Value="1"/>
+										<Property Name="Volume" Type="Real64" Value="11"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BGM_Test" ID="{7F22468D-CF32-4396-8952-27BE38F01EA8}" WorkUnitID="{3345B537-9F45-4A2F-8BA0-328D5E3A3D37}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_IntroTrack" ID="{96CCCC9F-59C2-427C-B1E1-60EF7226672E}">
+							<ChildrenList>
+								<Action Name="" ID="{5EDDDBE1-3803-4BB7-8FC9-6EBD0EC373DD}" ShortID="748812548">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BGM_Test" ID="{7F22468D-CF32-4396-8952-27BE38F01EA8}" WorkUnitID="{3345B537-9F45-4A2F-8BA0-328D5E3A3D37}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BGM_Main_Game_Play" ID="{5A27E95C-069A-4E8F-B648-8B790A885380}">
+							<ChildrenList>
+								<Action Name="" ID="{434BC118-F7FD-42FA-B9B2-EB8D4B865AB2}" ShortID="776066077">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BGM_Main" ID="{BF120C03-33E3-476A-A0A1-C64010DBCF23}" WorkUnitID="{99452F45-12C1-40D4-B92D-EC4A69481632}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BGM_Boss_Play" ID="{669326D8-3FDA-4566-A959-A9CDDE01AE29}">
+							<ChildrenList>
+								<Action Name="" ID="{72DC82CB-AA8B-4D21-A640-E6092D298BBD}" ShortID="653491072">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BGM_Boss" ID="{3FE122C3-E258-47A4-8976-D3D7F8B91C73}" WorkUnitID="{99452F45-12C1-40D4-B92D-EC4A69481632}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Player" ID="{1CE76EDD-EE17-47AE-A210-687928E001BA}" ShortID="928588870">
+					<ChildrenList>
+						<Event Name="Player_Foot" ID="{E3C1840D-520E-4884-B05A-2A8ADFF5CC45}">
+							<ChildrenList>
+								<Action Name="" ID="{EC8EFA8B-A17E-4641-9025-CBD476FF6E3B}" ShortID="710486392">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Player_Footsteps" ID="{3BA9B2C0-97E2-4AA6-B886-EFB9FF4BBC77}" WorkUnitID="{99452F45-12C1-40D4-B92D-EC4A69481632}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Stop_IntroTrack" ID="{B3B81B2C-37CA-4A62-82FF-AED1612F5A5D}">
+							<ChildrenList>
+								<Action Name="" ID="{16EDA04C-3397-49CB-A2A4-9BD9FA4BCC4B}" ShortID="90117007">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="BGM_Test_Normal" ID="{9A3EFC6C-DE29-4115-8959-7A4BB9BEB6C7}" WorkUnitID="{99452F45-12C1-40D4-B92D-EC4A69481632}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Stop_All" ID="{2AD6EFE9-7B04-46EE-B464-5F7C3C9B5160}">
+							<ChildrenList>
+								<Action Name="" ID="{71246088-DB65-46C7-A0B3-2BDDC8AD66C0}" ShortID="92325593">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="3"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Environment" ID="{1281D4D1-D354-4970-B806-EB0686CA6611}" ShortID="252933634">
+					<ChildrenList>
+						<Event Name="Play_Ambience" ID="{FD3AED44-04A5-4685-A635-EB187B9D1D2E}">
+							<ChildrenList>
+								<Action Name="" ID="{141A9E61-24D0-4C49-BE50-B6071AC888BB}" ShortID="497573944">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="WorldAmbience_prev1" ID="{C456CA54-F676-4629-9C07-0C50A3247561}" WorkUnitID="{99452F45-12C1-40D4-B92D-EC4A69481632}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="UI" ID="{928E68C6-6157-4E7A-AE0A-69DD3E56CC9D}" ShortID="987924419">
+					<ChildrenList>
+						<Event Name="Menu_Theme_Play" ID="{94645E72-9869-41D3-9452-465E1ADFB312}">
+							<ChildrenList>
+								<Action Name="" ID="{57C3167C-B84F-4F04-8B7E-531D9BF86469}" ShortID="1037059819">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Main_Menu_Theme" ID="{6521C63D-9753-4215-8509-D3423CBA1065}" WorkUnitID="{99452F45-12C1-40D4-B92D-EC4A69481632}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="General" ID="{D8971E68-622F-4315-96C8-2AD4699A699A}" ShortID="959975869">
+					<ChildrenList>
+						<Event Name="Pause_All" ID="{3F6A4C93-074C-4DC1-9603-96A9CA7F6300}">
+							<ChildrenList>
+								<Action Name="" ID="{09820765-3AAD-4125-9993-33E23175AD7C}" ShortID="596926706">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="8"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Resume_All" ID="{815ABD82-9E3F-4206-BBF7-F9732354CADB}">
+							<ChildrenList>
+								<Action Name="" ID="{429A0A32-20BA-430A-98A3-194F3306E703}" ShortID="549635618">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="10"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

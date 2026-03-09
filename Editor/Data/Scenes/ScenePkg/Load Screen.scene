@@ -1,0 +1,9 @@
+{
+    "list": [
+        {
+            "path": "Load Screen",
+            "active": 1,
+            "main game": 0
+        }
+    ]
+}

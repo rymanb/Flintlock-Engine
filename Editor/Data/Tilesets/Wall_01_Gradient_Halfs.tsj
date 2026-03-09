@@ -1,0 +1,14 @@
+{ "columns":6,
+ "image":"..\/Textures\/Wall_01_Gradient.png",
+ "imageheight":768,
+ "imagewidth":768,
+ "margin":0,
+ "name":"Wall_01_Gradient_Halfs",
+ "spacing":0,
+ "tilecount":18,
+ "tiledversion":"1.8.2",
+ "tileheight":256,
+ "tilewidth":128,
+ "type":"tileset",
+ "version":"1.8"
+}

@@ -1,0 +1,23 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": 0.0,
+      "PosY": 500.0,
+      "ScaleX": 100.0,
+      "ScaleY": 100.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "Font_Sheet",
+      "Cols": 16,
+      "Rows": 6,
+      "Text": "You have won! For now...",
+      "Transparent": true,
+      "DrawOrder": 2
+    }
+  ]
+}

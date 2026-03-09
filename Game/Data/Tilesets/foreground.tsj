@@ -1,0 +1,14 @@
+{ "columns":2,
+ "image":"..\/Textures\/foreground.png",
+ "imageheight":256,
+ "imagewidth":512,
+ "margin":0,
+ "name":"foreground",
+ "spacing":0,
+ "tilecount":2,
+ "tiledversion":"1.8.4",
+ "tileheight":256,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.8"
+}

@@ -1,0 +1,38 @@
+{
+  "components": [
+      {
+          "type": "Transform",
+          "PosX": -500.0,
+          "PosY": 239.0,
+          "ScaleX": 190.0,
+          "ScaleY": 142.0,
+          "Rotation": 0.0
+      },
+      {
+          "type": "Collider",
+          "cRidgidBody": -1,
+          "cType": 2,
+          "Width": 190.0,
+          "Height": 142.0,
+          "OffsetX": 0.0,
+          "OffsetY": 0.0
+      },
+      {
+          "type": "Sprite",
+          "Alpha": 1.0,
+          "Frame Index": 1,
+          "Texture": "prx_ui_MenuCloseButton",
+          "Cols": 1,
+          "Rows": 1,
+          "Transparent": true,
+          "DrawOrder": 2
+
+      },
+      {
+          "type": "Button",
+          "OnHover": "Grow",
+          "OnHold": "Shrink, TintGrey",
+          "OnRelease": "StopGame"
+      }
+  ]
+}

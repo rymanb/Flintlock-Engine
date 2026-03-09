@@ -1,0 +1,27 @@
+{
+    "Entry": "Idle",
+    "SpriteSource": [
+      {
+        "Name": "Idle",
+        "Texture": "Setting_Menu_Button",
+        "Cols": 1,
+        "Rows": 1,
+        "Transparent": true
+      },
+      {
+        "Name": "Hover",
+        "Texture": "Setting_Menu_Button_Selected",
+        "Cols": 1,
+        "Rows": 1,
+        "Transparent": true
+      },
+      {
+        "Name": "Down",
+        "Texture": "Setting_Menu_Button_Down",
+        "Cols": 1,
+        "Rows": 1,
+        "Transparent": true
+      }
+    ]
+}
+  

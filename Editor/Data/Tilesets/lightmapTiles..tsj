@@ -1,0 +1,23 @@
+{ "columns":3,
+ "editorsettings":
+    {
+     "export":
+        {
+         "format":"json",
+         "target":"lightmapTiles.tsj"
+        }
+    },
+ "image":"..\/Textures\/lightmapTiles.png",
+ "imageheight":64,
+ "imagewidth":192,
+ "margin":0,
+ "name":"lightmap",
+ "spacing":0,
+ "tilecount":3,
+ "tiledversion":"1.8.2",
+ "tileheight":64,
+ "tilewidth":64,
+ "transparentcolor":"#ffff00",
+ "type":"tileset",
+ "version":"1.8"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "polymapLighting",
+  "vertex": "polymapLightingV",
+  "fragment": "polymapLightingF"
+}

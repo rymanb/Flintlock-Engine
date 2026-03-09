@@ -1,0 +1,44 @@
+{
+  "components": [
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "env_pr_ss_Door",
+      "Cols": 1,
+      "Rows": 1,
+      "Transparent": true,
+      "DrawOrder": 2
+    },
+    {
+      "type": "Transform",
+      "PosX": 1794.59912109375,
+      "PosY": 2345.689453125,
+      "ScaleX": 200.0,
+      "ScaleY": 200.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "ColliderEnvironment",
+      "cRidgidBody": 0,
+      "cType": 2,
+      "Width": 147.0,
+      "Height": 154.0,
+      "OffsetX": 0.0,
+      "OffsetY": -29.0
+    },
+    {
+      "type": "BehaviourExitDoor",
+      "Curr": -1,
+      "Next": 0
+    },
+    {
+      "type": "Tag",
+      "Tag": "ExitDoor",
+      "SecondaryTags": {
+          "Tag0": "NoSave",
+          "Tag1": "Hide"
+        }
+    }
+  ]
+}

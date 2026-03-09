@@ -1,0 +1,15 @@
+{
+  "AutoPlay": true,
+  "Entry": "Pickup",
+  "Animation": [
+    {
+      "Name": "Pickup",
+      "StartingFrame": 0,
+      "FrameCount": 12,
+      "Duration": 0.1,
+      "Reverse": false,
+      "Loop": false,
+      "Next": "Exit"
+    }
+  ]
+}

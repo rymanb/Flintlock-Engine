@@ -1,0 +1,61 @@
+{
+  "SpriteSheet": "Chargebar",
+  "Animation": [
+    {
+      "Name": "BarEmpty",
+      "StartingFrame": 0,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "Fill_1",
+      "StartingFrame": 1,
+      "FrameCount": 6,
+      "Duration": 0.01,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "Fill_1_loop",
+      "StartingFrame": 7,
+      "FrameCount": 19,
+      "Duration": 0.03,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "Fill_2",
+      "StartingFrame": 26,
+      "FrameCount": 6,
+      "Duration": 0.01,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "Fill_2_loop",
+      "StartingFrame": 32,
+      "FrameCount": 19,
+      "Duration": 0.03,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "Fill_3",
+      "StartingFrame": 51,
+      "FrameCount": 8,
+      "Duration": 0.01,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "Fill_3_loop",
+      "StartingFrame": 59,
+      "FrameCount": 9,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    }
+  ]
+}

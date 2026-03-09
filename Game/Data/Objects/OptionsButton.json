@@ -1,0 +1,33 @@
+{
+  "components": [
+    {
+        "type": "Transform",
+        "PosX": -260.0,
+        "PosY": 0.0,
+        "ScaleX": 295.0,
+        "ScaleY": 73.0,
+        "Rotation": 0.0
+    },
+    {
+        "type": "Collider",
+        "cType": 2,
+        "Width": 50.0,
+        "Height": 50.0,
+        "OffsetX": 0.0,
+        "OffsetY": 0.0
+    },
+    {
+        "type": "Sprite",
+        "Alpha": 0.0,
+        "Frame Index": 0,
+        "Texture": "laughingstock",
+        "Cols": 1,
+        "Rows": 1
+    },
+    {
+        "type": "BehaviourButton",
+        "Curr": -1,
+        "Next": 0
+    }
+  ]
+}

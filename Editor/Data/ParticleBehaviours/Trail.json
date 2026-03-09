@@ -1,0 +1,28 @@
+{
+  "ParticleComponents": [
+    {
+      "type": "AlphaMod",
+      "initValue": 1.0,
+      "endValue": 0.0,
+      "rate": -0.5
+    },
+    {
+      "type": "PhysicsMod",
+      "MaxAccel": 0,
+      "MaxVel": 100
+    },
+    {
+      "type": "LifetimeMod",
+      "MaxLifetime": 4,
+      "MinLifetime": 2,
+      "Randomize": false
+    },
+    {
+      "type": "TransformMod",
+      "Offset": [ 0, 0 ],
+      "FollowParent": false,
+      "EmitterType": "Circle",
+      "Radius": 10
+    }
+  ]
+}

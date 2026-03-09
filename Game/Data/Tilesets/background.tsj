@@ -1,0 +1,20 @@
+{ "columns":3,
+ "image":"..\/Textures\/Proj202_Env_Tileset.png",
+ "imageheight":1024,
+ "imagewidth":768,
+ "margin":0,
+ "name":"background",
+ "properties":[
+        {
+         "name":"background",
+         "type":"bool",
+         "value":true
+        }],
+ "spacing":0,
+ "tilecount":12,
+ "tiledversion":"1.8.4",
+ "tileheight":256,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.8"
+}

@@ -1,0 +1,37 @@
+{
+  "SpriteSheet": "AmmoSwap",
+  "Animation": [
+    {
+      "Name": "Swap_0",
+      "StartingFrame": 0,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "Swap_1",
+      "StartingFrame": 1,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "Swap_3",
+      "StartingFrame": 2,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "Swap_2",
+      "StartingFrame": 3,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    }
+  ]
+}

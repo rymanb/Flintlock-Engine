@@ -1,0 +1,108 @@
+{
+    "list": [
+        {
+            "name": "DigiPenLogo",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -0.2028350830078125,
+                    "PosY": 0.0,
+                    "ScaleX": 1026.0,
+                    "ScaleY": 249.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "BehaviourSplashScreen",
+                    "Curr": -1,
+                    "Next": 0,
+                    "ScreenTime": 5.0,
+                    "ParentScene": "DigiPen Splash Screen",
+                    "NextScene": "Wwise Splash Screen",
+                    "NextScenePKG": "",
+                    "IsSkippable": true,
+                    "SkippablePastPercent": 20.0,
+                    "SwitchScenePKG": false
+                },
+                {
+                    "type": "BehaviourFadeOut",
+                    "FadeDuration": 2.0,
+                    "Active": false
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "DigiPen_WHITE",
+                    "Cols": 1,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 0,
+                    "UILayer": 0,
+                    "TintColorR": 1.0,
+                    "TintColorG": 1.0,
+                    "TintColorB": 1.0,
+                    "TintColorA": 1.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                }
+            ]
+        },
+        {
+            "name": "AllRightsReserved",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 27.399999618530273,
+                    "PosY": -315.0,
+                    "ScaleX": 1000.0,
+                    "ScaleY": 100.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "allRightsReserved",
+                    "Cols": 1,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 0,
+                    "UILayer": 0,
+                    "TintColorR": 1.0,
+                    "TintColorG": 1.0,
+                    "TintColorB": 1.0,
+                    "TintColorA": 1.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "BehaviourFadeOut",
+                    "FadeDuration": 2.0,
+                    "Active": false
+                },
+                {
+                    "type": "BehaviourSplashScreen",
+                    "Curr": -1,
+                    "Next": 0,
+                    "ScreenTime": 5.0,
+                    "ParentScene": "DigiPen Splash Screen",
+                    "NextScene": "Wwise Splash Screen",
+                    "NextScenePKG": "",
+                    "IsSkippable": true,
+                    "SkippablePastPercent": 20.0,
+                    "SwitchScenePKG": false
+                }
+            ]
+        }
+    ]
+}

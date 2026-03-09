@@ -1,0 +1,74 @@
+{
+    "list": [
+        {
+            "path": "Main Menu",
+            "active": 1,
+            "main game": 0
+        },
+        {
+            "path": "Settings Menu",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "Audio Menu",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "Graphics Menu",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "Input Menu",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "CODA Quit",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "How To Play Menu (Blank Layer)",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "How To Play Menu (Blank Layer START)",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "How To Play Menu (Blank Layer END)",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "How To Play Menu (AmmoSwapping)",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "How To Play Menu (Combat)",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "How To Play Menu (Movement)",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "How To Play Menu (Reload)",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "How To Play Menu (Ammo Types)",
+            "active": 0,
+            "main game": 0
+        }
+    ]
+}

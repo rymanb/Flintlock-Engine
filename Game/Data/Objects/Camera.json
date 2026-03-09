@@ -1,0 +1,19 @@
+{
+  "components": [
+    {
+      "type": "CameraHandler",
+      "PosX": 0.0,
+      "PosY": 0.0,
+      "ZoomX": 1,
+      "ZoomY": 1,
+      "Rotation": 0.0
+    },
+    {
+      "type": "BehaviourCamera",
+      "Curr": -1,
+      "Next": 0
+    }
+  ]
+}
+
+    

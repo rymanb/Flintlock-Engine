@@ -1,0 +1,20 @@
+{
+    "components": [
+        {
+            "type": "Transform",
+            "PosX": 0.0,
+            "PosY": 0.0,
+            "ScaleX": 1000.0,
+            "ScaleY": 1000.0,
+            "Rotation": 0.0
+        },
+        {
+            "type": "Sprite",
+            "Alpha": 0.0,
+            "Frame Index": 0,
+            "Texture": "blackscreen",
+            "Cols": 1,
+            "Rows": 1
+        }
+    ]
+}

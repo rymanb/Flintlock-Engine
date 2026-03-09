@@ -1,0 +1,5 @@
+{
+  "name": "combineFilter",
+  "vertex": "combineFilterV",
+  "fragment": "combineFilterF"
+}

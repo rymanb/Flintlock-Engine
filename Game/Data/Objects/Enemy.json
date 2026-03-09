@@ -1,0 +1,60 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": -50.0,
+      "PosY": 0.0,
+      "ScaleX": 125.0,
+      "ScaleY": 125.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "Ch_Ani_Sp_WalkCyclePrototype1_12FPS",
+      "Cols": 12,
+      "Rows": 8,
+      "Transparent": true
+    },
+    {
+      "type": "Physics"
+    },
+    {
+      "type": "Animation"
+    },
+    {
+      "type": "Collider",
+      "cType": 1,
+      "cRidgidBody": 1,
+      "Width": 30,
+      "Height": 30,
+      "OffsetX": 0,
+      "OffsetY": -20
+    },
+    {
+      "type": "HealthPool",
+      "Max": 1
+    },
+    {
+      "type": "Tag",
+      "Tag": "Enemy"
+    },
+    {
+      "type": "BehaviourEnemy",
+      "Curr": -1,
+      "Next": 0
+    },
+    {
+      "type": "Children",
+      "children": [
+        {
+          "archetype": "EnemyHurt",
+          "name": "EnemyHurt"
+        }
+      ]
+    }
+  ]
+}
+
+    

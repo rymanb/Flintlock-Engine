@@ -1,0 +1,13 @@
+{
+  "SpriteSheet": "PowerOff",
+  "Animation": [
+    {
+      "Name": "PowerOff",
+      "StartingFrame": 0,
+      "FrameCount": 5,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    }
+  ]
+}

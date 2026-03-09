@@ -1,0 +1,69 @@
+{
+  "SpriteSheet": "PlayerIdle",
+  "Animation": [
+    {
+      "Name": "PlayerIdle_0",
+      "StartingFrame": 0,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_1",
+      "StartingFrame": 1,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_2",
+      "StartingFrame": 2,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_3",
+      "StartingFrame": 3,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_4",
+      "StartingFrame": 4,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_5",
+      "StartingFrame": 5,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_6",
+      "StartingFrame": 6,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerIdle_7",
+      "StartingFrame": 7,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{46F50534-6878-4C48-8EB0-A625AD2FB640}" SchemaVersion="103">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{46F50534-6878-4C48-8EB0-A625AD2FB640}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="BGM_Test_Style" ID="{B4F7E2CE-B1B9-4C64-96E5-55BAE1CBB674}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="2"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="BGM_Volume" ID="{6794305F-D0FB-4362-938C-D046A89095E4}"/>
+				<GameParameter Name="Speaker_To_Player_Dist" ID="{E7CEEB0F-3DFD-471A-BD81-DB3E7E72A98F}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

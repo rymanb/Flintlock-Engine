@@ -1,0 +1,61 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": 0.0,
+      "PosY": 0.0,
+      "ScaleX": 150.0,
+      "ScaleY": 150.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Outlines": [
+        {
+          "colorR": 179,
+          "colorG": 255,
+          "colorB": 253,
+          "colorA": 255,
+          "thickness": 0.2
+        },
+        {
+          "colorR": 135,
+          "colorG": 255,
+          "colorB": 253,
+          "colorA": 255,
+          "thickness": 0.15
+        }
+      ],
+      "SpriteSources": "PlayerSpriteSources"
+    },
+    {
+      "type": "Animation"
+    },
+    {
+      "type": "Animator",
+      "filename": ["PlayerWalkAnimations", "PlayerStrafeAnimations", "PlayerDeathAnimations" ]
+    },
+    {
+      "type": "Physics"
+    },
+    {
+      "type": "BehaviourPlayerAnimation",
+      "Curr": -1,
+      "Next": 0
+    },
+    {
+      "type": "Tag",
+      "Tag": "Player"
+    },
+    {
+      "type": "Audio",
+      "Name": "PlayerLowerBody",
+      "AnimationAudioName": "PLAYER_FOOT",
+      "PlayOnFrames": "5, 16"
+    }
+  ]
+}
+
+    

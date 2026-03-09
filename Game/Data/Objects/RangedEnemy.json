@@ -1,0 +1,75 @@
+    {
+    "components": [
+        {
+            "type": "Transform",
+            "PosX": -178.07456970214844,
+            "PosY": 265.0856628417969,
+            "ScaleX": 125.0,
+            "ScaleY": 125.0,
+            "Rotation": 0.0
+        },
+        {
+            "type": "Sprite",
+            "Alpha": 1.0,
+            "SpriteSources": "RangedEnemySpriteSources"
+        },
+        {
+            "type": "Physics"
+        },
+        {
+            "type": "Animation"
+        },
+        {
+            "type": "Animator",
+            "filename": [
+                "RangedEnemyWalkAnimations", 
+                "RangedEnemyShootAnimations",
+                "RangedEnemyDeathAnimations"
+            ]
+          },
+        {
+            "type": "ColliderEnvironment",
+            "cRidgidBody": 1,
+            "cType": 1,
+            "Width": 30.0,
+            "Height": 30.0,
+            "OffsetX": 0.0,
+            "OffsetY": -78.0
+        },
+        {
+            "type": "ColliderHurt",
+            "cRidgidBody": 1,
+            "cType": 2,
+            "Width": 49.0,
+            "Height": 42.0,
+            "OffsetX": 0.0,
+            "OffsetY": 15.0
+        },
+        {
+            "type": "HealthPool",
+            "Max": 1,
+            "Curr": 1
+        },
+        {
+            "type": "Tag",
+            "Tag": "Enemy",
+            "SecondaryTags": {}
+        },
+        {
+          "type": "BehaviourEnemy",
+          "Curr": -1,
+          "Next": 0,
+          "hitTimer" : 0.050,
+          "effectTimer" : 12.0,
+          "speed": 75,
+          "DetectRange": 1000,
+          "AttackRange": 500,
+          "AttackTimer": 1.0,
+          "DeathTimer": 1.0
+        },
+        {
+            "type": "BehaviourTree",
+            "filename": "BTRangedEnemy"
+        }
+    ]
+}

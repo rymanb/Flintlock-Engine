@@ -1,0 +1,14 @@
+{ "columns":1,
+ "image":"..\/Textures\/Fuse_Boxes.png",
+ "imageheight":384,
+ "imagewidth":256,
+ "margin":0,
+ "name":"Fuse_Boxes",
+ "spacing":0,
+ "tilecount":3,
+ "tiledversion":"1.9.2",
+ "tileheight":128,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.9"
+}

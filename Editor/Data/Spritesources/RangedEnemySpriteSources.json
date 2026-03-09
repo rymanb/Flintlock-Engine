@@ -1,0 +1,34 @@
+{
+    "Entry": "EnemyWalk",
+    "SpriteSource": [
+      {
+        "Name": "EnemyWalk",
+        "Texture": "en_anim_ss_ShooterMove",
+        "Cols": 13,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "EnemyAttack",
+        "Texture": "en_anim_ss_ShooterShoot",
+        "Cols": 13,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "EnemyDeath",
+        "Texture": "en_anim_ss_ShooterDeathV2",
+        "Cols": 16,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "EnemySpawn",
+        "Texture": "en_anim_ss_ShooterDeathV2",
+        "Cols": 16,
+        "Rows": 16,
+        "Transparent": true
+      }
+    ]
+}
+  

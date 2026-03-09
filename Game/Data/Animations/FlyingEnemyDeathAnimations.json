@@ -1,0 +1,133 @@
+{
+  "SpriteSheet": "EnemyDeath",
+  "Animation": [
+    {
+      "Name": "EnemyDeath_0",
+      "StartingFrame": 0,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_1",
+      "StartingFrame": 10,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_2",
+      "StartingFrame": 20,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_3",
+      "StartingFrame": 30,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_4",
+      "StartingFrame": 40,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_5",
+      "StartingFrame": 50,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_6",
+      "StartingFrame": 60,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_7",
+      "StartingFrame": 70,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_8",
+      "StartingFrame": 80,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_9",
+      "StartingFrame": 90,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_10",
+      "StartingFrame": 100,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_11",
+      "StartingFrame": 110,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_12",
+      "StartingFrame": 120,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_13",
+      "StartingFrame": 130,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_14",
+      "StartingFrame": 140,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyDeath_15",
+      "StartingFrame": 150,
+      "FrameCount": 10,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    }
+  ]
+}

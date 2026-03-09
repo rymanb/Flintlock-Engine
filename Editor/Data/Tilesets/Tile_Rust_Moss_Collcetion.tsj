@@ -1,0 +1,20 @@
+{ "columns":5,
+ "image":"..\/Textures\/Tile_Rust_Moss_Collcetion.png",
+ "imageheight":1536,
+ "imagewidth":1280,
+ "margin":0,
+ "name":"Tile_Rust_Moss_Collcetion",
+ "properties":[
+        {
+         "name":"background",
+         "type":"bool",
+         "value":true
+        }],
+ "spacing":0,
+ "tilecount":30,
+ "tiledversion":"1.8.2",
+ "tileheight":256,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.8"
+}

@@ -1,0 +1,34 @@
+{
+  "list": [
+    {
+      "path": "default"
+    },
+    {
+      "path": "lighting"
+    },
+    {
+      "path": "blurHorizontal"
+    },
+    {
+      "path": "blurVertical"
+    },
+    {
+      "path": "brightFilter"
+    },
+    {
+      "path": "combineFilter"
+    },
+    {
+      "path": "instance"
+    },
+    {
+      "path": "outline"
+    },
+    {
+      "path": "stencil"
+    },
+    {
+      "path": "compute"
+    }
+  ]
+}

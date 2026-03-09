@@ -1,0 +1,52 @@
+{
+    "list": [
+        {
+            "path": "default"
+        },
+        {
+            "path": "lighting"
+        },
+        {
+            "path": "blurHorizontal"
+        },
+        {
+            "path": "blurVertical"
+        },
+        {
+            "path": "brightFilter"
+        },
+        {
+            "path": "combineFilter"
+        },
+        {
+            "path": "instance"
+        },
+        {
+            "path": "outline"
+        },
+        {
+            "path": "stencil"
+        },
+        {
+            "path": "default"
+        },
+        {
+            "path": "polymapLighting"
+        },
+        {
+            "path": "glitch"
+        },
+        {
+            "path": "vignette"
+        },
+        {
+            "path": "pointLight"
+        },
+        {
+            "path": "Wave"
+        },
+        {
+            "path": "pointLighting"
+        }
+    ]
+}

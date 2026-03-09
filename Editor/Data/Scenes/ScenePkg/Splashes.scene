@@ -1,0 +1,19 @@
+{
+    "list": [
+        {
+            "path": "Logo Splash Screen",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "Wwise Splash Screen",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "DigiPen Splash Screen",
+            "active": 1,
+            "main game": 0
+        }
+    ]
+}

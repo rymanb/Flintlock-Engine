@@ -1,0 +1,176 @@
+Event	ID	Name			Wwise Object Path	Notes
+	21596217	Play_Shield_Ready			\Default Work Unit\SFX_Player\Status\Play_Shield_Ready	
+	30435441	Play_Shoot_Slash			\Default Work Unit\SFX_Player\Special\Play_Shoot_Slash	
+	51303503	Play_wep_reload_start			\Default Work Unit\SFX_Player\Weapon\Reload\Play_wep_reload_start	
+	163906431	Play_p_respawn			\Default Work Unit\SFX_Player\Status\Play_p_respawn	
+	173574577	Play_ene_rolling_death			\Default Work Unit\SFX_Enemy\ene_rolling\Play_ene_rolling_death	
+	205987507	Play_Encounter_End			\Default Work Unit\General\Play_Encounter_End	
+	214873433	Play_Hit_Laser			\Default Work Unit\SFX_Player\Special\Play_Hit_Laser	
+	224523351	Play_Shoot_Laser			\Default Work Unit\SFX_Player\Special\Play_Shoot_Laser	
+	231266498	ToBattle_Loop_BGM			\Default Work Unit\Music\LevelMusic\ToBattle_Loop_BGM	
+	278617630	Play_Ambience			\Default Work Unit\Ambience\Play_Ambience	
+	328148136	Set_State_Track_D			\Default Work Unit\Music\SetCurrentTrack\Set_State_Track_D	
+	328148141	Set_State_Track_A			\Default Work Unit\Music\SetCurrentTrack\Set_State_Track_A	
+	328148142	Set_State_Track_B			\Default Work Unit\Music\SetCurrentTrack\Set_State_Track_B	
+	328148143	Set_State_Track_C			\Default Work Unit\Music\SetCurrentTrack\Set_State_Track_C	
+	433304302	Play_wep_reload_bad			\Default Work Unit\SFX_Player\Weapon\Reload\Play_wep_reload_bad	
+	436878377	Duck_High_Band			\Default Work Unit\Music\BandFX\Duck_High_Band	
+	452547817	Stop_all			\Default Work Unit\General\Stop_all	
+	544529170	Play_ene_flying_shoot			\Default Work Unit\SFX_Enemy\ene_flying\Play_ene_flying_shoot	
+	761032056	Play_Hit_Rocket			\Default Work Unit\SFX_Player\Special\Play_Hit_Rocket	
+	763129852	Stop_ene_swarm_idle			\Default Work Unit\SFX_Enemy\ene_swarm\Stop_ene_swarm_idle	
+	980688720	Stop_Main_Menu_BGM			\Default Work Unit\Music\MenuMusic\Stop_Main_Menu_BGM	
+	1043713978	Play_Pickup_Slow			\Default Work Unit\SFX_Player\Weapon\Pickup\Play_Pickup_Slow	
+	1123108007	Stop_Shield_Charge_loop			\Default Work Unit\SFX_Player\Status\Stop_Shield_Charge_loop	
+	1434037150	Play_ene_swarm_idle			\Default Work Unit\SFX_Enemy\ene_swarm\Play_ene_swarm_idle	
+	1485830418	Play_Pickup_Shield			\Default Work Unit\SFX_Player\Weapon\Pickup\Play_Pickup_Shield	
+	1724096495	Play_ene_laser_charge			\Default Work Unit\SFX_Enemy\ene_turret\Play_ene_laser_charge	
+	1742912378	Play_Charge_Laser			\Default Work Unit\SFX_Player\Special\Play_Charge_Laser	
+	1852127116	Play_enc_end			\Default Work Unit\Encounter\Play_enc_end	
+	1858296770	Play_wep_reload_good			\Default Work Unit\SFX_Player\Weapon\Reload\Play_wep_reload_good	
+	1916341116	Stop_ene_turret_idle			\Default Work Unit\SFX_Enemy\ene_turret\Stop_ene_turret_idle	
+	1961548468	Play_menu_button_hoveroff			\Default Work Unit\UI\MainMenu\Play_menu_button_hoveroff	
+	1961676829	Play_Hit_Heavy			\Default Work Unit\SFX_Player\Weapon\Hit\Play_Hit_Heavy	
+	2005960223	Play_Shoot_Special			\Default Work Unit\SFX_Player\Weapon\Shoot\Play_Shoot_Special	
+	2037309859	Play_menu_button_confirm			\Default Work Unit\UI\MainMenu\Play_menu_button_confirm	
+	2142503842	Play_Shoot_Rocket			\Default Work Unit\SFX_Player\Special\Play_Shoot_Rocket	
+	2275113175	ToExplore_Loop_BGM			\Default Work Unit\Music\LevelMusic\ToExplore_Loop_BGM	
+	2309285871	Play_enc_start			\Default Work Unit\Encounter\Play_enc_start	
+	2379554170	Play_p_hurt			\Default Work Unit\SFX_Player\Status\Play_p_hurt	
+	2432503630	Play_ene_rolling_shoot			\Default Work Unit\SFX_Enemy\ene_rolling\Play_ene_rolling_shoot	
+	2452881750	Play_Main_Menu_BGM			\Default Work Unit\Music\MenuMusic\Play_Main_Menu_BGM	
+	2477713992	Stop_Ambience			\Default Work Unit\Ambience\Stop_Ambience	
+	2516359593	Play_Shield_Break			\Default Work Unit\SFX_Player\Status\Play_Shield_Break	
+	2519827833	Play_Shield_Charge_loop			\Default Work Unit\SFX_Player\Status\Play_Shield_Charge_loop	
+	2530960788	Play_Hit_Light			\Default Work Unit\SFX_Player\Weapon\Hit\Play_Hit_Light	
+	2532225481	Player_Foot			\Default Work Unit\SFX_Player\Player_Foot	
+	2550590248	Play_Whoosh_SFX			\Default Work Unit\SFX_Player\Status\Play_Whoosh_SFX	
+	2636032077	Play_Hit_Medium			\Default Work Unit\SFX_Player\Weapon\Hit\Play_Hit_Medium	
+	2641650631	Play_Shoot			\Default Work Unit\SFX_Player\Weapon\Shoot\Play_Shoot	
+	2654101222	Play_ene_turret_idle			\Default Work Unit\SFX_Enemy\ene_turret\Play_ene_turret_idle	
+	2874589695	Play_ene_rolling_idle			\Default Work Unit\SFX_Enemy\ene_rolling\Play_ene_rolling_idle	
+	2886244424	Play_Encounter_Start			\Default Work Unit\General\Play_Encounter_Start	
+	2904519901	Stop_ene_flying_idle			\Default Work Unit\SFX_Enemy\ene_flying\Stop_ene_flying_idle	
+	2950564538	Play_enc_wave			\Default Work Unit\Encounter\Play_enc_wave	
+	2956668760	Play_menu_button_back			\Default Work Unit\UI\MainMenu\Play_menu_button_back	
+	3117375791	Play_Loop_BGM			\Default Work Unit\Music\LevelMusic\Play_Loop_BGM	
+	3125989201	Play_wep_reload_miss			\Default Work Unit\SFX_Player\Weapon\Reload\Play_wep_reload_miss	
+	3126147537	Play_Shoot_Empty			\Default Work Unit\SFX_Player\Weapon\Shoot\Play_Shoot_Empty	
+	3254777931	Play_ene_flying_idle			\Default Work Unit\SFX_Enemy\ene_flying\Play_ene_flying_idle	
+	3305792757	Play_menu_button_hover			\Default Work Unit\UI\MainMenu\Play_menu_button_hover	
+	3310221764	Play_ene_laser_shoot			\Default Work Unit\SFX_Enemy\ene_turret\Play_ene_laser_shoot	
+	3355920277	Play_ene_flying_death			\Default Work Unit\SFX_Enemy\ene_flying\Play_ene_flying_death	
+	3432557636	Play_ene_flying_prep			\Default Work Unit\SFX_Enemy\ene_flying\Play_ene_flying_prep	
+	3577885225	Stop_Loop_BGM			\Default Work Unit\Music\LevelMusic\Stop_Loop_BGM	
+	3581798274	Play_ene_laser_hit			\Default Work Unit\SFX_Enemy\ene_turret\Play_ene_laser_hit	
+	3679762312	Resume_All			\Default Work Unit\General\Resume_All	
+	3743962922	Play_Pickup_Explosive			\Default Work Unit\SFX_Player\Weapon\Pickup\Play_Pickup_Explosive	
+	3760223468	TEST_ShieldFull			\Default Work Unit\SFX_Player\Status\TEST_ShieldFull	
+	3799139835	Global_Stop_All			\Default Work Unit\General\Global_Stop_All	
+	3864097025	Pause_All			\Default Work Unit\General\Pause_All	
+	4092689835	Play_Stinger_Victory			\Default Work Unit\Music\Play_Stinger_Victory	
+	4214084377	Play_menu_button_down			\Default Work Unit\UI\MainMenu\Play_menu_button_down	
+	4253025713	Stop_ene_rolling_idle			\Default Work Unit\SFX_Enemy\ene_rolling\Stop_ene_rolling_idle	
+	4266205067	Play_Hit_Slash			\Default Work Unit\SFX_Player\Special\Play_Hit_Slash	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3696829535	AmmoType			\Default Work Unit\Player\AmmoType	
+	3865314626	Material			\Default Work Unit\Player\Material	
+
+Switch	ID	Name	Switch Group			Notes
+	24148789	AmmoLight	AmmoType			
+	3432736818	AmmoMedium	AmmoType			
+	4182298752	AmmoHeavy	AmmoType			
+	841620460	Concrete	Material			
+	2473969246	Metal	Material			
+	4248645337	Grass	Material			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	717651098	InBattle			\Default Work Unit\Player\InBattle	
+	2329468998	CurrentMusicTrack			\Default Work Unit\CurrentMusicTrack	
+
+State	ID	Name	State Group			Notes
+	579523862	Explore	InBattle			
+	748895195	None	InBattle			
+	1125500713	Intro	InBattle			
+	2937832959	Battle	InBattle			
+	748895195	None	CurrentMusicTrack			
+	3028960192	Track_C	CurrentMusicTrack			
+	3028960193	Track_B	CurrentMusicTrack			
+	3028960194	Track_A	CurrentMusicTrack			
+	3028960199	Track_D	CurrentMusicTrack			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1907701130	Enemy_Swarm_Size			\Default Work Unit\Enemy\Enemy_Swarm_Size	
+	2701210097	Shield_Charge			\Default Work Unit\Player\Shield_Charge	
+
+Effect plug-ins	ID	Name	Type				Notes
+	3900114836	Metal_Hangar	Wwise RoomVerb			
+
+Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
+	184003492	Wwise Silence	Wwise Silence		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Insect Controller\env_amb_silence\Wwise Silence	
+	770029323	Wwise Silence	Wwise Silence		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Drone Controller\env_amb_silence\Wwise Silence	
+	772428995	Wwise Silence	Wwise Silence		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Swoosh Controller\env_amb_silence\Wwise Silence	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	32616440	Down to Earth~Proceed	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\Down to Earth~Proceed_3555D221.wem		\Interactive Music Hierarchy\Default Work Unit\Level Tracks\Track A\exp_track_a\Down to Earth~Proceed_00\Down to Earth~Proceed		1991237
+	47031425	footstep_concrete_03	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_concrete_DA19F66D.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Concrete\footstep_concrete_03		4067
+	65427084	footstep_concrete_01	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_concrete_846F143E.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Concrete\footstep_concrete_01		4237
+	65477075	enc_start	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\slash_shoot_8A696FF2.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Encounter\enc_start		5508
+	110912948	Shield_Charge_ramp	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\Shield_Charge_ramp_1C04DC51.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Status\p_shield_charge\Shield_Charge_ramp		32477
+	151224485	You Have My Apprehension~Techni_prev3	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\You Have My Apprehension~Techni_prev3_3555D221.wem		\Interactive Music Hierarchy\Default Work Unit\Level Tracks\Track B\enc_track_b\You Have My Apprehension~Techni_prev3\You Have My Apprehension~Techni_prev3		2654218
+	151882589	loop_wind	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\env_amb_loop_wind_9EDFC787.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Ambience Bed\loop_wind		474745
+	168877044	footstep_concrete_05	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_concrete_11275079.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Concrete\footstep_concrete_05		4002
+	178378170	footstep_metal_05	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_metal_ACBA60D2.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Metal\footstep_metal_05		3963
+	181316566	loop_drone1	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\env_amb_loop_drone1_9EDFC787.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Ambience Bed\loop_drone1		474466
+	189262555	ene_laser_shoot	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\laser_shoot_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Turret\ene_laser_shoot		17368
+	214108869	footstep_metal_02	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_metal_1C75FD39.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Metal\footstep_metal_02		4147
+	247871424	p_shoot_empty	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\EliGuitarHeroClicks_73F81462.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Shoot\p_shoot_empty		3847
+	267716606	wep_hit_light	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\Designed, Stinger, Impact, Hit 03 SND11660_C4A3F606.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Hit\wep_hit_light		2534
+	271677507	footstep_grass_03	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_grass_68C19D4C.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Grass\footstep_grass_03		3840
+	298725091	p_shoot_light	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\shoot_basic_8D47C5C7.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Shoot\p_shoot_light		5872
+	301959166	ene_rolling_shoot	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\SH1-1_shoot_6C328F29.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Rolling\ene_rolling_shoot		7549
+	317100098	FactoryTrack_ccpt2	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\FactoryTrack_ccpt2_3555D221.wem		\Interactive Music Hierarchy\Default Work Unit\Level Tracks\Track C\enc_track_c\FactoryTrack_ccpt2\FactoryTrack_ccpt2		2013378
+	334720165	footstep_grass_01	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_grass_B9CD2FBB.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Grass\footstep_grass_01		4136
+	344122240	wep_reload_good	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\reload_good_A4EDB335.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Reload\wep_reload_good		18582
+	381923578	ene_swarm_idle_layer-cut	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\ene_swarm_idle_layer-cut_CECEF444.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Swarm\ene_swarm_idle\ene_swarm_idle_layer-cut		71153
+	389600558	footstep_grass_04	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_grass_F25947C1.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Grass\footstep_grass_04		4916
+	406925950	itm_pickup_explosive	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\pickup_explosive_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Pickup\itm_pickup_explosive		23381
+	416024396	var_insect-002	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\env_amb_var_insect-002_3F75BDB9.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Insect Controller\Insect\var_insect-002		40582
+	428104714	footstep_metal_01	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_metal_E24DB23B.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Metal\footstep_metal_01		3800
+	431731961	footstep_metal_03	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_metal_AC86FE7E.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Metal\footstep_metal_03		3842
+	451128172	p_shield_break	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\Shield_Break_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Status\p_shield_break		18248
+	469224268	p_shoot_slash	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\slash_shoot_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Special -UNUSED\p_shoot_slash		14175
+	477805553	ene_rolling_death	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\ene_rolling_death_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Rolling\ene_rolling_death		9201
+	486475738	var_insect	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\env_amb_var_insect_3F75BDB9.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Insect Controller\Insect\var_insect		11918
+	565496548	itm_pickup_shield	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\pickup_shield_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Pickup\itm_pickup_shield		20411
+	577578148	Hit_Slash	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\slash_hit_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Special -UNUSED\Hit_Slash		16842
+	577580112	ene_flying_death	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\ene_flying_death_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Flying\ene_flying_death		4287
+	598322544	itm_pickup_slow	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\pickup_slow_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Pickup\itm_pickup_slow		20073
+	630883495	footstep_concrete_04	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_concrete_08FE20D9.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Concrete\footstep_concrete_04		4910
+	695333951	BattleTrack1_180bpm_76M	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\Demo2_prev11_Corruption_3555D221.wem		\Interactive Music Hierarchy\Default Work Unit\Level Tracks\Track A\enc_track_a\Battle_Track_a_00\BattleTrack1_180bpm_76M		1816480
+	699197071	ene_rolling_idle	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\ene_rolling_idle_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Rolling\ene_rolling_idle		27996
+	725152508	var_insect-001	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\env_amb_var_insect-001_3F75BDB9.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Insect Controller\Insect\var_insect-001		20663
+	755761565	ene_swarm_idle_layer-drone	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\ene_swarm_idle_layer-drone_3555D221.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Swarm\ene_swarm_idle\ene_swarm_idle_layer-drone		62257
+	776054300	var_swoosh	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\env_amb_var_swoosh_9EDFC787.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Swoosh Controller\Swoosh\var_swoosh		56620
+	789605800	p_shoot_special	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\shoot_spec1_F038AF32.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Shoot\p_shoot_special		7370
+	803450565	footstep_concrete_02	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_concrete_56C10D2A.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Concrete\footstep_concrete_02		4323
+	809777987	ene_flying_shoot	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\ene_flying_shoot_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Flying\ene_flying_shoot		3277
+	836451012	ene_flying_prep	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\ene_flying_prep_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Flying\ene_flying_prep		8534
+	846206054	loop_drone2	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\env_amb_loop_drone2_9EDFC787.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Ambience Bed\loop_drone2		517460
+	878756682	footstep_grass_02	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_grass_4FA33AC1.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Grass\footstep_grass_02		4183
+	890018505	ene_swarm_idle_layer-gong	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\ene_swarm_idle_layer-gong_3555D221.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Swarm\ene_swarm_idle\ene_swarm_idle_layer-gong		63657
+	912391227	wep_reload_miss	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\reload_bad_D2448FF8.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Reload\wep_reload_miss		2698
+	921461888	footstep_metal_04	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_metal_26614074.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Metal\footstep_metal_04		5112
+	940603533	var_drone	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\env_amb_var_animal_3F75BDB9.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Drone Controller\Drone\var_drone		222750
+	966612059	Root Access Transfer Anthem_prev2	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\Root Access Transfer Anthem_prev2_3555D221.wem		\Interactive Music Hierarchy\Default Work Unit\Level Tracks\Track D\enc_track_d\Root Access Transfer Anthem_prev2\Root Access Transfer Anthem_prev2		588309
+	979121227	loop_leaves	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\env_amb_loop_leaves_9EDFC787.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Ambience Bed\loop_leaves		547361
+	994860941	enc_end	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\Shield_Ready_6E4D477C.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Encounter\enc_end		17205
+	1019163490	wep_reload_start	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\reload_start_93FA6497.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Reload\wep_reload_start		9529
+	1032843635	footstep_grass_05	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\footstep_grass_7738161C.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Footsteps\Grass\footstep_grass_05		4216
+	1034396495	Shield_Charge_loop_chime	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\Shield_Charge_loop_chime_1C04DC51.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Status\p_shield_charge\Shield_Charge_loop_chime		58123
+	1035064633	var_insect-003	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\env_amb_var_insect-003_3F75BDB9.wem		\Actor-Mixer Hierarchy\Default Work Unit\Environment\Ambience\Insect Controller\Insect\var_insect-003		104155
+	1052085166	wep_hit_heavy	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\Designed, Stinger, Impact, Hit 03 SND11660_B44B1D88.wem		\Actor-Mixer Hierarchy\Default Work Unit\Player\Hit\wep_hit_heavy		1944
+	1061802915	MenuTrack_120bpm_70M	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\Demo3_prev4_9EDFC787.wem		\Interactive Music Hierarchy\Default Work Unit\Menu_Track\Menu_Track_00\MenuTrack_120bpm_70M		2568264
+	1073633241	ene_flying_idle	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\SFX\ene_flying_idle_04E71BA3.wem		\Actor-Mixer Hierarchy\Default Work Unit\Enemy\Enemy_Flying\ene_flying_idle		41719
+

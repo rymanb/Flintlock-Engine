@@ -1,0 +1,610 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="12" SoundbankVersion="140">
+	<RootPaths>
+		<ProjectRoot>C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\</ProjectRoot>
+		<SourceFilesRoot>C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\.cache\Windows\</SourceFilesRoot>
+		<SoundBanksRoot>C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\GeneratedSoundBanks\Windows\</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock SVN\trunk\Unity Prototype\Project Rush Prototype - Wwise Integration_WwiseProject\GeneratedSoundBanks\Windows</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<StreamedFiles/>
+	<MediaFilesNotInAnyBank/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Language="SFX" Hash="912739006">
+			<ObjectPath>Init</ObjectPath>
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<IncludedAuxBusses>
+				<AuxBus Id="460826502" Name="FX_Environmental" ObjectPath="\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\FX_Environmental"/>
+			</IncludedAuxBusses>
+			<GameParameters>
+				<GameParameter Id="2701210097" Name="Shield_Charge" ObjectPath="\Game Parameters\Default Work Unit\Player\Shield_Charge"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="529726550" Name="Env" ObjectPath="\States\Default Work Unit\Player\Env" GUID="{8D05CE5B-32D6-4D2A-9748-8D6E7C84A2BA}">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\Player\Env\None" GUID="{1E48525F-BA4A-4F45-B1B5-444D684C7DC3}"/>
+						<State Id="4103860031" Name="Indoors" ObjectPath="\States\Default Work Unit\Player\Env\Indoors" GUID="{5FA27D11-774E-4EC3-A51D-A5F05FDCF9CB}"/>
+						<State Id="2730119150" Name="Outdoors" ObjectPath="\States\Default Work Unit\Player\Env\Outdoors" GUID="{8CFD4DFE-B18F-493E-9B4C-BEBB08EF0604}"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+		</SoundBank>
+		<SoundBank Id="3824520653" Language="SFX" Hash="2212377506">
+			<ObjectPath>\SoundBanks\Default Work Unit\ProjectRushSoundBank</ObjectPath>
+			<ShortName>ProjectRushSoundBank</ShortName>
+			<Path>ProjectRushSoundBank.bnk</Path>
+			<IncludedEvents>
+				<Event Id="3799139835" Name="Global_Stop_All" ObjectPath="\Events\Default Work Unit\General\Global_Stop_All" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="3864097025" Name="Pause_All" ObjectPath="\Events\Default Work Unit\General\Pause_All" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="278617630" Name="Play_Ambience" ObjectPath="\Events\Default Work Unit\Ambience\Play_Ambience" DurationType="Infinite">
+					<IncludedMemoryFiles>
+						<File Id="151882589" Language="SFX">
+							<ShortName>env_amb_loop_wind.wav</ShortName>
+							<Path>SFX\env_amb_loop_wind_9EDFC787.wem</Path>
+						</File>
+						<File Id="181316566" Language="SFX">
+							<ShortName>env_amb_loop_drone1.wav</ShortName>
+							<Path>SFX\env_amb_loop_drone1_9EDFC787.wem</Path>
+						</File>
+						<File Id="416024396" Language="SFX">
+							<ShortName>env_amb_var_insect-002.wav</ShortName>
+							<Path>SFX\env_amb_var_insect-002_3F75BDB9.wem</Path>
+						</File>
+						<File Id="486475738" Language="SFX">
+							<ShortName>env_amb_var_insect.wav</ShortName>
+							<Path>SFX\env_amb_var_insect_3F75BDB9.wem</Path>
+						</File>
+						<File Id="725152508" Language="SFX">
+							<ShortName>env_amb_var_insect-001.wav</ShortName>
+							<Path>SFX\env_amb_var_insect-001_3F75BDB9.wem</Path>
+						</File>
+						<File Id="776054300" Language="SFX">
+							<ShortName>env_amb_var_swoosh.wav</ShortName>
+							<Path>SFX\env_amb_var_swoosh_9EDFC787.wem</Path>
+						</File>
+						<File Id="846206054" Language="SFX">
+							<ShortName>env_amb_loop_drone2.wav</ShortName>
+							<Path>SFX\env_amb_loop_drone2_9EDFC787.wem</Path>
+						</File>
+						<File Id="940603533" Language="SFX">
+							<ShortName>env_amb_var_animal.wav</ShortName>
+							<Path>SFX\env_amb_var_animal_3F75BDB9.wem</Path>
+						</File>
+						<File Id="979121227" Language="SFX">
+							<ShortName>env_amb_loop_leaves.wav</ShortName>
+							<Path>SFX\env_amb_loop_leaves_9EDFC787.wem</Path>
+						</File>
+						<File Id="1035064633" Language="SFX">
+							<ShortName>env_amb_var_insect-003.wav</ShortName>
+							<Path>SFX\env_amb_var_insect-003_3F75BDB9.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="1742912378" Name="Play_Charge_Laser" ObjectPath="\Events\Default Work Unit\SFX_Player\Special\Play_Charge_Laser" DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="205987507" Name="Play_Encounter_End" ObjectPath="\Events\Default Work Unit\General\Play_Encounter_End" DurationType="OneShot" DurationMin="0.751322" DurationMax="0.843331">
+					<IncludedMemoryFiles>
+						<File Id="994860941" Language="SFX">
+							<ShortName>Shield_Ready.wav</ShortName>
+							<Path>SFX\Shield_Ready_6E4D477C.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2886244424" Name="Play_Encounter_Start" ObjectPath="\Events\Default Work Unit\General\Play_Encounter_Start" DurationType="OneShot" DurationMin="0.246624" DurationMax="0.246624">
+					<IncludedMemoryFiles>
+						<File Id="65477075" Language="SFX">
+							<ShortName>slash_shoot.wav</ShortName>
+							<Path>SFX\slash_shoot_8A696FF2.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2257393085" Name="Play_Enemy_Attack" ObjectPath="\Events\Default Work Unit\SFX_Enemy\Play_Enemy_Attack" MaxAttenuation="100." DurationType="OneShot" DurationMin="0.237036" DurationMax="0.4522">
+					<IncludedMemoryFiles>
+						<File Id="301959166" Language="SFX">
+							<ShortName>SH1-1_shoot.wav</ShortName>
+							<Path>SFX\SH1-1_shoot_6C328F29.wem</Path>
+						</File>
+						<File Id="565518065" Language="SFX">
+							<ShortName>B2-3_shoot.wav</ShortName>
+							<Path>SFX\B2-3_shoot_EBC82D7D.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+					<DefaultSwitchValue>{2F705E3C-0AA5-4E59-A223-7274AB01DD72}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{2F705E3C-0AA5-4E59-A223-7274AB01DD72}">
+							<Media>
+								<File Id="565518065"/>
+							</Media>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{03CC1050-87F9-4C98-915C-11E100D40ECF}">
+							<Media>
+								<File Id="301959166"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="345748900" Name="Play_Enemy_Attack_Test" ObjectPath="\Events\Default Work Unit\SFX_Enemy\Play_Enemy_Attack_Test" MaxAttenuation="100." DurationType="OneShot" DurationMin="1.643381" DurationMax="1.844632">
+					<IncludedMemoryFiles>
+						<File Id="659114085" Language="SFX">
+							<ShortName>shoot_basic.wav</ShortName>
+							<Path>SFX\shoot_basic_04E71BA3.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+					<DefaultSwitchValue>{2F705E3C-0AA5-4E59-A223-7274AB01DD72}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{2F705E3C-0AA5-4E59-A223-7274AB01DD72}">
+							<Media>
+								<File Id="659114085"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="2478567263" Name="Play_Enemy_Bullet_Woosh_Test" ObjectPath="\Events\Default Work Unit\SFX_Enemy\Play_Enemy_Bullet_Woosh_Test" MaxAttenuation="100." DurationType="Infinite">
+					<IncludedMemoryFiles>
+						<File Id="86400435" Language="SFX">
+							<ShortName>env_amb_var_swoosh.wav</ShortName>
+							<Path>SFX\env_amb_var_swoosh_3555D221.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+					<DefaultSwitchValue>{2F705E3C-0AA5-4E59-A223-7274AB01DD72}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{2F705E3C-0AA5-4E59-A223-7274AB01DD72}">
+							<Media>
+								<File Id="86400435"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="3046156865" Name="Play_Enemy_Death" ObjectPath="\Events\Default Work Unit\SFX_Enemy\Play_Enemy_Death" MaxAttenuation="100." DurationType="OneShot" DurationMin="0.953896" DurationMax="0.953896">
+					<IncludedMemoryFiles>
+						<File Id="1056929118" Language="SFX">
+							<ShortName>B2-3_death.wav</ShortName>
+							<Path>SFX\B2-3_death_04E71BA3.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+					<DefaultSwitchValue>{2F705E3C-0AA5-4E59-A223-7274AB01DD72}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{2F705E3C-0AA5-4E59-A223-7274AB01DD72}">
+							<Media>
+								<File Id="1056929118"/>
+							</Media>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{03CC1050-87F9-4C98-915C-11E100D40ECF}">
+							<Media>
+								<File Id="1056929118"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="1109600527" Name="Play_Enemy_Idle" ObjectPath="\Events\Default Work Unit\SFX_Enemy\Play_Enemy_Idle" MaxAttenuation="100." DurationType="Infinite">
+					<IncludedMemoryFiles>
+						<File Id="137042890" Language="SFX">
+							<ShortName>B2-3_idle.wav</ShortName>
+							<Path>SFX\B2-3_idle_0E8B5ACA.wem</Path>
+						</File>
+						<File Id="251935771" Language="SFX">
+							<ShortName>SH1-1_idle.wav</ShortName>
+							<Path>SFX\SH1-1_idle_3DCD9A1C.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+					<DefaultSwitchValue>{2F705E3C-0AA5-4E59-A223-7274AB01DD72}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{2F705E3C-0AA5-4E59-A223-7274AB01DD72}">
+							<Media>
+								<File Id="137042890"/>
+							</Media>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{03CC1050-87F9-4C98-915C-11E100D40ECF}">
+							<Media>
+								<File Id="251935771"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="1872178638" Name="Play_Enemy_Spawn" ObjectPath="\Events\Default Work Unit\SFX_Enemy\Play_Enemy_Spawn" MaxAttenuation="100." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="1961676829" Name="Play_Hit_Heavy" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Hit_Heavy" DurationType="OneShot" DurationMin="0.070298" DurationMax="0.08857">
+					<IncludedMemoryFiles>
+						<File Id="1052085166" Language="SFX">
+							<ShortName>Designed, Stinger, Impact, Hit 03 SND11660.wav</ShortName>
+							<Path>SFX\Designed, Stinger, Impact, Hit 03 SND11660_B44B1D88.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="214873433" Name="Play_Hit_Laser" ObjectPath="\Events\Default Work Unit\SFX_Player\Special\Play_Hit_Laser" DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="2530960788" Name="Play_Hit_Light" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Hit_Light" DurationType="OneShot" DurationMin="0.047072" DurationMax="0.059307">
+					<IncludedMemoryFiles>
+						<File Id="267716606" Language="SFX">
+							<ShortName>Designed, Stinger, Impact, Hit 03 SND11660.wav</ShortName>
+							<Path>SFX\Designed, Stinger, Impact, Hit 03 SND11660_C4A3F606.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2636032077" Name="Play_Hit_Medium" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Hit_Medium" DurationType="OneShot" DurationMin="0.070937" DurationMax="0.089375">
+					<IncludedMemoryFiles>
+						<File Id="267716606" Language="SFX">
+							<ShortName>Designed, Stinger, Impact, Hit 03 SND11660.wav</ShortName>
+							<Path>SFX\Designed, Stinger, Impact, Hit 03 SND11660_C4A3F606.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="761032056" Name="Play_Hit_Rocket" ObjectPath="\Events\Default Work Unit\SFX_Player\Special\Play_Hit_Rocket" DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="4266205067" Name="Play_Hit_Slash" ObjectPath="\Events\Default Work Unit\SFX_Player\Special\Play_Hit_Slash" DurationType="OneShot" DurationMin="1.122521" DurationMax="1.122521">
+					<IncludedMemoryFiles>
+						<File Id="577578148" Language="SFX">
+							<ShortName>slash_hit.wav</ShortName>
+							<Path>SFX\slash_hit_04E71BA3.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3117375791" Name="Play_Loop_BGM" ObjectPath="\Events\Default Work Unit\Music\Play_Loop_BGM" DurationType="Infinite">
+					<IncludedMemoryFiles>
+						<File Id="32616440" Language="SFX">
+							<ShortName>Down to Earth~Proceed.wav</ShortName>
+							<Path>SFX\Down to Earth~Proceed_3555D221.wem</Path>
+						</File>
+						<File Id="695333951" Language="SFX">
+							<ShortName>Demo2_prev11_Corruption.wav</ShortName>
+							<Path>SFX\Demo2_prev11_Corruption_3555D221.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{5827878A-7850-4CDB-A443-E4CF718D56B0}">
+							<Media>
+								<File Id="695333951"/>
+							</Media>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{098AF00C-12B6-483B-8C6A-0C9B7D6121DF}">
+							<Media>
+								<File Id="32616440"/>
+							</Media>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{A4AC4E1D-E7B9-432C-89F8-119924BC9AC6}">
+							<Media>
+								<File Id="32616440"/>
+							</Media>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{A8442C9B-3357-4E5A-9638-B816E3630DC7}">
+							<Media>
+								<File Id="32616440"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+					<ActionSetState>
+						<ActionSetStateEntry Id="1125500713" Name="Intro" ObjectPath="\States\Default Work Unit\Player\InBattle\Intro"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2960522447" Name="Play_Loop_BGM2" ObjectPath="\Events\Default Work Unit\Music\Play_Loop_BGM2" DurationType="Infinite">
+					<IncludedMemoryFiles>
+						<File Id="84315774" Language="SFX">
+							<ShortName>You_Have_My_ApprehensionTechni_prev3.wav</ShortName>
+							<Path>SFX\You_Have_My_ApprehensionTechni_prev3_9EDFC787.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2452881750" Name="Play_Main_Menu_BGM" ObjectPath="\Events\Default Work Unit\Music\Play_Main_Menu_BGM" DurationType="Infinite">
+					<IncludedMemoryFiles>
+						<File Id="1061802915" Language="SFX">
+							<ShortName>Demo3_prev4.wav</ShortName>
+							<Path>SFX\Demo3_prev4_9EDFC787.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3743962922" Name="Play_Pickup_Explosive" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Pickup_Explosive" DurationType="OneShot" DurationMin="1.351667" DurationMax="1.351667">
+					<IncludedMemoryFiles>
+						<File Id="406925950" Language="SFX">
+							<ShortName>pickup_explosive.wav</ShortName>
+							<Path>SFX\pickup_explosive_04E71BA3.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="1485830418" Name="Play_Pickup_Shield" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Pickup_Shield" DurationType="OneShot" DurationMin="1.351667" DurationMax="1.351667">
+					<IncludedMemoryFiles>
+						<File Id="565496548" Language="SFX">
+							<ShortName>pickup_shield.wav</ShortName>
+							<Path>SFX\pickup_shield_04E71BA3.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="1043713978" Name="Play_Pickup_Slow" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Pickup_Slow" DurationType="OneShot" DurationMin="1.351667" DurationMax="1.351667">
+					<IncludedMemoryFiles>
+						<File Id="598322544" Language="SFX">
+							<ShortName>pickup_slow.wav</ShortName>
+							<Path>SFX\pickup_slow_04E71BA3.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3574541029" Name="Play_Reload_Bad" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Reload_Bad" DurationType="OneShot" DurationMin="0.269991" DurationMax="0.269991">
+					<IncludedMemoryFiles>
+						<File Id="912391227" Language="SFX">
+							<ShortName>reload_bad.wav</ShortName>
+							<Path>SFX\reload_bad_D2448FF8.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="250054459" Name="Play_Reload_Good" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Reload_Good" DurationType="OneShot" DurationMin="0.974133" DurationMax="0.974133">
+					<IncludedMemoryFiles>
+						<File Id="344122240" Language="SFX">
+							<ShortName>reload_good.wav</ShortName>
+							<Path>SFX\reload_good_A4EDB335.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="3750720176" Name="Play_Reload_Start" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Reload_Start" DurationType="OneShot" DurationMin="0.448563" DurationMax="0.448563">
+					<IncludedMemoryFiles>
+						<File Id="1019163490" Language="SFX">
+							<ShortName>reload_start.wav</ShortName>
+							<Path>SFX\reload_start_93FA6497.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2516359593" Name="Play_Shield_Break" ObjectPath="\Events\Default Work Unit\SFX_Player\Shield\Play_Shield_Break" DurationType="OneShot" DurationMin="1.1" DurationMax="1.1">
+					<IncludedMemoryFiles>
+						<File Id="451128172" Language="SFX">
+							<ShortName>Shield_Break.wav</ShortName>
+							<Path>SFX\Shield_Break_04E71BA3.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2519827833" Name="Play_Shield_Charge_loop" ObjectPath="\Events\Default Work Unit\SFX_Player\Shield\Play_Shield_Charge_loop" DurationType="Infinite">
+					<IncludedMemoryFiles>
+						<File Id="110912948" Language="SFX">
+							<ShortName>Shield_Charge_ramp.wav</ShortName>
+							<Path>SFX\Shield_Charge_ramp_1C04DC51.wem</Path>
+						</File>
+						<File Id="1034396495" Language="SFX">
+							<ShortName>Shield_Charge_loop_chime.wav</ShortName>
+							<Path>SFX\Shield_Charge_loop_chime_1C04DC51.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="21596217" Name="Play_Shield_Ready" ObjectPath="\Events\Default Work Unit\SFX_Player\Shield\Play_Shield_Ready" DurationType="OneShot" DurationMin="1.1" DurationMax="1.1">
+					<IncludedMemoryFiles>
+						<File Id="994860941" Language="SFX">
+							<ShortName>Shield_Ready.wav</ShortName>
+							<Path>SFX\Shield_Ready_6E4D477C.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2641650631" Name="Play_Shoot" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Shoot" DurationType="OneShot" DurationMin="0.298787" DurationMax="0.335377">
+					<IncludedMemoryFiles>
+						<File Id="298725091" Language="SFX">
+							<ShortName>shoot_basic.wav</ShortName>
+							<Path>SFX\shoot_basic_8D47C5C7.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="224523351" Name="Play_Shoot_Laser" ObjectPath="\Events\Default Work Unit\SFX_Player\Special\Play_Shoot_Laser" DurationType="OneShot" DurationMin="1.001042" DurationMax="1.001042">
+					<IncludedMemoryFiles>
+						<File Id="189262555" Language="SFX">
+							<ShortName>laser_shoot.wav</ShortName>
+							<Path>SFX\laser_shoot_04E71BA3.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2142503842" Name="Play_Shoot_Rocket" ObjectPath="\Events\Default Work Unit\SFX_Player\Special\Play_Shoot_Rocket" DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="30435441" Name="Play_Shoot_Slash" ObjectPath="\Events\Default Work Unit\SFX_Player\Special\Play_Shoot_Slash" DurationType="OneShot" DurationMin="0.840708" DurationMax="0.840708">
+					<IncludedMemoryFiles>
+						<File Id="469224268" Language="SFX">
+							<ShortName>slash_shoot.wav</ShortName>
+							<Path>SFX\slash_shoot_04E71BA3.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2005960223" Name="Play_Shoot_Special" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\Play_Shoot_Special" DurationType="OneShot" DurationMin="0.373715" DurationMax="0.49885">
+					<IncludedMemoryFiles>
+						<File Id="789605800" Language="SFX">
+							<ShortName>shoot_spec1.wav</ShortName>
+							<Path>SFX\shoot_spec1_F038AF32.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="4092689835" Name="Play_Stinger_Victory" ObjectPath="\Events\Default Work Unit\Music\Play_Stinger_Victory" DurationType="OneShot" DurationMin="0.824069" DurationMax="0.824069">
+					<IncludedMemoryFiles>
+						<File Id="994860941" Language="SFX">
+							<ShortName>Shield_Ready.wav</ShortName>
+							<Path>SFX\Shield_Ready_6E4D477C.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="2532225481" Name="Player_Foot" ObjectPath="\Events\Default Work Unit\SFX_Player\Player_Foot" DurationType="OneShot" DurationMin="0.318994" DurationMax="0.573454">
+					<IncludedMemoryFiles>
+						<File Id="47031425" Language="SFX">
+							<ShortName>footstep_concrete.wav</ShortName>
+							<Path>SFX\footstep_concrete_DA19F66D.wem</Path>
+						</File>
+						<File Id="65427084" Language="SFX">
+							<ShortName>footstep_concrete.wav</ShortName>
+							<Path>SFX\footstep_concrete_846F143E.wem</Path>
+						</File>
+						<File Id="168877044" Language="SFX">
+							<ShortName>footstep_concrete.wav</ShortName>
+							<Path>SFX\footstep_concrete_11275079.wem</Path>
+						</File>
+						<File Id="178378170" Language="SFX">
+							<ShortName>footstep_metal.wav</ShortName>
+							<Path>SFX\footstep_metal_ACBA60D2.wem</Path>
+						</File>
+						<File Id="214108869" Language="SFX">
+							<ShortName>footstep_metal.wav</ShortName>
+							<Path>SFX\footstep_metal_1C75FD39.wem</Path>
+						</File>
+						<File Id="271677507" Language="SFX">
+							<ShortName>footstep_grass.wav</ShortName>
+							<Path>SFX\footstep_grass_68C19D4C.wem</Path>
+						</File>
+						<File Id="334720165" Language="SFX">
+							<ShortName>footstep_grass.wav</ShortName>
+							<Path>SFX\footstep_grass_B9CD2FBB.wem</Path>
+						</File>
+						<File Id="389600558" Language="SFX">
+							<ShortName>footstep_grass.wav</ShortName>
+							<Path>SFX\footstep_grass_F25947C1.wem</Path>
+						</File>
+						<File Id="428104714" Language="SFX">
+							<ShortName>footstep_metal.wav</ShortName>
+							<Path>SFX\footstep_metal_E24DB23B.wem</Path>
+						</File>
+						<File Id="431731961" Language="SFX">
+							<ShortName>footstep_metal.wav</ShortName>
+							<Path>SFX\footstep_metal_AC86FE7E.wem</Path>
+						</File>
+						<File Id="630883495" Language="SFX">
+							<ShortName>footstep_concrete.wav</ShortName>
+							<Path>SFX\footstep_concrete_08FE20D9.wem</Path>
+						</File>
+						<File Id="803450565" Language="SFX">
+							<ShortName>footstep_concrete.wav</ShortName>
+							<Path>SFX\footstep_concrete_56C10D2A.wem</Path>
+						</File>
+						<File Id="878756682" Language="SFX">
+							<ShortName>footstep_grass.wav</ShortName>
+							<Path>SFX\footstep_grass_4FA33AC1.wem</Path>
+						</File>
+						<File Id="921461888" Language="SFX">
+							<ShortName>footstep_metal.wav</ShortName>
+							<Path>SFX\footstep_metal_26614074.wem</Path>
+						</File>
+						<File Id="1032843635" Language="SFX">
+							<ShortName>footstep_grass.wav</ShortName>
+							<Path>SFX\footstep_grass_7738161C.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+					<DefaultSwitchValue>{1EFAA27C-EE75-4452-92D3-3A012A5C2DFB}</DefaultSwitchValue>
+					<SwitchContainers>
+						<SwitchContainer SwitchValue="{1910EE25-7AA5-4DEB-8A08-0C29B8B5C72B}">
+							<Media>
+								<File Id="271677507"/>
+								<File Id="334720165"/>
+								<File Id="389600558"/>
+								<File Id="878756682"/>
+								<File Id="1032843635"/>
+							</Media>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{1EFAA27C-EE75-4452-92D3-3A012A5C2DFB}">
+							<Media>
+								<File Id="47031425"/>
+								<File Id="65427084"/>
+								<File Id="168877044"/>
+								<File Id="630883495"/>
+								<File Id="803450565"/>
+							</Media>
+						</SwitchContainer>
+						<SwitchContainer SwitchValue="{969C6BDA-A40B-4E96-BCB0-03A09BC27F7D}">
+							<Media>
+								<File Id="178378170"/>
+								<File Id="214108869"/>
+								<File Id="428104714"/>
+								<File Id="431731961"/>
+								<File Id="921461888"/>
+							</Media>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="3679762312" Name="Resume_All" ObjectPath="\Events\Default Work Unit\General\Resume_All" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="452547817" Name="Stop_all" ObjectPath="\Events\Default Work Unit\General\Stop_all" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="2477713992" Name="Stop_Ambience" ObjectPath="\Events\Default Work Unit\Ambience\Stop_Ambience" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="483620493" Name="Stop_Enemy_Idle" ObjectPath="\Events\Default Work Unit\SFX_Enemy\Stop_Enemy_Idle" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="3577885225" Name="Stop_Loop_BGM" ObjectPath="\Events\Default Work Unit\Music\Stop_Loop_BGM" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="3761567417" Name="Stop_Loop_BGM2" ObjectPath="\Events\Default Work Unit\Music\Stop_Loop_BGM2" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="980688720" Name="Stop_Main_Menu_BGM" ObjectPath="\Events\Default Work Unit\Music\Stop_Main_Menu_BGM" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="1123108007" Name="Stop_Shield_Charge_loop" ObjectPath="\Events\Default Work Unit\SFX_Player\Shield\Stop_Shield_Charge_loop" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0."/>
+				<Event Id="3760223468" Name="TEST_ShieldFull" ObjectPath="\Events\Default Work Unit\SFX_Player\Shield\TEST_ShieldFull" MaxAttenuation="0." DurationType="OneShot" DurationMin="0." DurationMax="0.">
+					<ActionPostEvent>
+						<ActionPostEventEntry Id="21596217" Name="Play_Shield_Ready" ObjectPath="\Events\Default Work Unit\SFX_Player\Shield\Play_Shield_Ready"/>
+						<ActionPostEventEntry Id="1123108007" Name="Stop_Shield_Charge_loop" ObjectPath="\Events\Default Work Unit\SFX_Player\Shield\Stop_Shield_Charge_loop"/>
+						<ActionPostEventEntry Id="2516359593" Name="Play_Shield_Break" ObjectPath="\Events\Default Work Unit\SFX_Player\Shield\Play_Shield_Break"/>
+						<ActionPostEventEntry Id="2519827833" Name="Play_Shield_Charge_loop" ObjectPath="\Events\Default Work Unit\SFX_Player\Shield\Play_Shield_Charge_loop"/>
+					</ActionPostEvent>
+				</Event>
+				<Event Id="1028612763" Name="TEST_Shoot_Sequence" ObjectPath="\Events\Default Work Unit\SFX_Player\Weapon\TEST_Shoot_Sequence" DurationType="OneShot" DurationMin="3.474133" DurationMax="3.474133">
+					<IncludedMemoryFiles>
+						<File Id="267716606" Language="SFX">
+							<ShortName>Designed, Stinger, Impact, Hit 03 SND11660.wav</ShortName>
+							<Path>SFX\Designed, Stinger, Impact, Hit 03 SND11660_C4A3F606.wem</Path>
+						</File>
+						<File Id="344122240" Language="SFX">
+							<ShortName>reload_good.wav</ShortName>
+							<Path>SFX\reload_good_A4EDB335.wem</Path>
+						</File>
+						<File Id="789605800" Language="SFX">
+							<ShortName>shoot_spec1.wav</ShortName>
+							<Path>SFX\shoot_spec1_F038AF32.wem</Path>
+						</File>
+						<File Id="1019163490" Language="SFX">
+							<ShortName>reload_start.wav</ShortName>
+							<Path>SFX\reload_start_93FA6497.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+				</Event>
+				<Event Id="231266498" Name="ToBattle_Loop_BGM" ObjectPath="\Events\Default Work Unit\Music\ToBattle_Loop_BGM" DurationType="OneShot" DurationMin="0.496624" DurationMax="0.496624">
+					<IncludedMemoryFiles>
+						<File Id="65477075" Language="SFX">
+							<ShortName>slash_shoot.wav</ShortName>
+							<Path>SFX\slash_shoot_8A696FF2.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+					<ActionSetState>
+						<ActionSetStateEntry Id="2937832959" Name="Battle" ObjectPath="\States\Default Work Unit\Player\InBattle\Battle"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2275113175" Name="ToExplore_Loop_BGM" ObjectPath="\Events\Default Work Unit\Music\ToExplore_Loop_BGM" DurationType="OneShot" DurationMin="0.751322" DurationMax="0.843331">
+					<IncludedMemoryFiles>
+						<File Id="994860941" Language="SFX">
+							<ShortName>Shield_Ready.wav</ShortName>
+							<Path>SFX\Shield_Ready_6E4D477C.wem</Path>
+						</File>
+					</IncludedMemoryFiles>
+					<ActionSetState>
+						<ActionSetStateEntry Id="579523862" Name="Explore" ObjectPath="\States\Default Work Unit\Player\InBattle\Explore"/>
+					</ActionSetState>
+				</Event>
+			</IncludedEvents>
+			<GameParameters>
+				<GameParameter Id="2701210097" Name="Shield_Charge" ObjectPath="\Game Parameters\Default Work Unit\Player\Shield_Charge"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="579523862" Name="Explore" ObjectPath="\States\Default Work Unit\Player\InBattle\Explore" GUID="{098AF00C-12B6-483B-8C6A-0C9B7D6121DF}">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="717651098" Name="InBattle" ObjectPath="\States\Default Work Unit\Player\InBattle" GUID="{8A081640-FADE-43AC-B400-D46E45C64519}">
+					<States>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\Player\InBattle\None" GUID="{A4AC4E1D-E7B9-432C-89F8-119924BC9AC6}"/>
+						<State Id="2937832959" Name="Battle" ObjectPath="\States\Default Work Unit\Player\InBattle\Battle" GUID="{5827878A-7850-4CDB-A443-E4CF718D56B0}"/>
+						<State Id="579523862" Name="Explore" ObjectPath="\States\Default Work Unit\Player\InBattle\Explore" GUID="{098AF00C-12B6-483B-8C6A-0C9B7D6121DF}"/>
+						<State Id="1125500713" Name="Intro" ObjectPath="\States\Default Work Unit\Player\InBattle\Intro" GUID="{A8442C9B-3357-4E5A-9638-B816E3630DC7}"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="1125500713" Name="Intro" ObjectPath="\States\Default Work Unit\Player\InBattle\Intro" GUID="{A8442C9B-3357-4E5A-9638-B816E3630DC7}">
+					<States/>
+				</StateGroup>
+				<StateGroup Id="2937832959" Name="Battle" ObjectPath="\States\Default Work Unit\Player\InBattle\Battle" GUID="{5827878A-7850-4CDB-A443-E4CF718D56B0}">
+					<States/>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="3696829535" Name="AmmoType" ObjectPath="\Switches\Default Work Unit\Player\AmmoType" GUID="{B1C58CC3-EB61-407F-96C7-CB17C3F0AD67}">
+					<Switches>
+						<Switch Id="24148789" Name="AmmoLight" ObjectPath="\Switches\Default Work Unit\Player\AmmoType\AmmoLight" GUID="{981AD09E-A793-451C-8D91-2FF83B29722F}"/>
+						<Switch Id="3432736818" Name="AmmoMedium" ObjectPath="\Switches\Default Work Unit\Player\AmmoType\AmmoMedium" GUID="{30118926-17E6-46B9-9BB9-B3A500D34660}"/>
+						<Switch Id="4182298752" Name="AmmoHeavy" ObjectPath="\Switches\Default Work Unit\Player\AmmoType\AmmoHeavy" GUID="{43848222-103E-4334-ABBC-ECD2525AB0E6}"/>
+					</Switches>
+				</SwitchGroup>
+				<SwitchGroup Id="3807720919" Name="EnemyType" ObjectPath="\Switches\Default Work Unit\Enemy\EnemyType" GUID="{374E339C-891F-415A-AE09-D7013E919FEC}">
+					<Switches>
+						<Switch Id="435683046" Name="EnemySolo" ObjectPath="\Switches\Default Work Unit\Enemy\EnemyType\EnemySolo" GUID="{2F705E3C-0AA5-4E59-A223-7274AB01DD72}"/>
+						<Switch Id="4094073337" Name="EnemyTrio" ObjectPath="\Switches\Default Work Unit\Enemy\EnemyType\EnemyTrio" GUID="{685D418B-898C-48AB-958E-0A48F4F3DD5C}"/>
+						<Switch Id="2126059160" Name="EnemyPack" ObjectPath="\Switches\Default Work Unit\Enemy\EnemyType\EnemyPack" GUID="{03CC1050-87F9-4C98-915C-11E100D40ECF}"/>
+					</Switches>
+				</SwitchGroup>
+				<SwitchGroup Id="3865314626" Name="Material" ObjectPath="\Switches\Default Work Unit\Player\Material" GUID="{A02749D1-DBD4-4276-9B17-B3793538DEEB}">
+					<Switches>
+						<Switch Id="2473969246" Name="Metal" ObjectPath="\Switches\Default Work Unit\Player\Material\Metal" GUID="{969C6BDA-A40B-4E96-BCB0-03A09BC27F7D}"/>
+						<Switch Id="4248645337" Name="Grass" ObjectPath="\Switches\Default Work Unit\Player\Material\Grass" GUID="{1910EE25-7AA5-4DEB-8A08-0C29B8B5C72B}"/>
+						<Switch Id="841620460" Name="Concrete" ObjectPath="\Switches\Default Work Unit\Player\Material\Concrete" GUID="{1EFAA27C-EE75-4452-92D3-3A012A5C2DFB}"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+	</SoundBanks>
+</SoundBanksInfo>

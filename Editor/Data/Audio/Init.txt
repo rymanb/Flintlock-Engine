@@ -1,0 +1,61 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	529726550	Env			\Default Work Unit\Player\Env	
+	717651098	InBattle			\Default Work Unit\Player\InBattle	
+	2329468998	CurrentMusicTrack			\Default Work Unit\Music\CurrentMusicTrack	
+	4116234116	TrackD_MusicSegments			\Default Work Unit\Music\TrackD_MusicSegments	
+
+State	ID	Name	State Group			Notes
+	748895195	None	Env			
+	2730119150	Outdoors	Env			
+	4103860031	Indoors	Env			
+	579523862	Explore	InBattle			
+	748895195	None	InBattle			
+	1125500713	Intro	InBattle			
+	2937832959	Battle	InBattle			
+	748895195	None	CurrentMusicTrack			
+	3028960192	Track_C	CurrentMusicTrack			
+	3028960193	Track_B	CurrentMusicTrack			
+	3028960194	Track_A	CurrentMusicTrack			
+	3028960199	Track_D	CurrentMusicTrack			
+	691006007	Loop	TrackD_MusicSegments			
+	748895195	None	TrackD_MusicSegments			
+	3293087208	IntroC	TrackD_MusicSegments			
+	3293087209	IntroB	TrackD_MusicSegments			
+	3293087210	IntroA	TrackD_MusicSegments			
+
+Custom State	ID	Name	State Group	Owner		Notes
+	520586419	Outdoors	Env	\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX\FX_Environmental		
+	715110078	Indoors	Env	\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX\FX_Environmental		
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	2107241937	Settings_Ambience			\Default Work Unit\Audio\Settings\Settings_Ambience	
+	2567900547	High_Band_Occupy			\Default Work Unit\Audio\High_Band_Occupy	
+	2695182030	Settings_Music			\Default Work Unit\Audio\Settings\Settings_Music	
+	2701210097	Shield_Charge			\Default Work Unit\Player\Shield_Charge	
+	3767114630	Settings_SFX			\Default Work Unit\Audio\Settings\Settings_SFX	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	85412153	Ambience			\Default Work Unit\Master Audio Bus\Ambience	
+	393239870	SFX			\Default Work Unit\Master Audio Bus\SFX	
+	679636833	MenuMusic			\Default Work Unit\Master Audio Bus\Music\MenuMusic	
+	1069431850	Player			\Default Work Unit\Master Audio Bus\SFX\Player	
+	1229948536	Environment			\Default Work Unit\Master Audio Bus\Ambience\Environment	
+	1321655446	LevelMusic			\Default Work Unit\Master Audio Bus\Music\LevelMusic	
+	1551306167	UI			\Default Work Unit\Master Audio Bus\SFX\UI	
+	2299321487	Enemy			\Default Work Unit\Master Audio Bus\SFX\Enemy	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+	3991942870	Music			\Default Work Unit\Master Audio Bus\Music	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	460826502	FX_Environmental			\Default Work Unit\Master Audio Bus\SFX\FX_Environmental	
+
+Effect plug-ins	ID	Name	Type				Notes
+	48620415	Have_U_Ever_Been_Outside	Wwise RoomVerb			
+	1144018367	Plate_Large	Wwise RoomVerb			
+	2791153688	Hall_Small	Wwise RoomVerb			
+	2924467617	High_Band	Wwise Parametric EQ			
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+

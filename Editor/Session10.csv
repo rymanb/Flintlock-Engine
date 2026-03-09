@@ -1,0 +1,297 @@
+Level 1,Data
+Actions
+Deaths
+Ranged,1
+Room 1,1
+Total Death,1
+Time
+Time in Room 2 (Death),00:00s
+Total Run Time,00:16s
+Time in Room 1 (Death),00:07s
+Time in Room 3 (Death),00:00s
+Level 1,Data
+Actions
+Reloading - Empty Clip,1
+Switched to Explosive Ammo,1
+Explosive Pickup,1
+Sweet Spot Reload,1
+Deaths
+Time
+Boss Level,Data
+Actions
+Reloading - Empty Clip,2
+Sweet Spot Reload,2
+Deaths
+Time
+Boss Level,Data
+Actions
+Switched to Explosive Ammo,2
+Explosive Pickup,3
+Reloading - Empty Clip,32
+Sweet Spot Reload,32
+Reloading - Ammo Remaining,3
+Slow Pickup,6
+Used Damage Explosion,9
+Switched to Regular Ammo,3
+Failed Reload,3
+Shield Pickup,2
+Switched to Slow Ammo,1
+Used Slow Explosion,5
+Switched to Shield Ammo,1
+Used Shield Ability,5
+Deaths
+Time
+Time in Room 1 (Cleared),04:11s
+Boss Level,Data
+Actions
+Reloading - Empty Clip,2
+Sweet Spot Reload,2
+Deaths
+Time
+Tutorial,Data
+Actions
+Switched to Explosive Ammo,1
+Explosive Pickup,1
+Reloading - Empty Clip,5
+Sweet Spot Reload,5
+Reloading - Ammo Remaining,1
+Shield Pickup,2
+Slow Pickup,1
+Used Damage Explosion,1
+Switched to Regular Ammo,1
+Failed Reload,1
+Deaths
+Time
+Time in Room 1 (Cleared),00:13s
+Time in Room 2 (Cleared),00:24s
+Tutorial,Data
+Actions
+Reloading - Empty Clip,5
+Switched to Explosive Ammo,1
+Explosive Pickup,2
+Reloading - Ammo Remaining,2
+Failed Reload,1
+Shield Pickup,2
+Slow Pickup,2
+Sweet Spot Reload,6
+Used Damage Explosion,2
+Switched to Slow Ammo,2
+Used Slow Explosion,2
+Switched to Regular Ammo,1
+Deaths
+Time
+Time in Room 1 (Cleared),00:05s
+Time in Room 2 (Cleared),00:18s
+Time in Room 3 (Cleared),00:40s
+Boss Level,Data
+Actions
+Switched to Explosive Ammo,1
+Explosive Pickup,1
+Reloading - Empty Clip,10
+Sweet Spot Reload,11
+Reloading - Ammo Remaining,2
+Used Damage Explosion,1
+Failed Reload,1
+Slow Pickup,1
+Switched to Slow Ammo,1
+Used Slow Explosion,1
+Switched to Regular Ammo,1
+Deaths
+Ranged,2
+Room 1,2
+Total Death,2
+Time
+Total Run Time,05:46s
+Time in Room 1 (Death),00:08s
+Boss Level,Data
+Actions
+Reloading - Empty Clip,2
+Sweet Spot Reload,3
+Reloading - Ammo Remaining,1
+Deaths
+Time
+Boss Level,Data
+Actions
+Switched to Explosive Ammo,1
+Explosive Pickup,1
+Reloading - Empty Clip,6
+Sweet Spot Reload,5
+Failed Reload,1
+Slow Pickup,1
+Switched to Regular Ammo,1
+Deaths
+Time
+Boss Level,Data
+Actions
+Reloading - Empty Clip,4
+Sweet Spot Reload,5
+Reloading - Ammo Remaining,1
+Deaths
+Time
+Time in Room 1 (Death),02:32s
+Boss Level,Data
+Actions
+Used Shield Ability,4
+Reloading - Ammo Remaining,7
+Failed Reload,5
+Sweet Spot Reload,33
+Switched to Shield Ammo,1
+Reloading - Empty Clip,31
+Shield Pickup,4
+Switched to Regular Ammo,3
+Explosive Pickup,5
+Switched to Explosive Ammo,2
+Used Damage Explosion,7
+Deaths
+Ranged,2
+Room 1,2
+Total Death,2
+Time
+Total Run Time,02:16s
+Time in Room 1 (Death),01:12s
+Boss Level,Data
+Actions
+Switched to Explosive Ammo,2
+Explosive Pickup,3
+Reloading - Empty Clip,22
+Sweet Spot Reload,22
+Used Damage Explosion,17
+Shield Pickup,4
+Slow Pickup,4
+Switched to Regular Ammo,4
+Switched to Slow Ammo,1
+Used Slow Explosion,2
+Switched to Shield Ammo,1
+Used Shield Ability,12
+Deaths
+Swarm,1
+Room 1,1
+Total Death,1
+Time
+Total Run Time,06:07s
+Time in Room 1 (Death),03:50s
+Boss Level,Data
+Actions
+Reloading - Ammo Remaining,4
+Failed Reload,2
+Switched to Slow Ammo,1
+Reloading - Empty Clip,5
+Used Slow Explosion,1
+Sweet Spot Reload,7
+Shield Pickup,1
+Slow Pickup,2
+Switched to Regular Ammo,2
+Switched to Shield Ammo,1
+Used Shield Ability,4
+Deaths
+Time
+Boss Level,Data
+Actions
+Switched to Slow Ammo,3
+Reloading - Empty Clip,31
+Used Slow Explosion,10
+Sweet Spot Reload,34
+Reloading - Ammo Remaining,8
+Slow Pickup,6
+Failed Reload,5
+Switched to Regular Ammo,5
+Shield Pickup,5
+Explosive Pickup,3
+Switched to Explosive Ammo,1
+Used Damage Explosion,1
+Switched to Shield Ammo,1
+Used Shield Ability,4
+Deaths
+Time
+Time in Room 1 (Death),02:48s
+Boss Level,Data
+Actions
+Switched to Slow Ammo,1
+Reloading - Empty Clip,4
+Failed Reload,2
+Used Slow Explosion,1
+Sweet Spot Reload,3
+Slow Pickup,1
+Reloading - Ammo Remaining,1
+Switched to Regular Ammo,1
+Deaths
+Ranged,1
+Room 1,1
+Total Death,1
+Time
+Total Run Time,03:31s
+Time in Room 1 (Death),00:07s
+Boss Level,Data
+Actions
+Switched to Shield Ammo,1
+Switched to Explosive Ammo,3
+Explosive Pickup,7
+Reloading - Empty Clip,23
+Sweet Spot Reload,20
+Failed Reload,3
+Shield Pickup,2
+Used Damage Explosion,15
+Used Shield Ability,2
+Switched to Regular Ammo,3
+Slow Pickup,2
+Deaths
+Time
+Time in Room 1 (Cleared),03:27s
+Boss Level,Data
+Actions
+Switched to Explosive Ammo,3
+Explosive Pickup,4
+Reloading - Empty Clip,82
+Sweet Spot Reload,84
+Used Damage Explosion,15
+Passed Reload,2
+Reloading - Ammo Remaining,12
+Failed Reload,8
+Switched to Regular Ammo,4
+Slow Pickup,4
+Shield Pickup,7
+Switched to Slow Ammo,2
+Used Slow Explosion,3
+Switched to Shield Ammo,1
+Used Shield Ability,3
+Deaths
+Total Death,2
+Melee,1
+Room 1,2
+Ranged,1
+Time
+Total Run Time,05:46s
+Time in Room 1 (Death),00:22s
+Time in Room 1 (Cleared),03:14s
+Boss Level,Data
+Actions
+Reloading - Empty Clip,3
+Sweet Spot Reload,3
+Deaths
+Time
+Boss Level,Data
+Actions
+Reloading - Ammo Remaining,3
+Sweet Spot Reload,13
+Explosive Pickup,2
+Switched to Slow Ammo,2
+Reloading - Empty Clip,12
+Failed Reload,2
+Slow Pickup,2
+Switched to Regular Ammo,2
+Switched to Explosive Ammo,2
+Used Damage Explosion,5
+Shield Pickup,1
+Switched to Shield Ammo,1
+Used Shield Ability,1
+Deaths
+Time
+Time in Room 1 (Death),01:46s
+Tutorial,Data
+Actions
+Reloading - Ammo Remaining,3
+Sweet Spot Reload,5
+Reloading - Empty Clip,2
+Deaths
+Time
+Time in Room 1 (Cleared),00:04s

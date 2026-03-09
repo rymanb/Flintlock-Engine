@@ -1,0 +1,79 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": -200.0,
+      "PosY":  -1600,
+      "ScaleX": 100.0,
+      "ScaleY": 100.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Physics"
+    },
+    {
+      "type": "BehaviourPlayer",
+      "Curr": -1,
+      "Next": 0,
+      "deathTimer" : 3.0,
+      "speed": 300,
+      "iTime": 0.5,
+      "regenTime": 5.0
+    },
+    {
+      "type": "ColliderEnvironment",
+      "cType": 1,
+      "cRidgidBody": 1,
+      "Width": 30,
+      "Height": 30,
+      "OffsetX": 0,
+      "OffsetY": -46
+    },
+    {
+      "type": "ColliderHurt",
+      "cType": 2,
+      "cRidgidBody": 1,
+      "Width": 35,
+      "Height": 67,
+      "OffsetX": 0,
+      "OffsetY": -2
+    },
+    {
+      "type": "Collider",
+      "cType": 1,
+      "cRidgidBody": 1,
+      "Width": 30,
+      "Height": 30,
+      "OffsetX": 0,
+      "OffsetY": -20
+    },
+    
+    {
+      "type": "Tag",
+      "Tag": "Player"
+    },
+    {
+      "type": "HealthPool",
+      "Max": 1,
+      "Curr": -1
+    },
+    {
+      "type": "ShieldPool",
+      "Max": 2,
+      "Curr": -1
+    },
+    {
+      "type": "AmmoPool",
+      "Max": 10,
+      "Curr": -1,
+      "MaxCharge": 12,
+      "CurrCharge": 0
+    },
+    {
+      "type": "Audio",
+      "Name": "StdListener"
+    }
+  ]
+}
+
+    

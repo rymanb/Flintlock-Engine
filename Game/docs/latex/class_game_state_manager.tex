@@ -1,0 +1,78 @@
+\hypertarget{class_game_state_manager}{}\section{Game\+State\+Manager Class Reference}
+\label{class_game_state_manager}\index{GameStateManager@{GameStateManager}}
+
+
+Manager for game state handeling.  
+
+
+
+
+{\ttfamily \#include $<$Game\+State\+Manager.\+h$>$}
+
+Inheritance diagram for Game\+State\+Manager\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_game_state_manager}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_game_state_manager_a485597bf84b3ebdb4b858cf2623e9c6e}\label{class_game_state_manager_a485597bf84b3ebdb4b858cf2623e9c6e}} 
+void \mbox{\hyperlink{class_game_state_manager_a485597bf84b3ebdb4b858cf2623e9c6e}{Init}} () override
+\begin{DoxyCompactList}\small\item\em Initialize the game state manager. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_game_state_manager_aed70898f6bfb87ca45428c7b3375accc}\label{class_game_state_manager_aed70898f6bfb87ca45428c7b3375accc}} 
+void \mbox{\hyperlink{class_game_state_manager_aed70898f6bfb87ca45428c7b3375accc}{Update}} () override
+\begin{DoxyCompactList}\small\item\em Update the game state manager. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_game_state_manager_a525dca1cd5309b018147f9d382b8a53d}\label{class_game_state_manager_a525dca1cd5309b018147f9d382b8a53d}} 
+void \mbox{\hyperlink{class_game_state_manager_a525dca1cd5309b018147f9d382b8a53d}{Shutdown}} () override
+\begin{DoxyCompactList}\small\item\em Shutdown the game state manager. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_game_state_manager_a8dc31341a72e02f4313bdcbbf6d9adac}\label{class_game_state_manager_a8dc31341a72e02f4313bdcbbf6d9adac}} 
+static bool \mbox{\hyperlink{class_game_state_manager_a8dc31341a72e02f4313bdcbbf6d9adac}{Is\+Restarting}} ()
+\begin{DoxyCompactList}\small\item\em Determine if the current game state is being restarted. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_game_state_manager_afa12ffb80d0e69dcf01a15ad1ddfc474}\label{class_game_state_manager_afa12ffb80d0e69dcf01a15ad1ddfc474}} 
+static bool \mbox{\hyperlink{class_game_state_manager_afa12ffb80d0e69dcf01a15ad1ddfc474}{Is\+Running}} ()
+\begin{DoxyCompactList}\small\item\em Determine if the game is still running. \end{DoxyCompactList}\item 
+static void \mbox{\hyperlink{class_game_state_manager_a8b5718d81e26fed65159d63f2b3aadfe}{Set\+Next\+State}} (Gs next\+State)
+\item 
+\mbox{\Hypertarget{class_game_state_manager_a9790444b8e50134534b116a552bffd16}\label{class_game_state_manager_a9790444b8e50134534b116a552bffd16}} 
+static \mbox{\hyperlink{class_game_state_manager}{Game\+State\+Manager}} $\ast$ {\bfseries Instance} ()
+\end{DoxyCompactItemize}
+\subsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_game_state_manager_af367f6184d563bf4ea9fe2313fea66cd}\label{class_game_state_manager_af367f6184d563bf4ea9fe2313fea66cd}} 
+static Gs {\bfseries current} = Gs\+::\+Invalid
+\item 
+\mbox{\Hypertarget{class_game_state_manager_a30f2adb122d420bab2bbe45e8892964d}\label{class_game_state_manager_a30f2adb122d420bab2bbe45e8892964d}} 
+static Gs {\bfseries previous} = Gs\+::\+Invalid
+\item 
+\mbox{\Hypertarget{class_game_state_manager_ac6c9ee55705a01988b2e1c29729d1e76}\label{class_game_state_manager_ac6c9ee55705a01988b2e1c29729d1e76}} 
+static Gs {\bfseries next} = Gs\+::\+Initial
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Manager for game state handeling. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_game_state_manager_a8b5718d81e26fed65159d63f2b3aadfe}\label{class_game_state_manager_a8b5718d81e26fed65159d63f2b3aadfe}} 
+\index{GameStateManager@{GameStateManager}!SetNextState@{SetNextState}}
+\index{SetNextState@{SetNextState}!GameStateManager@{GameStateManager}}
+\subsubsection{\texorpdfstring{SetNextState()}{SetNextState()}}
+{\footnotesize\ttfamily void Game\+State\+Manager\+::\+Set\+Next\+State (\begin{DoxyParamCaption}\item[{Gs}]{next\+State }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Set the next game state to run. 
+\begin{DoxyParams}{Parameters}
+{\em next\+State} & Id of next state to go to \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/Game\+State\+Manager.\+h\item 
+src/Game\+State\+Manager.\+cpp\end{DoxyCompactItemize}

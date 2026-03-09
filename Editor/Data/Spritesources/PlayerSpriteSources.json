@@ -1,0 +1,34 @@
+{
+    "Entry": "PlayerWalk",
+    "SpriteSource": [
+      {
+        "Name": "PlayerWalk",
+        "Texture": "ch_anim_ss_PlayerWalk_Ver2_Head_Clean",
+        "Cols": 15,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerStrafe",
+        "Texture": "ch_anim_ss_Playerstrafe_V2",
+        "Cols": 15,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerDeath",
+        "Texture": "ch_anim_ss_PlayerDeath_Ver2",
+        "Cols": 6,
+        "Rows": 6,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerIdle",
+        "Texture": "ch_anim_ss_PlayerStand",
+        "Cols": 4,
+        "Rows": 4 ,
+        "Transparent": true
+      }
+    ]
+}
+  

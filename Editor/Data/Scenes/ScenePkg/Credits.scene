@@ -1,0 +1,29 @@
+{
+    "list": [
+        {
+            "path": "Game Logo",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "Team Logo",
+            "active": 1,
+            "main game": 0
+        },
+        {
+            "path": "Credits",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "Thanks",
+            "active": 0,
+            "main game": 0
+        },
+        {
+            "path": "Button",
+            "active": 1,
+            "main game": 0
+        }
+    ]
+}

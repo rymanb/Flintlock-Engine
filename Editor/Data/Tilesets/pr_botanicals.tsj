@@ -1,0 +1,25 @@
+{ "columns":3,
+ "image":"..\/Textures\/env_pr_ss_PlantPropsRecolored.png",
+ "imageheight":384,
+ "imagewidth":384,
+ "margin":0,
+ "name":"pr_botanicals",
+ "properties":[
+        {
+         "name":"background",
+         "type":"bool",
+         "value":false
+        }, 
+        {
+         "name":"transparent",
+         "type":"bool",
+         "value":true
+        }],
+ "spacing":0,
+ "tilecount":9,
+ "tiledversion":"1.8.4",
+ "tileheight":128,
+ "tilewidth":128,
+ "type":"tileset",
+ "version":"1.8"
+}

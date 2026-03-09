@@ -1,0 +1,27 @@
+{
+    "Entry": "EnemyWalk",
+    "SpriteSource": [
+      {
+        "Name": "EnemyWalk",
+        "Texture": "prx_en_anim_ss_MeleeEnemyIdleAndMove",
+        "Cols": 12,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "EnemyAttack",
+        "Texture": "prx_en_anim_ss_MeleeEnemyAttackRecolored",
+        "Cols": 13,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "EnemyDeath",
+        "Texture": "prx_en_anim_ss_MeleeEnemyDeathRecolored",
+        "Cols": 10,
+        "Rows": 16,
+        "Transparent": true
+      }
+    ]
+}
+  

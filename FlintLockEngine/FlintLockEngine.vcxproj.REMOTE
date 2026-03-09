@@ -1,0 +1,489 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{171aaa4f-c809-45a3-9a68-44b6ded3afc4}</ProjectGuid>
+    <RootNamespace>FlintLockEngine</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>$(SolutionDir)Dependancies\include\Wwise\AK\samples\Win32;$(SolutionDir)Dependancies\include\Wwise\AK;$(SolutionDir)Dependancies\include\Wwise;$(SolutionDir)Dependancies\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)Dependancies\lib;$(SolutionDir)Dependancies\lib\Wwise\$(configuration)\lib;$(SolutionDir)Dependancies\lib\Wwise\$(configuration)\bin;$(LibraryPath)</LibraryPath>
+    <OutDir>$(SolutionDir)bin\$(Configuration)-$(Platform)\$(ProjectName)\</OutDir>
+    <IntDir>$(SolutionDir)bin-int\$(Configuration)-$(Platform)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName)_$(PlatformTarget).pch</PrecompiledHeaderOutputFile>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy "$(SolutionDir)bin\Debug-x64\FlintLockEngine\FlintlockEngine.dll" "$(SolutionDir)bin\Debug-x64\Game\"</Command>
+    </PostBuildEvent>
+    <PreBuildEvent>
+      <Command>rd /s /q  "$(SolutionDir)bin\Debug-x64\"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName)_$(PlatformTarget).pch</PrecompiledHeaderOutputFile>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy "$(SolutionDir)bin\Debug-x64\FlintLockEngine\FlintlockEngine.dll" "$(SolutionDir)bin\Debug-x64\Game\"</Command>
+    </PostBuildEvent>
+    <PreBuildEvent>
+      <Command>rd /s /q  "$(SolutionDir)bin\Debug-x64\"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level2</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>FL_BUILD_DLL;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName)_$(PlatformTarget).pch</PrecompiledHeaderOutputFile>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <AdditionalOptions>/std:c++20 %(AdditionalOptions)</AdditionalOptions>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <DisableSpecificWarnings>4251;4005;4067;28251;5043</DisableSpecificWarnings>
+      <OpenMPSupport>true</OpenMPSupport>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>glfw3.lib;opengl32.lib;AkSoundEngine.lib;AkMemoryMgr.lib;AkStreamMgr.lib;AkMusicEngine.lib;CommunicationCentral.lib;AkSpatialAudio.lib;AkAudioInputSource.lib;ws2_32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy "$(SolutionDir)bin\Debug-x64\FlintLockEngine\FlintlockEngine.dll" "$(SolutionDir)bin\Debug-x64\Game\" /y
+xcopy "$(SolutionDir)bin\Debug-x64\FlintLockEngine\FlintlockEngine.dll" "$(SolutionDir)bin\Debug-x64\Editor\" /y
+xcopy "$(SolutionDir)bin\Debug-x64\FlintLockEngine\FlintlockEngine.lib" "$(SolutionDir)Editor\FLDependancies" /s /r /y /q
+xcopy "$(SolutionDir)\FlintLockEngine\src" "$(SolutionDir)Editor\FLDependancies\inc" /s /r /y /q
+xcopy "$(SolutionDir)Dependancies\lib\Wwise\$(configuration)\bin\AkSoundEngineDLL.dll" "$(SolutionDir)bin\Debug-x64\Game\" /s /r /y /q
+xcopy "$(SolutionDir)Dependancies\lib\lua54\lua54.dll"  "$(SolutionDir)bin\Debug-x64\Game\" /s/r/y/q
+xcopy "$(SolutionDir)Dependancies\lib\lua54\lua54.dll"  "$(SolutionDir)bin\Debug-x64\Editor\" /s/r/y/q</Command>
+    </PostBuildEvent>
+    <PreBuildEvent>
+      <Command>
+      </Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName)_$(PlatformTarget).pch</PrecompiledHeaderOutputFile>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <AdditionalOptions>/std:c++20 %(AdditionalOptions)</AdditionalOptions>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <DisableSpecificWarnings>4251;4005;4067</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalOptions>/DAK_OPTIMIZED %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy "$(SolutionDir)bin\Debug-x64\FlintLockEngine\FlintlockEngine.dll" "$(SolutionDir)bin\Debug-x64\Game\"</Command>
+    </PostBuildEvent>
+    <PreBuildEvent>
+      <Command>rd /s /q  "$(SolutionDir)bin\Debug-x64\"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui.cpp" />
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_demo.cpp" />
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_draw.cpp" />
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_impl_glfw.cpp" />
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_impl_opengl3.cpp" />
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_stdlib.cpp" />
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_tables.cpp" />
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_widgets.cpp" />
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Common\AkDefaultLowLevelIODispatcher.cpp" />
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Common\AkFileLocationBase.cpp" />
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Common\AkFilePackage.cpp" />
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Common\AkFilePackageLUT.cpp" />
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Common\AkMultipleFileLocation.cpp" />
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Win32\AkDefaultIOHookBlocking.cpp" />
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Win32\AkDefaultIOHookDeferred.cpp" />
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Win32\stdafx.cpp" />
+    <ClCompile Include="src\AmmoPool.cpp" />
+    <ClCompile Include="src\Animation.cpp" />
+    <ClCompile Include="src\BehaviourButton.cpp" />
+    <ClCompile Include="src\BehaviourCursor.cpp" />
+    <ClCompile Include="src\ColliderHurt.cpp" />
+    <ClCompile Include="src\Hash.cpp" />
+    <ClCompile Include="src\IsAffected.cpp" />
+    <ClCompile Include="src\ApplySlowEffect.cpp" />
+    <ClCompile Include="src\Audio.cpp" />
+    <ClCompile Include="src\AudioEvent.cpp" />
+    <ClCompile Include="src\BehaviorBlock.cpp" />
+    <ClCompile Include="src\BehaviorPlayer.cpp" />
+    <ClCompile Include="src\BehaviorPlayerAnimations.cpp" />
+    <ClCompile Include="src\Behaviour.cpp" />
+    <ClCompile Include="src\BehaviourBackgroundAudio.cpp" />
+    <ClCompile Include="src\BehaviourBullet.cpp" />
+    <ClCompile Include="src\BehaviourCamera.cpp" />
+    <ClCompile Include="src\BehaviourDrops.cpp" />
+    <ClCompile Include="src\BehaviourEnemy.cpp" />
+    <ClCompile Include="src\BehaviourEnemyBullet.cpp" />
+    <ClCompile Include="src\BehaviourReload.cpp" />
+    <ClCompile Include="src\BehaviourSpeaker.cpp" />
+    <ClCompile Include="src\BehaviourTree.cpp" />
+    <ClCompile Include="src\IsAlive.cpp" />
+    <ClCompile Include="src\FLBranchFactory.cpp" />
+    <ClCompile Include="src\CommonDecorators.cpp" />
+    <ClCompile Include="src\FLComponentFactory.cpp" />
+    <ClCompile Include="src\BTComposite.cpp" />
+    <ClCompile Include="src\BTDecorator.cpp" />
+    <ClCompile Include="src\BulletManager.cpp" />
+    <ClCompile Include="src\BulletTypes.cpp" />
+    <ClCompile Include="src\CameraHandler.cpp" />
+    <ClCompile Include="src\Children.cpp" />
+    <ClCompile Include="src\Collider.cpp" />
+    <ClCompile Include="src\Camera.cpp" />
+    <ClCompile Include="src\CollisionTypes.cpp" />
+    <ClCompile Include="src\Component.cpp" />
+    <ClCompile Include="src\ComponentManager.cpp" />
+    <ClCompile Include="src\Drops.cpp" />
+    <ClCompile Include="src\EBO.cpp" />
+    <ClCompile Include="src\ECS.cpp" />
+    <ClCompile Include="src\ECSArchetype.cpp" />
+    <ClCompile Include="src\Entity.cpp" />
+    <ClCompile Include="src\EntityFactory.cpp" />
+    <ClCompile Include="src\EntityManager.cpp" />
+    <ClCompile Include="src\ContentBrowser.cpp" />
+    <ClCompile Include="src\FactoryTemplate.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\FLActionManager.cpp" />
+    <ClCompile Include="src\FLCameraController.cpp" />
+    <ClCompile Include="src\FLEngine.cpp" />
+    <ClCompile Include="src\FLEvent.cpp" />
+    <ClCompile Include="src\FLGameObjectManager.cpp" />
+    <ClCompile Include="src\FLInput.cpp" />
+    <ClCompile Include="src\FLMeshManager.cpp" />
+    <ClCompile Include="src\FLOptions.cpp" />
+    <ClCompile Include="src\FLRenderer.cpp" />
+    <ClCompile Include="src\FLSceneManager.cpp" />
+    <ClCompile Include="src\FLShaderManager.cpp" />
+    <ClCompile Include="src\FLSpriteSourceManager.cpp" />
+    <ClCompile Include="src\FLSystem.cpp" />
+    <ClCompile Include="src\FLGraphics.cpp" />
+    <ClCompile Include="src\FLTilesetManager.cpp" />
+    <ClCompile Include="src\FLTime.cpp" />
+    <ClCompile Include="src\HealthPool.cpp" />
+    <ClCompile Include="src\IBlackboard.cpp" />
+    <ClCompile Include="src\IComponentManager.cpp" />
+    <ClCompile Include="src\ImGuiLayer.cpp" />
+    <ClCompile Include="src\ImGuiPannel.cpp" />
+    <ClCompile Include="src\FrameBuffer.cpp" />
+    <ClCompile Include="src\BTBranch.cpp" />
+    <ClCompile Include="src\BTLeaf.cpp" />
+    <ClCompile Include="src\IsHurt.cpp" />
+    <ClCompile Include="src\MemoryBlock.cpp" />
+    <ClCompile Include="src\MemoryHelper.cpp" />
+    <ClCompile Include="src\MemoryManager.cpp" />
+    <ClCompile Include="src\MemoryPool.cpp" />
+    <ClCompile Include="src\Owner.cpp" />
+    <ClCompile Include="src\ParticleEmitter.cpp" />
+    <ClCompile Include="src\Particles.cpp" />
+    <ClCompile Include="src\Pool.cpp" />
+    <ClCompile Include="src\Random.cpp" />
+    <ClCompile Include="src\Scene.cpp" />
+    <ClCompile Include="src\Script.cpp" />
+    <ClCompile Include="src\BTSelector.cpp" />
+    <ClCompile Include="src\BTSequence.cpp" />
+    <ClCompile Include="src\SetActionTimer.cpp" />
+    <ClCompile Include="src\SetAngle.cpp" />
+    <ClCompile Include="src\SetDirection.cpp" />
+    <ClCompile Include="src\SetMoveStates.cpp" />
+    <ClCompile Include="src\ShieldPool.cpp" />
+    <ClCompile Include="src\SoundEngine\Common\FLSound.cpp" />
+    <ClCompile Include="src\Spawner.cpp" />
+    <ClCompile Include="src\SquareMesh.cpp" />
+    <ClCompile Include="src\StubBehaviour.cpp" />
+    <ClCompile Include="src\Tag.cpp" />
+    <ClCompile Include="src\Tilemap.cpp" />
+    <ClCompile Include="src\Tileset.cpp" />
+    <ClCompile Include="src\UpdateActionTimer.cpp" />
+    <ClCompile Include="src\UpdateAngle.cpp" />
+    <ClCompile Include="src\UpdateEffectTimer.cpp" />
+    <ClCompile Include="src\UpdateHitTimer.cpp" />
+    <ClCompile Include="src\UpdateVelocity.cpp" />
+    <ClCompile Include="src\VAO.cpp" />
+    <ClCompile Include="src\glad.cpp" />
+    <ClCompile Include="src\Shader.cpp" />
+    <ClCompile Include="src\Mesh.cpp" />
+    <ClCompile Include="src\Physics.cpp" />
+    <ClCompile Include="src\Sprite.cpp" />
+    <ClCompile Include="src\SpriteSource.cpp" />
+    <ClCompile Include="src\stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="src\Texture.cpp" />
+    <ClCompile Include="src\Trace.cpp" />
+    <ClCompile Include="src\Transform.cpp" />
+    <ClCompile Include="src\VBO.cpp" />
+    <ClCompile Include="src\Vector.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\Dependancies\include\ImGui\imconfig.h" />
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui.h" />
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui_impl_glfw.h" />
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui_impl_opengl3.h" />
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui_impl_opengl3_loader.h" />
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui_internal.h" />
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui_stdlib.h" />
+    <ClInclude Include="..\Dependancies\include\ImGui\imstb_rectpack.h" />
+    <ClInclude Include="..\Dependancies\include\ImGui\imstb_textedit.h" />
+    <ClInclude Include="..\Dependancies\include\ImGui\imstb_truetype.h" />
+    <ClInclude Include="..\Dependancies\include\ImGui\stdafx.h" />
+    <ClInclude Include="..\Game\Assets\WwiseAudio\Banks\Wwise_IDs.h" />
+    <ClInclude Include="src\AmmoPool.h" />
+    <ClInclude Include="src\Animation.h" />
+    <ClInclude Include="src\BehaviourButton.h" />
+    <ClInclude Include="src\BehaviourCursor.h" />
+    <ClInclude Include="src\ColliderHurt.h" />
+    <ClInclude Include="src\Hash.h" />
+    <ClInclude Include="src\IsAffected.h" />
+    <ClInclude Include="src\ApplySlowEffect.h" />
+    <ClInclude Include="src\Audio.h" />
+    <ClInclude Include="src\AudioEvent.h" />
+    <ClInclude Include="src\BehaviorBlock.h" />
+    <ClInclude Include="src\BehaviorPlayer.h" />
+    <ClInclude Include="src\BehaviorPlayerAnimations.h" />
+    <ClInclude Include="src\Behaviour.h" />
+    <ClInclude Include="src\BehaviourBackgroundAudio.h" />
+    <ClInclude Include="src\BehaviourBullet.h" />
+    <ClInclude Include="src\BehaviourCamera.h" />
+    <ClInclude Include="src\BehaviourDrops.h" />
+    <ClInclude Include="src\BehaviourEnemy.h" />
+    <ClInclude Include="src\BehaviourEnemyBullet.h" />
+    <ClInclude Include="src\BehaviourReload.h" />
+    <ClInclude Include="src\BehaviourSpeaker.h" />
+    <ClInclude Include="src\BehaviourTree.h" />
+    <ClInclude Include="src\IsAlive.h" />
+    <ClInclude Include="src\FLBranchFactory.h" />
+    <ClInclude Include="src\CommonDecorators.h" />
+    <ClInclude Include="src\FLComponentFactory.h" />
+    <ClInclude Include="src\BTComposite.h" />
+    <ClInclude Include="src\BTDecorator.h" />
+    <ClInclude Include="src\BulletManager.h" />
+    <ClInclude Include="src\BulletTypes.h" />
+    <ClInclude Include="src\CameraHandler.h" />
+    <ClInclude Include="src\Children.h" />
+    <ClInclude Include="src\Collider.h" />
+    <ClInclude Include="src\CollisionTypes.h" />
+    <ClInclude Include="src\Component.h" />
+    <ClInclude Include="src\Camera.h" />
+    <ClInclude Include="src\ComponentManager.h" />
+    <ClInclude Include="src\FactoryTemplate.h" />
+    <ClInclude Include="src\GraphicsTypes.h" />
+    <ClInclude Include="src\Drops.h" />
+    <ClInclude Include="src\EBO.h" />
+    <ClInclude Include="src\ECS.h" />
+    <ClInclude Include="src\ECSArchetype.h" />
+    <ClInclude Include="src\Entity.h" />
+    <ClInclude Include="src\EntityFactory.h" />
+    <ClInclude Include="src\EntityManager.h" />
+    <ClInclude Include="src\ContentBrowser.h" />
+    <ClInclude Include="src\FLActionManager.h" />
+    <ClInclude Include="src\FLCameraController.h" />
+    <ClInclude Include="src\FLEngine.h" />
+    <ClInclude Include="src\FLEvent.h" />
+    <ClInclude Include="src\FLGameObjectManager.h" />
+    <ClInclude Include="src\FLInput.h" />
+    <ClInclude Include="src\FLMeshManager.h" />
+    <ClInclude Include="src\FLOptions.h" />
+    <ClInclude Include="src\FLRenderer.h" />
+    <ClInclude Include="src\FLSceneManager.h" />
+    <ClInclude Include="src\FLShaderManager.h" />
+    <ClInclude Include="src\FLSpriteSourceManager.h" />
+    <ClInclude Include="src\FLSystem.h" />
+    <ClInclude Include="src\FLGraphics.h" />
+    <ClInclude Include="src\Core.h" />
+    <ClInclude Include="src\FLTilesetManager.h" />
+    <ClInclude Include="src\HealthPool.h" />
+    <ClInclude Include="src\IBlackboard.h" />
+    <ClInclude Include="src\IComponentManager.h" />
+    <ClInclude Include="src\ImGuiLayer.h" />
+    <ClInclude Include="src\ImGuiPannel.h" />
+    <ClInclude Include="src\FrameBuffer.h" />
+    <ClInclude Include="src\IsHurt.h" />
+    <ClInclude Include="src\Layout.h" />
+    <ClInclude Include="src\BTBranch.h" />
+    <ClInclude Include="src\BTLeaf.h" />
+    <ClInclude Include="src\MemoryBlock.h" />
+    <ClInclude Include="src\MemoryHelper.h" />
+    <ClInclude Include="src\MemoryManager.h" />
+    <ClInclude Include="src\MemoryPool.h" />
+    <ClInclude Include="src\Owner.h" />
+    <ClInclude Include="src\ParticleEmitter.h" />
+    <ClInclude Include="src\Particles.h" />
+    <ClInclude Include="src\Pool.h" />
+    <ClInclude Include="src\Random.h" />
+    <ClInclude Include="src\Scene.h" />
+    <ClInclude Include="src\Script.h" />
+    <ClInclude Include="src\BTSelector.h" />
+    <ClInclude Include="src\BTSequence.h" />
+    <ClInclude Include="src\SetActionTimer.h" />
+    <ClInclude Include="src\SetAngle.h" />
+    <ClInclude Include="src\SetDirection.h" />
+    <ClInclude Include="src\SetMoveStates.h" />
+    <ClInclude Include="src\ShieldPool.h" />
+    <ClInclude Include="src\SoundEngine\Common\FLSound.h" />
+    <ClInclude Include="src\Spawner.h" />
+    <ClInclude Include="src\SquareMesh.h" />
+    <ClInclude Include="src\StubBehaviour.h" />
+    <ClInclude Include="src\Tag.h" />
+    <ClInclude Include="src\Tilemap.h" />
+    <ClInclude Include="src\Tileset.h" />
+    <ClInclude Include="src\UpdateActionTimer.h" />
+    <ClInclude Include="src\UpdateAngle.h" />
+    <ClInclude Include="src\UpdateEffectTimer.h" />
+    <ClInclude Include="src\UpdateHitTimer.h" />
+    <ClInclude Include="src\UpdateVelocity.h" />
+    <ClInclude Include="src\VAO.h" />
+    <ClInclude Include="src\Matrix.h" />
+    <ClInclude Include="src\Shader.h" />
+    <ClInclude Include="src\Mesh.h" />
+    <ClInclude Include="src\Module.h" />
+    <ClInclude Include="src\Physics.h" />
+    <ClInclude Include="src\SingletonExample.h" />
+    <ClInclude Include="src\Sprite.h" />
+    <ClInclude Include="src\SpriteSource.h" />
+    <ClInclude Include="src\Stream.h" />
+    <ClInclude Include="src\stdafx.h" />
+    <ClInclude Include="src\FlintLock.h" />
+    <ClInclude Include="src\FLTime.h" />
+    <ClInclude Include="src\Texture.h" />
+    <ClInclude Include="src\Trace.h" />
+    <ClInclude Include="src\Transform.h" />
+    <ClInclude Include="src\VBO.h" />
+    <ClInclude Include="src\Vector.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

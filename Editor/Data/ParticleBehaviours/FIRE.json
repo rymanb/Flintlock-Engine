@@ -1,0 +1,82 @@
+{
+    "ParticleComponents": [
+        {
+            "type": "AlphaMod",
+            "initValue": 1.0,
+            "endValue": 0.0,
+            "rate": -1.5
+        },
+        {
+            "type": "TransformMod",
+            "FollowParent": false,
+            "Offset": [
+                0.0,
+                0.0
+            ],
+            "EmitterType": "Circle",
+            "Radius": 30.0
+        },
+        {
+            "type": "PhysicsMod",
+            "StartSpeed": 200.0,
+            "EndSpeed": 200.0,
+            "Acceleration": [
+                0,
+                5000
+            ],
+            "Angle": 220.0,
+            "AngleRange": 120.0,
+            "Explode": true,
+            "Implode": true
+        },
+        {
+            "type": "LifetimeMod",
+            "MaxLifetime": 0.699999988079071,
+            "MinLifetime": 0.75,
+            "Randomize": false
+        },
+        {
+            "type": "SizeMod",
+            "InitSize": [
+                75,
+                75
+            ],
+            "EndSize": [
+                25,
+                25
+            ]
+        },
+        {
+            "type": "RotationMod",
+            "RotateWithParentVelocity": false,
+            "RotateTowardsParent": false,
+            "InitRotation": 0.0,
+            "EndRotation": 75.0,
+            "RotationOffset": 0.0
+        },
+        {
+            "type": "ParticleSettings",
+            "EmitRate": 200,
+            "MaxParticles": 2000,
+            "EmitLimit": 0,
+            "EmitCooldown": 0,
+            "ShaderName": "default",
+            "Texture": "Test"
+        },
+        {
+            "type": "TintMod",
+            "InitTint": [
+                1.0,
+                0.30582427978515625,
+                0.09652507305145264,
+                1.0
+            ],
+            "EndTint": [
+                0.992277979850769,
+                0.9889053106307983,
+                0.11876687407493591,
+                1.0
+            ]
+        }
+    ]
+}

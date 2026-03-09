@@ -1,0 +1,67 @@
+{
+    "ParticleComponents": [
+        {
+            "type": "AlphaMod",
+            "initValue": 1.0,
+            "endValue": 0.0,
+            "rate": -0.4000000059604645
+        },
+        {
+            "type": "TransformMod",
+            "FollowParent": true,
+            "Offset": [
+                0.0,
+                0.0
+            ],
+            "EmitterType": "Donut",
+            "Radius1": 60.0,
+            "Radius2": 90.0
+        },
+        {
+            "type": "PhysicsMod",
+            "StartSpeed": 300.0,
+            "EndSpeed": 0.0,
+            "Acceleration": [
+                0,
+                0
+            ],
+            "Angle": 0.0,
+            "AngleRange": 360.0,
+            "Explode": false,
+            "Implode": true
+        },
+        {
+            "type": "LifetimeMod",
+            "MaxLifetime": 0.4000000059604645,
+            "MinLifetime": 0.75,
+            "Randomize": false
+        },
+        {
+            "type": "SizeMod",
+            "InitSize": [
+                7,
+                7
+            ],
+            "EndSize": [
+                0,
+                0
+            ]
+        },
+        {
+            "type": "RotationMod",
+            "RotateWithParentVelocity": false,
+            "InitRotation": 0.0,
+            "EndRotation": 45.0,
+            "RotationOffset": 45.0
+        },
+        {
+            "type": "ParticleSettings",
+            "EmitRate": 100,
+            "MaxParticles": 1000,
+            "EmitLimit": 0,
+            "EmitCooldown": 0,
+            "ShaderName": "default",
+            "Texture": "TemplateParticleSprite"
+        }
+    ]
+}

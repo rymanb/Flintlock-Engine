@@ -1,0 +1,69 @@
+{
+  "SpriteSheet": "PlayerWalk",
+  "Animation": [
+    {
+      "Name": "0",
+      "StartingFrame": 0,
+      "FrameCount": 15,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "1",
+      "StartingFrame": 15,
+      "FrameCount": 15,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "2",
+      "StartingFrame": 30,
+      "FrameCount": 15,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "3",
+      "StartingFrame": 45,
+      "FrameCount": 15,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "4",
+      "StartingFrame": 60,
+      "FrameCount": 15,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "5",
+      "StartingFrame": 75,
+      "FrameCount": 15,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "6",
+      "StartingFrame": 90,
+      "FrameCount": 15,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "7",
+      "StartingFrame": 105,
+      "FrameCount": 15,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    }
+  ]
+}

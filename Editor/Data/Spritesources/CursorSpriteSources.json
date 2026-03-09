@@ -1,0 +1,20 @@
+{
+    "Entry": "AimReticle",
+    "SpriteSource": [
+      {
+        "Name": "AimReticle",
+        "Texture": "prx_ui_ss_Reticles1024PURPLE",
+        "Cols": 4,
+        "Rows": 1,
+        "Transparent": true
+      },
+      {
+        "Name": "AmmoSwap",
+        "Texture": "prx_ui_ss_ReticleAmmoSwap1024PURPLE",
+        "Cols": 4,
+        "Rows": 1,
+        "Transparent": true
+      }
+    ]
+}
+  

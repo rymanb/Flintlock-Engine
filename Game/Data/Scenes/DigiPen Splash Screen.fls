@@ -1,0 +1,79 @@
+{
+    "active": 1,
+    "list": [
+        {
+            "name": "Background",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": 0.0,
+                    "ScaleX": 1920.0,
+                    "ScaleY": 1080.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "blackscreen",
+                    "Cols": 1,
+                    "Rows": 1
+                }
+            ]
+        },
+        {
+            "name": "DigiPenLogo",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -0.2028350830078125,
+                    "PosY": 0.0,
+                    "ScaleX": 1000.0,
+                    "ScaleY": 400.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "BehaviourSplashScreen",
+                    "Curr": -1,
+                    "Next": 0,
+                    "ScreenTime": 5.0,
+                    "ParentScene": "DigiPen Splash Screen",
+                    "NextScene": "Wwise Splash Screen",
+                    "Skippable": false,
+                    "SkippablePastPercent": 20.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "DigiPen_WHITE",
+                    "Cols": 1,
+                    "Rows": 1
+                }
+            ]
+        },
+        {
+            "name": "AllRightsReserved",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -494.0,
+                    "PosY": -315.0,
+                    "ScaleX": 30.0,
+                    "ScaleY": 30.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "Font_Sheet",
+                    "Cols": 16,
+                    "Rows": 6,
+                    "Text": "All content (c) 2021 DigiPen (USA) Corporation, all rights reserved."
+                }
+            ]
+        }
+    ]
+}

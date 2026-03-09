@@ -1,0 +1,14 @@
+{
+  "SpriteSheet": "PowerOn",
+  "Entry": "PowerOn",
+  "Animation": [
+    {
+      "Name": "PowerOn",
+      "StartingFrame": 0,
+      "FrameCount": 6,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    }
+  ]
+}

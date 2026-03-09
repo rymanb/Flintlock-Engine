@@ -1,0 +1,56 @@
+{
+    "list": [
+        {
+            "name": "WwiseLogo Archetype",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": 0.0,
+                    "ScaleX": 500.0,
+                    "ScaleY": 500.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "BehaviourSplashScreen",
+                    "Curr": -1,
+                    "Next": 0,
+                    "ScreenTime": 5.0,
+                    "ParentScene": "Wwise Splash Screen",
+                    "NextScene": "Logo Splash Screen",
+                    "NextScenePKG": "",
+                    "IsSkippable": true,
+                    "SkippablePastPercent": 20.0,
+                    "SwitchScenePKG": false
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "AK_POWERED BY LOGO_WHITE",
+                    "Cols": 1,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 0,
+                    "UILayer": 0,
+                    "TintColorR": 1.0,
+                    "TintColorG": 1.0,
+                    "TintColorB": 1.0,
+                    "TintColorA": 1.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "BehaviourFadeOut",
+                    "FadeDuration": 2.0,
+                    "Active": false
+                }
+            ]
+        }
+    ]
+}

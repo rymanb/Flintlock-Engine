@@ -1,0 +1,5 @@
+{
+  "name": "pointLight",
+  "vertex": "pointLightV",
+  "fragment": "pointLightF"
+}

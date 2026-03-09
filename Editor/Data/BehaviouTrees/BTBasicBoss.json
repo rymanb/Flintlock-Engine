@@ -1,0 +1,85 @@
+{
+    "branchType": "Succeeder",
+    "Succeeder": {
+        "branchType": "PlayerEnountered",
+        "PlayerEnountered": {
+            "branchType": "SequenceBranch",
+            "SequenceBranch": [
+                {
+                    "branchType": "Succeeder",
+                    "Succeeder": {
+                        "branchType": "SelectorBranch",
+                        "SelectorBranch": [
+                            {
+                                "branchType": "SwarmProtocol",
+                                "SwarmProtocol": {
+                                    "branchType": "SequenceBranch",
+                                    "SequenceBranch": [
+                                        {
+                                            "branchType": "SpawnSwarm",
+                                            "SpawnSwarm": []
+                                        },
+                                        {
+                                            "branchType": "UpdateBossAdds",
+                                            "UpdateBossAdds": []
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "branchType": "SpinningLazers",
+                                "SpinningLazers": {
+                                    "branchType": "Succeeder",
+                                    "Succeeder": {
+                                        "branchType": "UpdateAttackTimer",
+                                        "UpdateAttackTimer": {
+                                            "branchType": "SequenceBranch",
+                                            "SequenceBranch": [
+                                                {
+                                                    "branchType": "SpawnLazers",
+                                                    "SpawnLazers": []
+                                                },
+                                                {
+                                                    "branchType": "UpdateLazerTimer",
+                                                    "UpdateLazerTimer": []
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "branchType": "VulnerableState",
+                                "VulnerableState": 
+                                {
+                                    "branchType": "UpdateVulnerableState",
+                                    "UpdateVulnerableState": []
+                                }
+                            }
+                        ]
+                    }
+                },
+                {
+                    "branchType": "Succeeder",
+                    "Succeeder": {
+                        "branchType": "SequenceBranch",
+                        "SequenceBranch": [
+                            {
+                                "branchType": "SelectTarget",
+                                "SelectTarget": []
+                            },
+                            {
+                                "branchType": "UpdateTargettingTimer",
+                                "UpdateTargettingTimer": []
+                            }
+                        ]
+                    }
+                },
+                {
+                    "branchType": "FacePlayer",
+                    "FacePlayer": []
+                }
+            ]
+        }
+    }
+}

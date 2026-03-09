@@ -1,0 +1,20 @@
+{ "columns":3,
+ "image":"..\/Textures\/Recolored_Floor_Tiles.png",
+ "imageheight":1024,
+ "imagewidth":768,
+ "margin":0,
+ "name":"Recolored_Floor_Tiles (1)",
+ "properties":[
+        {
+         "name":"background",
+         "type":"bool",
+         "value":true
+        }],
+ "spacing":0,
+ "tilecount":12,
+ "tiledversion":"1.8.2",
+ "tileheight":256,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.8"
+}

@@ -1,0 +1,47 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": -50.0,
+      "PosY": 0.0,
+      "ScaleX": 300.0,
+      "ScaleY": 300.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "MeleeEnemyPrototype",
+      "Cols": 4,
+      "Rows": 2,
+      "Transparent": true
+    },
+    {
+      "type": "Physics"
+    },
+    {
+      "type": "Animation"
+    },
+    {
+      "type": "Collider",
+      "cType": 1,
+      "cRidgidBody": 1
+    },
+    {
+      "type": "HealthPool",
+      "Max": 1
+    },
+    {
+      "type": "Tag",
+      "Tag": "Enemy"
+    },
+    {
+      "type": "BehaviourEnemyM",
+      "Curr": -1,
+      "Next": 0
+    }
+  ]
+}
+
+    

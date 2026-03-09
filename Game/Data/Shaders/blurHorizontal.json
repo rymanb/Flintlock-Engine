@@ -1,0 +1,5 @@
+{
+  "name": "blurHorizontal",
+  "vertex": "blurHorizontalV",
+  "fragment": "blurHorizontalF"
+}

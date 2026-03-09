@@ -1,0 +1,66 @@
+{
+
+  "NodeName": "Pause Menu",
+  "MainLayerName" : "Pause Menu",
+  "BackdropName": "",
+  "NextNodes": [
+    {
+      "NodeName": "How To Play (Movement)",
+      "MainLayerName": "How To Play Menu (Movement)",
+      "BackdropName": "How To Play Menu (Blank Layer START)",
+      "NextNodes": [
+        {
+          "NodeName": "How To Play (Combat)",
+          "MainLayerName": "How To Play Menu (Combat)",
+          "BackdropName": "How To Play Menu (Blank Layer)",
+          "NextNodes": [
+            {
+              "NodeName": "How To Play (Reload)",
+              "MainLayerName": "How To Play Menu (Reload)",
+              "BackdropName": "How To Play Menu (Blank Layer)",
+              "NextNodes": [
+                {
+                  "NodeName": "How To Play (Ammo Swapping)",
+                  "MainLayerName": "How To Play Menu (AmmoSwapping)",
+                  "BackdropName": "How To Play Menu (Blank Layer)",
+                  "NextNodes": [
+                    {
+                      "NodeName": "How To Play (Ammo Types)",
+                      "MainLayerName": "How To Play Menu (Ammo Types)",
+                      "BackdropName": "How To Play Menu (Blank Layer END)",
+                      "NextNodes": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "NodeName": "Audio Menu",
+      "MainLayerName": "Audio Menu",
+      "BackdropName": "Settings Menu _ Pause Layer",
+      "NextNodes": []
+    },
+    {
+      "NodeName": "Graphics Menu",
+      "MainLayerName": "Graphics Menu",
+      "BackdropName": "Settings Menu _ Pause Layer",
+      "NextNodes": []
+    },
+    {
+      "NodeName": "CODA Quit",
+      "MainLayerName": "CODA Quit _ Pause To Main Layer",
+      "BackdropName": "",
+      "NextNodes": []
+    },
+    {
+      "NodeName": "CODA Quit 2",
+      "MainLayerName": "CODA Quit _ Pause Layer",
+      "BackdropName": "",
+      "NextNodes": []
+    }
+  ]
+}

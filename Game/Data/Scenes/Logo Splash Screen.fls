@@ -1,0 +1,40 @@
+{
+    "active": 0,
+    "list": [
+        {
+            "name": "Laughing Stock Logo",
+            "archetype": "LaughingStockLogo",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": 0.0,
+                    "ScaleX": 900.0,
+                    "ScaleY": 600.0,
+                    "Rotation": 0.0
+                }
+            ]
+        },
+        {
+            "name": "Background",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -0.2459564208984375,
+                    "PosY": -0.08721923828125,
+                    "ScaleX": 1920.0,
+                    "ScaleY": 1080.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "white background",
+                    "Cols": 1,
+                    "Rows": 1
+                }
+            ]
+        }
+    ]
+}

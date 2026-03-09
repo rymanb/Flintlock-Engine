@@ -1,0 +1,32 @@
+{
+  "NodeName" : "Main Menu",
+  "MainLayerName" : "Main Menu",
+  "BackdropName": "",
+  "NextNodes" : [
+    {
+      "NodeName": "Audio Menu",
+      "MainLayerName" : "Audio Menu",
+      "BackdropName": "Settings Menu",
+      "NextNodes": []
+    },
+    {
+      "NodeName": "Graphics Menu",
+      "MainLayerName" : "Graphics Menu",
+      "BackdropName": "Settings Menu",
+      "NextNodes": []
+    },
+    {
+      "NodeName": "Input Menu",
+      "MainLayerName" : "Input Menu",
+      "BackdropName": "Settings Menu",
+      "NextNodes": []
+    },
+    {
+      "NodeName": "CODA Quit",
+      "MainLayerName" : "CODA Quit",
+      "BackdropName": "",
+      "NextNodes": []
+    }
+  ]
+
+}

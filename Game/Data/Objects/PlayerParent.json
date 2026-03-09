@@ -1,0 +1,99 @@
+{
+    "components": [
+        {
+            "type": "Transform",
+            "PosX": -200.0,
+            "PosY": 0.0,
+            "ScaleX": 100.0,
+            "ScaleY": 100.0,
+            "Rotation": 0.0
+        },
+        {
+            "type": "Physics"
+        },
+        {
+            "type": "Collider",
+            "cType": 1,
+            "cRidgidBody": 1,
+            "Width": 30.0,
+            "Height": 30.0,
+            "OffsetX": 0.0,
+            "OffsetY": -48.0
+        },
+        {
+            "type": "Tag",
+            "Tag": "Player",
+            "SecondaryTags": {}
+        },
+        {
+            "type": "HealthPool",
+            "Max": 1
+        },
+        {
+            "type": "ShieldPool",
+            "Curr": 1,
+            "Max": 2
+        },
+        {
+            "type": "AmmoPool",
+            "Max": 10
+        },
+        {
+            "type": "BehaviourPlayer",
+            "Curr": -1,
+            "Next": 0
+        },
+        {
+            "type": "Children",
+            "children": [
+                {
+                    "archetype": "PlayerLowerBody",
+                    "name": "tilemapCollider2",
+                    "components": [
+                        {
+                            "type": "Transform",
+                            "PosX": -200.0,
+                            "PosY": 0.0,
+                            "ScaleX": 150.0,
+                            "ScaleY": 150.0,
+                            "Rotation": 0.0
+                        },
+                        {
+                            "type": "Sprite",
+                            "Alpha": 1.0,
+                            "Frame Index": 13,
+                            "Texture": "ch_prx_ss_PlayerPrototype",
+                            "Cols": 4,
+                            "Rows": 4
+                        },
+                        {
+                            "type": "Behaviour",
+                            "Curr": -1,
+                            "Next": 0
+                        }
+                    ]
+                },
+                {
+                    "archetype": "Camera",
+                    "name": "tilemapCollider3",
+                    "components": [
+                        {
+                            "type": "CameraHandler"
+                        },
+                        {
+                            "type": "BehaviourCamera",
+                            "Curr": -1,
+                            "Next": 0
+                        },
+                        {
+                            "type": "CameraHandler"
+                        },
+                        {
+                            "type": "CameraHandler"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

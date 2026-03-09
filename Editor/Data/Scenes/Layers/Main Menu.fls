@@ -1,0 +1,588 @@
+{
+    "list": [
+        {
+            "name": "SickBackground0",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -6.457711219787598,
+                    "PosY": -2.41791033744812,
+                    "ScaleX": 2233.0,
+                    "ScaleY": 1080.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "BackgroundLayer3",
+                    "Cols": 1,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 2,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "BehaviourParallax",
+                    "ParallaxFactor": 0.004999999888241291,
+                    "FollowCursor": true
+                }
+            ]
+        },
+        {
+            "name": "SickBackground1",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -12.851485252380371,
+                    "PosY": -4.811881065368652,
+                    "ScaleX": 2233.0,
+                    "ScaleY": 1080.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "BackgroundLayer2",
+                    "Cols": 1,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 3,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "BehaviourParallax",
+                    "ParallaxFactor": 0.009999999776482582,
+                    "FollowCursor": true
+                }
+            ]
+        },
+        {
+            "name": "SickBackground2",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -49.92307662963867,
+                    "PosY": -18.692306518554688,
+                    "ScaleX": 2456.0,
+                    "ScaleY": 1188.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "BackgroundLayer1",
+                    "Cols": 1,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 4,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "BehaviourParallax",
+                    "ParallaxFactor": 0.03999999910593033,
+                    "FollowCursor": true
+                }
+            ]
+        },
+        {
+            "name": "QuitButton",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -700.0,
+                    "PosY": -400.0,
+                    "ScaleX": 400.0,
+                    "ScaleY": 400.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": -1,
+                    "Active": true,
+                    "cType": 2,
+                    "Width": 410.0,
+                    "Height": 69.0,
+                    "OffsetX": 4.0,
+                    "OffsetY": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "Main_Menu_Button_All Frames",
+                    "Cols": 3,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 5,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "Button",
+                    "OnHover": "ToHoverFrame, ExtendRight, PlaySFXHover",
+                    "OnHold": "Shrink, TintGrey, ToDownFrame, PlaySFXDown",
+                    "OnRelease": "SwitchToCODAQuitMenu, PlaySFXConfirm"
+                }
+            ]
+        },
+        {
+            "name": "MainMenuMusic",
+            "components": [
+                {
+                    "type": "BehaviourBackgroundAudio",
+                    "Curr": -1,
+                    "Next": 0,
+                    "AmbientBGM": "PLAY_MAIN_MENU_BGM",
+                    "AmbientToBattleEvent": "",
+                    "BattleToAmbientEvent": "",
+                    "BattleTrackState": ""
+                },
+                {
+                    "type": "Audio",
+                    "Name": "MainMenuMusic"
+                }
+            ]
+        },
+        {
+            "name": "Settings Button",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -700.0,
+                    "PosY": -200.0,
+                    "ScaleX": 400.0,
+                    "ScaleY": 400.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": -1,
+                    "Active": true,
+                    "cType": 2,
+                    "Width": 399.0,
+                    "Height": 59.0,
+                    "OffsetX": 2.0,
+                    "OffsetY": -9.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "Main_Menu_Button_All Frames",
+                    "Cols": 3,
+                    "Rows": 1,
+                    "Transparent": true,
+                    "DrawOrder": 2,
+                    "UILayer": 5,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "Button",
+                    "OnHover": "ToHoverFrame, ExtendRight, PlaySFXHover",
+                    "OnHold": "Shrink, TintGrey, ToDownFrame, PlaySFXDown",
+                    "OnRelease": "SwitchToDefaultNext, PlaySFXConfirm"
+                }
+            ]
+        },
+        {
+            "name": "Cursor",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -1298.0,
+                    "PosY": -461.6358947753906,
+                    "ScaleX": 75.0,
+                    "ScaleY": 75.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "prx_ui_ss_Reticles1024PURPLE",
+                    "Cols": 4,
+                    "Rows": 1,
+                    "Transparent": true,
+                    "DrawOrder": 2,
+                    "UILayer": 6,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": 1,
+                    "Active": true,
+                    "cType": 1,
+                    "Width": 5.0,
+                    "Height": 5.0,
+                    "OffsetX": 0.0,
+                    "OffsetY": 0.0
+                },
+                {
+                    "type": "Animation"
+                },
+                {
+                    "type": "Animator",
+                    "filename": []
+                },
+                {
+                    "type": "BehaviourCursor",
+                    "Curr": -1,
+                    "Next": 0
+                },
+                {
+                    "type": "Tag",
+                    "Tag": "Cursor",
+                    "SecondaryTags": {}
+                }
+            ]
+        },
+        {
+            "name": "Chlorofell_Logo",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -450.0,
+                    "PosY": 300.0,
+                    "ScaleX": 900.0,
+                    "ScaleY": 350.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "prx_ui_GameLogoRevisedWhite",
+                    "Cols": 1,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 100,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                }
+            ]
+        },
+        {
+            "name": "\"Play\" Text",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -750.0,
+                    "PosY": -110.0,
+                    "ScaleX": 50.0,
+                    "ScaleY": 50.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "Font_Sheet",
+                    "Cols": 16,
+                    "Rows": 6,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 6,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0,
+                    "Text": "Play"
+                }
+            ]
+        },
+        {
+            "name": "\"Settings\" Text",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -700.0,
+                    "PosY": -210.0,
+                    "ScaleX": 50.0,
+                    "ScaleY": 50.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "Font_Sheet",
+                    "Cols": 16,
+                    "Rows": 6,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 6,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0,
+                    "Text": "Settings"
+                }
+            ]
+        },
+        {
+            "name": "\"Quit\" Text",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -741.0,
+                    "PosY": -410.0,
+                    "ScaleX": 50.0,
+                    "ScaleY": 50.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "Font_Sheet",
+                    "Cols": 16,
+                    "Rows": 6,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 6,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0,
+                    "Text": "Quit"
+                }
+            ]
+        },
+        {
+            "name": "PlayButton",
+            "archetype": "StartButton",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -700.0,
+                    "PosY": -100.0,
+                    "ScaleX": 400.0,
+                    "ScaleY": 400.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": -1,
+                    "Active": true,
+                    "cType": 2,
+                    "Width": 405.0,
+                    "Height": 67.0,
+                    "OffsetX": 0.0,
+                    "OffsetY": -9.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "Main_Menu_Button_All Frames",
+                    "Cols": 3,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 5,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "Button",
+                    "OnHover": "ToHoverFrame, ExtendRight, PlaySFXHover",
+                    "OnHold": "Shrink, ToDownFrame, PlaySFXDown",
+                    "OnRelease": "StartGame, PlaySFXConfirm"
+                }
+            ]
+        },
+        {
+            "name": "CreditsButton",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -700.0,
+                    "PosY": -300.0,
+                    "ScaleX": 400.0,
+                    "ScaleY": 400.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": -1,
+                    "Active": true,
+                    "cType": 2,
+                    "Width": 415.0,
+                    "Height": 73.0,
+                    "OffsetX": 3.0,
+                    "OffsetY": -6.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "Main_Menu_Button_All Frames",
+                    "Cols": 3,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 5,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                },
+                {
+                    "type": "Button",
+                    "OnHover": "ExtendRight, ToHoverFrame, PlaySFXHover",
+                    "OnHold": "Shrink, TintGrey, ToDownFrame, PlaySFXDown",
+                    "OnRelease": "PlaySFXConfirm, GoToCredits"
+                }
+            ]
+        },
+        {
+            "name": "\"Credits\" Text",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -706.0,
+                    "PosY": -310.0,
+                    "ScaleX": 50.0,
+                    "ScaleY": 50.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "Font_Sheet",
+                    "Cols": 16,
+                    "Rows": 6,
+                    "Transparent": false,
+                    "DrawOrder": 2,
+                    "UILayer": 6,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0,
+                    "Text": "Credits"
+                }
+            ]
+        }
+    ]
+}

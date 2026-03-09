@@ -1,0 +1,133 @@
+{
+  "SpriteSheet": "PlayerStrafe",
+  "Animation": [
+    {
+      "Name": "PlayerStrafe_7",
+      "StartingFrame": 0,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_6",
+      "StartingFrame": 20,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_5",
+      "StartingFrame": 40,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_4",
+      "StartingFrame": 60,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_3",
+      "StartingFrame": 80,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_2",
+      "StartingFrame": 100,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_1",
+      "StartingFrame": 120,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_0",
+      "StartingFrame": 140,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_15",
+      "StartingFrame": 160,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_14",
+      "StartingFrame": 180,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_13",
+      "StartingFrame": 200,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_12",
+      "StartingFrame": 220,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_11",
+      "StartingFrame": 240,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_10",
+      "StartingFrame": 260,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_9",
+      "StartingFrame": 280,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    },
+    {
+      "Name": "PlayerStrafe_8",
+      "StartingFrame": 300,
+      "FrameCount": 20,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+    "Entry": "Chargebar",
+    "SpriteSource": [
+      {
+        "Name": "Chargebar",
+        "Texture": "ui_anim_ss_ChargeBar",
+        "Cols": 8,
+        "Rows": 9,
+        "Transparent": true
+      }
+    ]
+}
+  

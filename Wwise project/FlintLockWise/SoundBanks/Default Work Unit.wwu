@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{077356F8-65EC-4E6A-91CE-6E7AD37B2D6B}" SchemaVersion="103">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{077356F8-65EC-4E6A-91CE-6E7AD37B2D6B}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Master_Bank" ID="{AC6EA90A-4276-4F4C-A4AA-33D4BAE6B1F0}">
+					<ObjectInclusionList>
+						<ObjectRef Name="General" ID="{D8971E68-622F-4315-96C8-2AD4699A699A}" WorkUnitID="{77E7D899-9FF1-40A8-BD93-0BB998C72C69}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="BGM" ID="{53872800-F7A4-46C5-BE97-332D2FB03C56}" WorkUnitID="{77E7D899-9FF1-40A8-BD93-0BB998C72C69}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Player" ID="{1CE76EDD-EE17-47AE-A210-687928E001BA}" WorkUnitID="{77E7D899-9FF1-40A8-BD93-0BB998C72C69}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Environment" ID="{1281D4D1-D354-4970-B806-EB0686CA6611}" WorkUnitID="{77E7D899-9FF1-40A8-BD93-0BB998C72C69}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="UI" ID="{928E68C6-6157-4E7A-AE0A-69DD3E56CC9D}" WorkUnitID="{77E7D899-9FF1-40A8-BD93-0BB998C72C69}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

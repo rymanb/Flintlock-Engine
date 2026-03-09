@@ -1,0 +1,37 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": 50.0,
+      "PosY": 0.0,
+      "ScaleX": 100.0,
+      "ScaleY": 100.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "Ch_Ani_Sp_WalkCyclePrototype1_12FPS",
+      "Cols": 12,
+      "Rows": 8
+    },
+    {
+      "type": "Physics"
+    },
+    {
+      "type": "Animation"
+    },
+    {
+      "type": "BehaviourEnemy",
+      "Curr": -1,
+      "Next": 0
+    },
+    {
+      "type": "Collider",
+      "cType": 1
+    }
+  ]
+}
+
+    

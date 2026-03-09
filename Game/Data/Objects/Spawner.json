@@ -1,0 +1,39 @@
+{
+    "components": [
+      {
+        "type": "Transform",
+        "PosX": 0.000,
+        "PosY": 0.000,
+        "ScaleX": 200.0,
+        "ScaleY": 200.0,
+        "Rotation": 0.0
+      },
+      {
+        "type": "Sprite",
+        "Alpha": 1.0,
+        "Frame Index": 0,
+        "Texture": "Font_Sheet",
+        "Cols": 16,
+        "Rows": 6,
+        "Text": "",
+        "Transparent": true,
+        "DrawOrder": 2
+      },
+      {
+        "type": "Spawner",
+        "Max": 50,
+        "Name": "FlyingEnemy",
+        "Rate": 1,
+        "Radius": 500,
+        "Type": 0,
+        "Active": 1
+      },
+      {
+        "type": "Tag",
+        "Tag": "Spawner"
+      }
+    ]
+  }
+  
+      
+  

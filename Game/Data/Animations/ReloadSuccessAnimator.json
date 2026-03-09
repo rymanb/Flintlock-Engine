@@ -1,0 +1,15 @@
+{
+  "AutoPlay": true,
+  "Entry": "Successful_Reload",
+  "Animation": [
+    {
+      "Name": "Successful_Reload",
+      "StartingFrame": 0,
+      "FrameCount": 12,
+      "Duration": 0.025,
+      "Reverse": false,
+      "Loop": false,
+      "Next": "Exit"
+    }
+  ]
+}

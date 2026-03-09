@@ -1,0 +1,17 @@
+{
+    "list": [
+
+        {
+            "path": "Main Menu"
+        },
+        {
+            "path": "Load Screen"
+        },
+        {
+            "path": "Credits"
+        },
+        {
+            "path": "Splashes"
+        }
+    ]
+}

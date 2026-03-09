@@ -1,0 +1,20 @@
+{
+    "Entry": "PlayerWalk",
+  "SpriteSource": [
+    {
+      "Name": "PlayerWalk",
+      "Texture": "ch_anim_ss_PlayerWalk_Ver2_legs",
+      "Cols": 15,
+      "Rows": 8,
+      "Transparent": true
+    },
+    {
+      "Name": "PlayerIdle",
+      "Texture": "ch_anim_ss-PlayerStand_Legs",
+      "Cols": 3,
+      "Rows": 3,
+      "Transparent": true
+    }
+  ]
+}
+  

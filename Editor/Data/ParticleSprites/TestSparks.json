@@ -1,0 +1,13 @@
+{
+  "Texture": "sparks",
+  "Rows": 1,
+  "Cols": 1,
+  "mAlpha": 1,
+  "TintColorR": 0.6,
+  "TintColorG": 1.0,
+  "TintColorB": 0.6,
+  "TintColorA": 1.0,
+  "Transparent": true,
+  "DrawOrder": 2,
+  "Frame Index": 0
+}

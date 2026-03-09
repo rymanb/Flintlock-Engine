@@ -1,0 +1,113 @@
+{
+    "list": [
+        {
+            "name": "Load Screen",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": 0.0,
+                    "ScaleX": 1920.0,
+                    "ScaleY": 1080.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "Load Screen",
+                    "Cols": 1,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 0,
+                    "UILayer": 0,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                }
+            ]
+        },
+        {
+            "name": "Logo",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": 0.0,
+                    "ScaleX": 960.0,
+                    "ScaleY": 540.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "prx_ui_GameLogoRevisedWhite",
+                    "Cols": 1,
+                    "Rows": 1,
+                    "Transparent": false,
+                    "DrawOrder": 0,
+                    "UILayer": 0,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0
+                }
+            ]
+        },
+        {
+            "name": "Loading Text",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 773.57080078125,
+                    "PosY": -465.2718811035156,
+                    "ScaleX": 45.0,
+                    "ScaleY": 45.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "Font_Sheet",
+                    "Cols": 16,
+                    "Rows": 6,
+                    "Transparent": true,
+                    "DrawOrder": 0,
+                    "UILayer": 0,
+                    "TintColorR": 0.0,
+                    "TintColorG": 0.0,
+                    "TintColorB": 0.0,
+                    "TintColorA": 0.0,
+                    "DrawDepthOffset": 0.0,
+                    "Hide": false,
+                    "Shadow": false,
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "ShadowScaleX": 1.0,
+                    "ShadowScaleY": 1.0,
+                    "Text": "Loading Stuff..."
+                },
+                {
+                    "type": "Animation"
+                }
+            ]
+        }
+    ]
+}

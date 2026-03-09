@@ -1,0 +1,57 @@
+{
+    "branchType": "Succeeder",
+    "Succeeder": {
+        "branchType": "EnemyIsAlive",
+        "EnemyIsAlive": {
+            "branchType": "SequenceBranch",
+            "SequenceBranch": [
+                {
+                    "branchType": "EnemyIsHurt",
+                    "EnemyIsHurt": {
+                        "branchType": "UpdateHitTimer",
+                        "UpdateHitTimer": []
+                    }
+                },
+                {
+                    "branchType": "EnemyIsAffected",
+                    "EnemyIsAffected": {
+                        "branchType": "UpdateEffectTimer",
+                        "UpdateEffectTimer": {
+                            "branchType": "ApplySlowEffect",
+                            "ApplySlowEffect": []
+                        }
+                    }
+                },
+                {
+                    "branchType": "Succeeder",
+                    "Succeeder":
+                     {
+                        "branchType": "SequenceBranch",
+                        "SequenceBranch": [
+                            {
+                                "branchType": "UpdateSwarmTimer",
+                                "UpdateSwarmTimer": []
+                            },
+                            {
+                                "branchType": "SetSwarmPathVelocity",
+                                "SetSwarmPathVelocity": []
+                            },
+                            {
+                                "branchType": "UpdateVelocity",
+                                "UpdateVelocity": []
+                            },
+                            {
+                                "branchType": "MoveTowards",
+                                "MoveTowards": []
+                            },
+                            {
+                                "branchType": "SetDirection",
+                                "SetDirection": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

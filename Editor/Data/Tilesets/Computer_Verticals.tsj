@@ -1,0 +1,14 @@
+{ "columns":6,
+ "image":"..\/Textures\/Computer_Verticals.png",
+ "imageheight":1024,
+ "imagewidth":768,
+ "margin":0,
+ "name":"Computer_Verticals",
+ "spacing":0,
+ "tilecount":24,
+ "tiledversion":"1.9.2",
+ "tileheight":256,
+ "tilewidth":128,
+ "type":"tileset",
+ "version":"1.9"
+}

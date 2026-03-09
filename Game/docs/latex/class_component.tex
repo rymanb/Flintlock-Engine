@@ -1,0 +1,150 @@
+\hypertarget{class_component}{}\section{Component Class Reference}
+\label{class_component}\index{Component@{Component}}
+
+
+Comonent class for game Objects.  
+
+
+
+
+{\ttfamily \#include $<$Component.\+h$>$}
+
+\subsection*{Public Types}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995}{Type\+Enum}} \{ \newline
+\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995ad6b6b668dbca9d4fe774bb654226ebe3}{Type\+Enum\+::\+Animation}}, 
+\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995ab39a035a995fc6597c8eb942210d1527}{Type\+Enum\+::\+Behavior}}, 
+\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995a39e1450275f6b9c731ff9faafab3f44c}{Type\+Enum\+::\+Collider}}, 
+\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995a50ae99e9c35446c2580e4b540b0fd104}{Type\+Enum\+::\+Physics}}, 
+\newline
+\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995a51f2b7b14433aa22c67d1f4fc18943cd}{Type\+Enum\+::\+Sprite}}, 
+\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995a2ff4148554480a37f85efd299df04850}{Type\+Enum\+::\+Transform}}
+ \}
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{class_component}{Component}} enums. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_component_aac074c3418ff5cb9c1d56a6bb0331a1d}{Component}} (\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995}{Type\+Enum}} type)
+\item 
+\mbox{\Hypertarget{class_component_ae18722fd3bbb40cef7daf1b94aabb397}\label{class_component_ae18722fd3bbb40cef7daf1b94aabb397}} 
+virtual \mbox{\hyperlink{class_component_ae18722fd3bbb40cef7daf1b94aabb397}{$\sim$\+Component}} (void)
+\begin{DoxyCompactList}\small\item\em Virt deconstructor. \end{DoxyCompactList}\item 
+\+\_\+\+\_\+inline \mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995}{Component\+::\+Type\+Enum}} \mbox{\hyperlink{class_component_a2b21e7a2223fe6917c34eb9e789c1095}{Type}} () const
+\item 
+\+\_\+\+\_\+inline void \mbox{\hyperlink{class_component_a7b38212a9293803fead74484c17110ef}{Parent}} (Game\+Object\+Ptr parent)
+\item 
+\+\_\+\+\_\+inline Game\+Object\+Ptr \mbox{\hyperlink{class_component_ad90ed57aa805d3ebbb4f74734e8ee9a8}{Parent}} () const
+\item 
+\mbox{\Hypertarget{class_component_a87f4b41de1a7182e0cf100b27953b564}\label{class_component_a87f4b41de1a7182e0cf100b27953b564}} 
+virtual Component\+Ptr \mbox{\hyperlink{class_component_a87f4b41de1a7182e0cf100b27953b564}{Clone}} () const =0
+\begin{DoxyCompactList}\small\item\em virtual clone function \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{class_component_ae171b1e9dc2d4cf3e62f4184e46860d5}{Update}} (float dt)
+\item 
+\mbox{\Hypertarget{class_component_a4d7cc0f979b80d6dcb8bbe8628fd9c59}\label{class_component_a4d7cc0f979b80d6dcb8bbe8628fd9c59}} 
+virtual void \mbox{\hyperlink{class_component_a4d7cc0f979b80d6dcb8bbe8628fd9c59}{Draw}} () const
+\begin{DoxyCompactList}\small\item\em Component-\/specific render code. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Comonent class for game Objects. 
+
+\subsection{Member Enumeration Documentation}
+\mbox{\Hypertarget{class_component_a099bf50a27773420c51ef1dd01d3a995}\label{class_component_a099bf50a27773420c51ef1dd01d3a995}} 
+\index{Component@{Component}!TypeEnum@{TypeEnum}}
+\index{TypeEnum@{TypeEnum}!Component@{Component}}
+\subsubsection{\texorpdfstring{TypeEnum}{TypeEnum}}
+{\footnotesize\ttfamily enum Component\+::\+Type\+Enum\hspace{0.3cm}{\ttfamily [strong]}}
+
+
+
+\mbox{\hyperlink{class_component}{Component}} enums. 
+
+\begin{DoxyEnumFields}{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Animation@{Animation}!Component@{Component}}\index{Component@{Component}!Animation@{Animation}}}\mbox{\Hypertarget{class_component_a099bf50a27773420c51ef1dd01d3a995ad6b6b668dbca9d4fe774bb654226ebe3}\label{class_component_a099bf50a27773420c51ef1dd01d3a995ad6b6b668dbca9d4fe774bb654226ebe3}} 
+Animation&Enum value Animation \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Behavior@{Behavior}!Component@{Component}}\index{Component@{Component}!Behavior@{Behavior}}}\mbox{\Hypertarget{class_component_a099bf50a27773420c51ef1dd01d3a995ab39a035a995fc6597c8eb942210d1527}\label{class_component_a099bf50a27773420c51ef1dd01d3a995ab39a035a995fc6597c8eb942210d1527}} 
+Behavior&Enum value Behavior \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Collider@{Collider}!Component@{Component}}\index{Component@{Component}!Collider@{Collider}}}\mbox{\Hypertarget{class_component_a099bf50a27773420c51ef1dd01d3a995a39e1450275f6b9c731ff9faafab3f44c}\label{class_component_a099bf50a27773420c51ef1dd01d3a995a39e1450275f6b9c731ff9faafab3f44c}} 
+Collider&Enum value Collider \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Physics@{Physics}!Component@{Component}}\index{Component@{Component}!Physics@{Physics}}}\mbox{\Hypertarget{class_component_a099bf50a27773420c51ef1dd01d3a995a50ae99e9c35446c2580e4b540b0fd104}\label{class_component_a099bf50a27773420c51ef1dd01d3a995a50ae99e9c35446c2580e4b540b0fd104}} 
+Physics&Enum value Physics \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Sprite@{Sprite}!Component@{Component}}\index{Component@{Component}!Sprite@{Sprite}}}\mbox{\Hypertarget{class_component_a099bf50a27773420c51ef1dd01d3a995a51f2b7b14433aa22c67d1f4fc18943cd}\label{class_component_a099bf50a27773420c51ef1dd01d3a995a51f2b7b14433aa22c67d1f4fc18943cd}} 
+Sprite&Enum value Sprite \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Transform@{Transform}!Component@{Component}}\index{Component@{Component}!Transform@{Transform}}}\mbox{\Hypertarget{class_component_a099bf50a27773420c51ef1dd01d3a995a2ff4148554480a37f85efd299df04850}\label{class_component_a099bf50a27773420c51ef1dd01d3a995a2ff4148554480a37f85efd299df04850}} 
+Transform&Enum value Transform \\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_component_aac074c3418ff5cb9c1d56a6bb0331a1d}\label{class_component_aac074c3418ff5cb9c1d56a6bb0331a1d}} 
+\index{Component@{Component}!Component@{Component}}
+\index{Component@{Component}!Component@{Component}}
+\subsubsection{\texorpdfstring{Component()}{Component()}}
+{\footnotesize\ttfamily Component\+::\+Component (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995}{Type\+Enum}}}]{type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Constructor 
+\begin{DoxyParams}{Parameters}
+{\em type} & type of component \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_component_a7b38212a9293803fead74484c17110ef}\label{class_component_a7b38212a9293803fead74484c17110ef}} 
+\index{Component@{Component}!Parent@{Parent}}
+\index{Parent@{Parent}!Component@{Component}}
+\subsubsection{\texorpdfstring{Parent()}{Parent()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \+\_\+\+\_\+inline void Component\+::\+Parent (\begin{DoxyParamCaption}\item[{Game\+Object\+Ptr}]{parent }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+Set parent of component 
+\begin{DoxyParams}{Parameters}
+{\em parent} & gameobject to set as parent \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_component_ad90ed57aa805d3ebbb4f74734e8ee9a8}\label{class_component_ad90ed57aa805d3ebbb4f74734e8ee9a8}} 
+\index{Component@{Component}!Parent@{Parent}}
+\index{Parent@{Parent}!Component@{Component}}
+\subsubsection{\texorpdfstring{Parent()}{Parent()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \+\_\+\+\_\+inline Game\+Object\+Ptr Component\+::\+Parent (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+Get parent \begin{DoxyReturn}{Returns}
+return components parent 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_component_a2b21e7a2223fe6917c34eb9e789c1095}\label{class_component_a2b21e7a2223fe6917c34eb9e789c1095}} 
+\index{Component@{Component}!Type@{Type}}
+\index{Type@{Type}!Component@{Component}}
+\subsubsection{\texorpdfstring{Type()}{Type()}}
+{\footnotesize\ttfamily \+\_\+\+\_\+inline \mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995}{Component\+::\+Type\+Enum}} Component\+::\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+Get type \begin{DoxyReturn}{Returns}
+type of component 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_component_ae171b1e9dc2d4cf3e62f4184e46860d5}\label{class_component_ae171b1e9dc2d4cf3e62f4184e46860d5}} 
+\index{Component@{Component}!Update@{Update}}
+\index{Update@{Update}!Component@{Component}}
+\subsubsection{\texorpdfstring{Update()}{Update()}}
+{\footnotesize\ttfamily virtual void Component\+::\+Update (\begin{DoxyParamCaption}\item[{float}]{dt }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+Component-\/specific render code. 
+\begin{DoxyParams}{Parameters}
+{\em dt} & delta time \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/Component.\+h\end{DoxyCompactItemize}

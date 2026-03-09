@@ -1,0 +1,25 @@
+{
+    "Functions": [
+        {
+            "Function": "OnSpawn",
+            "OnSpawn": {
+                "branchType": "ExplosionSpawn",
+                "ExplosionSpawn": []
+            }
+        },
+        {
+            "Function": "OnUpdate",
+            "OnUpdate": {
+                "branchType": "ExplosionUpdate",
+                "ExplosionUpdate": []
+            }
+        },
+        {
+            "Function": "OnDeath",
+            "OnDeath": {
+                "branchType": "ExplosionDeath",
+                "ExplosionDeath": []
+            }
+        }
+    ]
+}

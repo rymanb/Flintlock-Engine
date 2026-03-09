@@ -1,0 +1,34 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": 0.0,
+      "PosY": 0.0,
+      "ScaleX": 0.0,
+      "ScaleY": 0.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Physics"
+    },
+    {
+      "type": "ColliderEnvironment",
+      "cType": 2,
+      "cRidgidBody": 0
+    },
+    {
+      "type": "BehaviourBlock",
+      "Curr": -1,
+      "Next": 0
+    },
+    {
+      "type": "Tag",
+      "Tag": "Hide",
+      "SecondaryTags": {
+        "Tag0": "NoSave"
+      }
+    }
+  ]
+}
+
+    

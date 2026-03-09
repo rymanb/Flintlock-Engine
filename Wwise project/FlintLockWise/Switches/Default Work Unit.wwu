@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{6C647BBE-3E71-4F46-914B-823F42BFFABA}" SchemaVersion="103">
+	<Switches>
+		<WorkUnit Name="Default Work Unit" ID="{6C647BBE-3E71-4F46-914B-823F42BFFABA}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="BGM_Test" ID="{D2859426-FB04-4BFE-AF63-96A7774291B9}">
+					<ChildrenList>
+						<Switch Name="Normal" ID="{7074B15B-6DC7-4783-A3A8-0DF5291E0CDF}"/>
+						<Switch Name="Spooky" ID="{AAC010C5-CF42-457F-9BE6-AB0B8A1AB208}"/>
+						<Switch Name="bright" ID="{865477BF-C50B-48AB-A146-7F003A74CDA2}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="Material" ID="{A02749D1-DBD4-4276-9B17-B3793538DEEB}">
+					<ChildrenList>
+						<Switch Name="Metal" ID="{969C6BDA-A40B-4E96-BCB0-03A09BC27F7D}"/>
+						<Switch Name="Grass" ID="{1910EE25-7AA5-4DEB-8A08-0C29B8B5C72B}"/>
+						<Switch Name="Concrete" ID="{1EFAA27C-EE75-4452-92D3-3A012A5C2DFB}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

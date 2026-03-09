@@ -1,0 +1,13 @@
+{
+  "object": [
+    {
+      "type": "Transform",
+      "pos":  0
+
+    },
+    {
+      "type": "Physics",
+      "acceleration":  0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{ "columns":6,
+ "image":"..\/Textures\/Wall_01_Gradient.png",
+ "imageheight":768,
+ "imagewidth":768,
+ "margin":0,
+ "name":"Wall Tiles",
+ "spacing":0,
+ "tilecount":36,
+ "tiledversion":"1.9.2",
+ "tileheight":128,
+ "tilewidth":128,
+ "type":"tileset",
+ "version":"1.9"
+}

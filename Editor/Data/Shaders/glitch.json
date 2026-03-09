@@ -1,0 +1,5 @@
+{
+  "name": "glitch",
+  "vertex": "glitchV",
+  "fragment": "glitchF"
+}

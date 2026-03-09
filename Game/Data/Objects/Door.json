@@ -1,0 +1,42 @@
+{
+  "components": [
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 1,
+      "Texture": "env_pr_Lazerdoor",
+      "Cols": 1,
+      "Rows": 2
+  },
+  {
+      "type": "Transform",
+      "PosX": -386.8605041503906,
+      "PosY": -525.4241943359375,
+      "ScaleX": 257.0,
+      "ScaleY": 396.0,
+      "Rotation": 0.0
+  },
+  {
+      "type": "ColliderEnvironment",
+      "cRidgidBody": 0,
+      "cType": 2,
+      "Width": 262.0,
+      "Height": 128.0,
+      "OffsetX": 0.0,
+      "OffsetY": -49.0
+  },
+    {
+      "type": "BehaviourBlock",
+      "Curr": -1,
+      "Next": 0
+    },
+    {
+      "type": "Tag",
+      "Tag": "Door",
+      "SecondaryTags": {
+          "Tag0": "NoSave",
+          "Tag1": "Hide"
+        }
+    }
+  ]
+}

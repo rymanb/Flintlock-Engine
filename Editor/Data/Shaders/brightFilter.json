@@ -1,0 +1,5 @@
+{
+  "name": "brightFilter",
+  "vertex": "brightFilterV",
+  "fragment": "brightFilterF"
+}

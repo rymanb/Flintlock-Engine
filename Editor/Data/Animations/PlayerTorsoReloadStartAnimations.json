@@ -1,0 +1,261 @@
+{
+  "SpriteSheet": "PlayerReloadStart",
+  "Animation": [
+    {
+      "Name": "ReloadStart_0",
+      "StartingFrame": 0,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_1",
+      "StartingFrame": 8,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_2",
+      "StartingFrame": 16,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_3",
+      "StartingFrame": 24,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_4",
+      "StartingFrame": 32,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_5",
+      "StartingFrame": 40,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_6",
+      "StartingFrame": 48,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_7",
+      "StartingFrame": 56,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_8",
+      "StartingFrame": 64,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_9",
+      "StartingFrame": 72,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_10",
+      "StartingFrame": 80,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_11",
+      "StartingFrame": 88,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_12",
+      "StartingFrame": 96,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_13",
+      "StartingFrame": 104,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_14",
+      "StartingFrame": 112,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadStart_15",
+      "StartingFrame": 120,
+      "FrameCount": 8,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_0",
+      "StartingFrame": 7,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_1",
+      "StartingFrame": 15,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_2",
+      "StartingFrame": 23,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_3",
+      "StartingFrame": 31,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_4",
+      "StartingFrame": 39,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_5",
+      "StartingFrame": 47,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_6",
+      "StartingFrame": 55,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_7",
+      "StartingFrame": 63,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_8",
+      "StartingFrame": 71,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_9",
+      "StartingFrame": 79,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_10",
+      "StartingFrame": 87,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_11",
+      "StartingFrame": 95,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_12",
+      "StartingFrame": 103,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_13",
+      "StartingFrame": 111,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_14",
+      "StartingFrame": 119,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "ReloadHold_15",
+      "StartingFrame": 127,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    }
+  ]
+}

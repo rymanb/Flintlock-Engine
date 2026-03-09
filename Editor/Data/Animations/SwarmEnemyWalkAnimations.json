@@ -1,0 +1,133 @@
+{
+  "SpriteSheet": "EnemyWalk",
+  "Animation": [
+    {
+      "Name": "0",
+      "StartingFrame": 0,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "1",
+      "StartingFrame": 1,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "2",
+      "StartingFrame": 2,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "3",
+      "StartingFrame": 3,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "4",
+      "StartingFrame": 4,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "5",
+      "StartingFrame": 5,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "6",
+      "StartingFrame": 6,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "7",
+      "StartingFrame": 7,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "8",
+      "StartingFrame": 8,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "9",
+      "StartingFrame": 9,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "10",
+      "StartingFrame": 10,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "11",
+      "StartingFrame": 11,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "12",
+      "StartingFrame": 12,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "13",
+      "StartingFrame": 13,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "14",
+      "StartingFrame": 14,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    },
+    {
+      "Name": "15",
+      "StartingFrame": 15,
+      "FrameCount": 1,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": true
+    }
+  ]
+}

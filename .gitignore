@@ -1,0 +1,34 @@
+.vs
+/bin/
+/bin-int/
+/Editor/CompileData.obj
+/Editor/FLDependancies/
+/Editor/CompileData/
+
+#Ignore thumbnails created by Windows
+Thumbs.db
+#Ignore files built by Visual Studio
+*.user
+*.aps
+*.pch
+*.vspscc
+*_i.c
+*_p.c
+*.ncb
+*.suo
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.sbr
+obj/
+.vs/
+#Nuget packages folder
+packages/
+*.ilk
+*.exp
+*.log
+*.dmp
+/Editor/imgui.ini
+/Editor/Data/Scenes/temp*.fls
+/Editor/Data/Scenes/Layers/temp*.fls

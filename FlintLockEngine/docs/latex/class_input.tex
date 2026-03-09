@@ -1,0 +1,139 @@
+\hypertarget{class_input}{}\section{Input Class Reference}
+\label{class_input}\index{Input@{Input}}
+
+
+Class to handle Keyboard and Mouse Inputs.  
+
+
+
+
+{\ttfamily \#include $<$F\+L\+Input.\+h$>$}
+
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_input_ab00ae584ba92b4ba506c135977eb068b}\label{class_input_ab00ae584ba92b4ba506c135977eb068b}} 
+static void \mbox{\hyperlink{class_input_ab00ae584ba92b4ba506c135977eb068b}{Init}} ()
+\begin{DoxyCompactList}\small\item\em Initialize the \mbox{\hyperlink{class_input}{Input}} handler. \end{DoxyCompactList}\item 
+static bool \mbox{\hyperlink{class_input_ab177ada42c9defa18839f37c56cb81af}{Key\+Pressed}} (int keycode)
+\begin{DoxyCompactList}\small\item\em Given A keycode will return whether it was pressed or not. \end{DoxyCompactList}\item 
+static bool \mbox{\hyperlink{class_input_a7acbc7d8dce6c2038fb7f0716576271e}{Key\+Released}} (int keycode)
+\begin{DoxyCompactList}\small\item\em Will return if a key has been released. \end{DoxyCompactList}\item 
+static bool \mbox{\hyperlink{class_input_a4d07f52ca8e900972af3cdec5bcd9d12}{Key\+Down}} (int keycode)
+\begin{DoxyCompactList}\small\item\em Get whether key is pressed/held down. \end{DoxyCompactList}\item 
+static bool \mbox{\hyperlink{class_input_aaa3669514a8630cea1cfd8d13a52bc42}{Mouse\+Pressed}} (int button)
+\begin{DoxyCompactList}\small\item\em Get whether mouse is pressed/held down. \end{DoxyCompactList}\item 
+static float \mbox{\hyperlink{class_input_ac025afbc257c0d48fbfa1cd1f581c77f}{MouseX}} ()
+\begin{DoxyCompactList}\small\item\em Gets mouse\textquotesingle{}s x position. \end{DoxyCompactList}\item 
+static float \mbox{\hyperlink{class_input_a831c029e2370d32d470c9e65cf610ba0}{MouseY}} ()
+\begin{DoxyCompactList}\small\item\em Gets mouse\textquotesingle{}s y position. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Class to handle Keyboard and Mouse Inputs. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_input_a4d07f52ca8e900972af3cdec5bcd9d12}\label{class_input_a4d07f52ca8e900972af3cdec5bcd9d12}} 
+\index{Input@{Input}!KeyDown@{KeyDown}}
+\index{KeyDown@{KeyDown}!Input@{Input}}
+\subsubsection{\texorpdfstring{KeyDown()}{KeyDown()}}
+{\footnotesize\ttfamily static bool Input\+::\+Key\+Down (\begin{DoxyParamCaption}\item[{int}]{keycode }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Get whether key is pressed/held down. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em keycode} & key you want to check. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If key is down or not 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_input_ab177ada42c9defa18839f37c56cb81af}\label{class_input_ab177ada42c9defa18839f37c56cb81af}} 
+\index{Input@{Input}!KeyPressed@{KeyPressed}}
+\index{KeyPressed@{KeyPressed}!Input@{Input}}
+\subsubsection{\texorpdfstring{KeyPressed()}{KeyPressed()}}
+{\footnotesize\ttfamily static bool Input\+::\+Key\+Pressed (\begin{DoxyParamCaption}\item[{int}]{keycode }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Given A keycode will return whether it was pressed or not. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em keycode} & key you want to check. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If key is pressed or not 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_input_a7acbc7d8dce6c2038fb7f0716576271e}\label{class_input_a7acbc7d8dce6c2038fb7f0716576271e}} 
+\index{Input@{Input}!KeyReleased@{KeyReleased}}
+\index{KeyReleased@{KeyReleased}!Input@{Input}}
+\subsubsection{\texorpdfstring{KeyReleased()}{KeyReleased()}}
+{\footnotesize\ttfamily static bool Input\+::\+Key\+Released (\begin{DoxyParamCaption}\item[{int}]{keycode }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Will return if a key has been released. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em keycode} & key you want to check. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If key is released or not 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_input_aaa3669514a8630cea1cfd8d13a52bc42}\label{class_input_aaa3669514a8630cea1cfd8d13a52bc42}} 
+\index{Input@{Input}!MousePressed@{MousePressed}}
+\index{MousePressed@{MousePressed}!Input@{Input}}
+\subsubsection{\texorpdfstring{MousePressed()}{MousePressed()}}
+{\footnotesize\ttfamily static bool Input\+::\+Mouse\+Pressed (\begin{DoxyParamCaption}\item[{int}]{button }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Get whether mouse is pressed/held down. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em button} & on mouse you want to check. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If mouse is pressed or not 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_input_ac025afbc257c0d48fbfa1cd1f581c77f}\label{class_input_ac025afbc257c0d48fbfa1cd1f581c77f}} 
+\index{Input@{Input}!MouseX@{MouseX}}
+\index{MouseX@{MouseX}!Input@{Input}}
+\subsubsection{\texorpdfstring{MouseX()}{MouseX()}}
+{\footnotesize\ttfamily static float Input\+::\+MouseX (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Gets mouse\textquotesingle{}s x position. 
+
+\begin{DoxyReturn}{Returns}
+Current mouse x position 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_input_a831c029e2370d32d470c9e65cf610ba0}\label{class_input_a831c029e2370d32d470c9e65cf610ba0}} 
+\index{Input@{Input}!MouseY@{MouseY}}
+\index{MouseY@{MouseY}!Input@{Input}}
+\subsubsection{\texorpdfstring{MouseY()}{MouseY()}}
+{\footnotesize\ttfamily static float Input\+::\+MouseY (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Gets mouse\textquotesingle{}s y position. 
+
+\begin{DoxyReturn}{Returns}
+Current mouse y position 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/F\+L\+Input.\+h\item 
+src/F\+L\+System.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,13 @@
+{
+    "Texture": "bosshieldsprite",
+    "Rows": 3,
+    "Cols": 3,
+    "Alpha": 1.0,
+    "TintColorR": 1.0,
+    "TintColorG": 1.0,
+    "TintColorB": 1.0,
+    "TintColorA": 1.0,
+    "Transparent": true,
+    "DrawOrder": 2,
+    "FrameIndex": 4
+}

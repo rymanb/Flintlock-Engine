@@ -1,0 +1,28 @@
+{
+    "list": [
+        {
+            "path": "Background"
+        },
+        {
+            "path": "Main Game"
+        },
+        {
+            "path": "InGame UI"
+        },
+        {
+            "path": "Main Menu"
+        },
+        {
+            "path": "Glory Screen"
+        },
+        {
+            "path": "Logo Splash Screen"
+        },
+        {
+            "path": "Wwise Splash Screen"
+        },
+        {
+            "path": "DigiPen Splash Screen"
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "active": 0,
+    "list": [
+        {
+            "name": "tilebig",
+            "archetype": "Tilemap",
+            "components": []
+        }
+    ]
+}

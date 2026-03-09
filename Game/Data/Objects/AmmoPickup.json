@@ -1,0 +1,38 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": 0.0,
+      "PosY": 0.0,
+      "ScaleX": 100.0,
+      "ScaleY": 100.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "prx_fx_ss_AmmoPickup",
+      "Cols": 4,
+      "Rows": 3
+    },
+    {
+      "type": "Animation"
+    },
+    {
+      "type": "Animator",
+      "filename": ["AmmoPickupAnimator"]
+    },
+    {
+      "type": "BehaviourVFX",
+      "Curr": -1,
+      "Next": 0
+    },
+    {
+      "type": "Tag",
+      "Tag": "VFX"
+    }
+  ]
+}
+
+    

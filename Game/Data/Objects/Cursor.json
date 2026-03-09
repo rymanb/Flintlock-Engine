@@ -1,0 +1,31 @@
+{
+    "components": [
+        {
+            "type": "Transform",
+            "PosX": 0.0,
+            "PosY": 0.0,
+            "ScaleX": 0.0,
+            "ScaleY": 0.0,
+            "Rotation": 0.0
+        },
+        {
+            "type": "Collider",
+            "cRidgidBody": 1,
+            "cType": 1,
+            "Width": 5.0,
+            "Height": 5.0,
+            "OffsetX": 0.0,
+            "OffsetY": 0.0
+        },
+        {
+            "type": "BehaviourCursor",
+            "Curr": -1,
+            "Next": 0
+        },
+        {
+            "type": "Tag",
+            "Tag": "Cursor",
+            "SecondaryTags": {}
+        }
+    ]
+}

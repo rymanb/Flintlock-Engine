@@ -1,0 +1,160 @@
+\hypertarget{class_game_object}{}\section{Game\+Object Class Reference}
+\label{class_game_object}\index{GameObject@{GameObject}}
+
+
+Game Object Class.  
+
+
+
+
+{\ttfamily \#include $<$Game\+Object.\+h$>$}
+
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{class_game_object_a0348e3ee2e83d56eafca7a3547f432c4}\label{class_game_object_a0348e3ee2e83d56eafca7a3547f432c4}} 
+\mbox{\hyperlink{class_game_object_a0348e3ee2e83d56eafca7a3547f432c4}{Game\+Object}} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_game_object_ac80a10c36591bd7a805c849581034e3a}{Game\+Object}} (std\+::string object\+Name)
+\begin{DoxyCompactList}\small\item\em Construct from json file. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_game_object_ab82dfdb656f9051c0587e6593b2dda97}\label{class_game_object_ab82dfdb656f9051c0587e6593b2dda97}} 
+\mbox{\hyperlink{class_game_object_ab82dfdb656f9051c0587e6593b2dda97}{$\sim$\+Game\+Object}} ()
+\begin{DoxyCompactList}\small\item\em Destructor. \end{DoxyCompactList}\item 
+Game\+Object\+Ptr \mbox{\hyperlink{class_game_object_a38bac4d60d4bdde1f7fe5cb863424508}{Clone}} ()
+\item 
+void \mbox{\hyperlink{class_game_object_a758033c0f3a5d5582b0f1d3a1a9a9920}{Add}} (Component\+Ptr component)
+\item 
+Component\+Ptr \mbox{\hyperlink{class_game_object_a5f8f334941fb990acae415c3baea9857}{Get}} (\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995}{Component\+::\+Type\+Enum}} type)
+\item 
+\mbox{\Hypertarget{class_game_object_a745a20eb1002d270c618b48334f57f91}\label{class_game_object_a745a20eb1002d270c618b48334f57f91}} 
+{\footnotesize template$<$typename type $>$ }\\type $\ast$ \mbox{\hyperlink{class_game_object_a745a20eb1002d270c618b48334f57f91}{Get\+Component}} (\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995}{Component\+::\+Type\+Enum}} type\+Id)
+\begin{DoxyCompactList}\small\item\em Type safe method for accessing the components. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_game_object_ab26a16410c9065c8fb97cb005e8f16ab}\label{class_game_object_ab26a16410c9065c8fb97cb005e8f16ab}} 
+void \mbox{\hyperlink{class_game_object_ab26a16410c9065c8fb97cb005e8f16ab}{Update}} (float dt)
+\begin{DoxyCompactList}\small\item\em Update any components of the game object. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_game_object_a7eda0c975632264899df996df589f72e}\label{class_game_object_a7eda0c975632264899df996df589f72e}} 
+void \mbox{\hyperlink{class_game_object_a7eda0c975632264899df996df589f72e}{Draw}} (void)
+\begin{DoxyCompactList}\small\item\em Draw any components of the game object. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_game_object_af55ddcdd4147ce9b3b521d5f71603e55}{Is\+Named}} (std\+::string name\+Cmp)
+\item 
+\mbox{\Hypertarget{class_game_object_abf1959fad10ea04673a182029f1f81b9}\label{class_game_object_abf1959fad10ea04673a182029f1f81b9}} 
+void \mbox{\hyperlink{class_game_object_abf1959fad10ea04673a182029f1f81b9}{Destroy}} ()
+\begin{DoxyCompactList}\small\item\em Flag a game object for destruction. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_game_object_a0bed207b5508c1fe945287bf64c0b92f}\label{class_game_object_a0bed207b5508c1fe945287bf64c0b92f}} 
+bool {\bfseries Is\+Destroyed} ()
+\item 
+void \mbox{\hyperlink{class_game_object_a2f963d41a5f4f9d7cb6785a38ada9ca4}{Set\+Name}} (std\+::string name\+Cmp)
+\item 
+std\+::string \mbox{\hyperlink{class_game_object_a74ce03d596c95cf6ebb8105c02260e7f}{Get\+Name}} ()
+\item 
+\mbox{\Hypertarget{class_game_object_a3ca8d1a4d8b8b15b399569bdf2e34fb5}\label{class_game_object_a3ca8d1a4d8b8b15b399569bdf2e34fb5}} 
+Component\+Ptr \mbox{\hyperlink{class_game_object_a3ca8d1a4d8b8b15b399569bdf2e34fb5}{Binary\+Search}} (\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995}{Component\+::\+Type\+Enum}} type)
+\begin{DoxyCompactList}\small\item\em Search component vector for given type using a Binary search. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_object_a8b7860134198676bd32dd64c90535df6}{Read}} (rapidjson\+::\+Document \&stream)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Game Object Class. 
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_game_object_ac80a10c36591bd7a805c849581034e3a}\label{class_game_object_ac80a10c36591bd7a805c849581034e3a}} 
+\index{GameObject@{GameObject}!GameObject@{GameObject}}
+\index{GameObject@{GameObject}!GameObject@{GameObject}}
+\subsubsection{\texorpdfstring{GameObject()}{GameObject()}}
+{\footnotesize\ttfamily Game\+Object\+::\+Game\+Object (\begin{DoxyParamCaption}\item[{std\+::string}]{object\+Name }\end{DoxyParamCaption})}
+
+
+
+Construct from json file. 
+
+Create game object from json file 
+\begin{DoxyParams}{Parameters}
+{\em object\+Name} & json file to construct(\+Dont include full path) \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_game_object_a758033c0f3a5d5582b0f1d3a1a9a9920}\label{class_game_object_a758033c0f3a5d5582b0f1d3a1a9a9920}} 
+\index{GameObject@{GameObject}!Add@{Add}}
+\index{Add@{Add}!GameObject@{GameObject}}
+\subsubsection{\texorpdfstring{Add()}{Add()}}
+{\footnotesize\ttfamily void Game\+Object\+::\+Add (\begin{DoxyParamCaption}\item[{Component\+Ptr}]{component }\end{DoxyParamCaption})}
+
+Add component to game object 
+\begin{DoxyParams}{Parameters}
+{\em component} & component to add \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_game_object_a38bac4d60d4bdde1f7fe5cb863424508}\label{class_game_object_a38bac4d60d4bdde1f7fe5cb863424508}} 
+\index{GameObject@{GameObject}!Clone@{Clone}}
+\index{Clone@{Clone}!GameObject@{GameObject}}
+\subsubsection{\texorpdfstring{Clone()}{Clone()}}
+{\footnotesize\ttfamily Game\+Object\+Ptr Game\+Object\+::\+Clone (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Dynamically allocate a clone of an existing game object. 
+\begin{DoxyParams}{Parameters}
+{\em other} & Pointer to the game object to be cloned. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_game_object_a5f8f334941fb990acae415c3baea9857}\label{class_game_object_a5f8f334941fb990acae415c3baea9857}} 
+\index{GameObject@{GameObject}!Get@{Get}}
+\index{Get@{Get}!GameObject@{GameObject}}
+\subsubsection{\texorpdfstring{Get()}{Get()}}
+{\footnotesize\ttfamily Component\+Ptr Game\+Object\+::\+Get (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_component_a099bf50a27773420c51ef1dd01d3a995}{Component\+::\+Type\+Enum}}}]{type }\end{DoxyParamCaption})}
+
+Get a component of the specified type. \begin{DoxyReturn}{Returns}
+N\+U\+LL if no such component is found. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_game_object_a74ce03d596c95cf6ebb8105c02260e7f}\label{class_game_object_a74ce03d596c95cf6ebb8105c02260e7f}} 
+\index{GameObject@{GameObject}!GetName@{GetName}}
+\index{GetName@{GetName}!GameObject@{GameObject}}
+\subsubsection{\texorpdfstring{GetName()}{GetName()}}
+{\footnotesize\ttfamily std\+::string Game\+Object\+::\+Get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get the name of the Object \begin{DoxyReturn}{Returns}
+name of object 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_game_object_af55ddcdd4147ce9b3b521d5f71603e55}\label{class_game_object_af55ddcdd4147ce9b3b521d5f71603e55}} 
+\index{GameObject@{GameObject}!IsNamed@{IsNamed}}
+\index{IsNamed@{IsNamed}!GameObject@{GameObject}}
+\subsubsection{\texorpdfstring{IsNamed()}{IsNamed()}}
+{\footnotesize\ttfamily bool Game\+Object\+::\+Is\+Named (\begin{DoxyParamCaption}\item[{std\+::string}]{name\+Cmp }\end{DoxyParamCaption})}
+
+Compare the game object\textquotesingle{}s name with the specified name. 
+\begin{DoxyParams}{Parameters}
+{\em name\+Cmp} & Pointer to the name to be checked. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If the game object pointer is valid, then return true if the names match, false otherwise, else return false. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_game_object_a8b7860134198676bd32dd64c90535df6}\label{class_game_object_a8b7860134198676bd32dd64c90535df6}} 
+\index{GameObject@{GameObject}!Read@{Read}}
+\index{Read@{Read}!GameObject@{GameObject}}
+\subsubsection{\texorpdfstring{Read()}{Read()}}
+{\footnotesize\ttfamily void Game\+Object\+::\+Read (\begin{DoxyParamCaption}\item[{rapidjson\+::\+Document \&}]{stream }\end{DoxyParamCaption})}
+
+Read (and construct) the components associated with a game object. 
+\begin{DoxyParams}{Parameters}
+{\em stream} & json document to read \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_game_object_a2f963d41a5f4f9d7cb6785a38ada9ca4}\label{class_game_object_a2f963d41a5f4f9d7cb6785a38ada9ca4}} 
+\index{GameObject@{GameObject}!SetName@{SetName}}
+\index{SetName@{SetName}!GameObject@{GameObject}}
+\subsubsection{\texorpdfstring{SetName()}{SetName()}}
+{\footnotesize\ttfamily void Game\+Object\+::\+Set\+Name (\begin{DoxyParamCaption}\item[{std\+::string}]{name\+Cmp }\end{DoxyParamCaption})}
+
+Set the game object\textquotesingle{}s name. 
+\begin{DoxyParams}{Parameters}
+{\em name\+Cmp} & Pointer to the game object\textquotesingle{}s new name. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/Game\+Object.\+h\item 
+src/Game\+Object.\+cpp\end{DoxyCompactItemize}

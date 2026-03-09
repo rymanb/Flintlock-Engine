@@ -1,0 +1,5 @@
+{
+    "name": "Wave",
+    "vertex": "WaveV",
+    "fragment": "WaveF"
+}

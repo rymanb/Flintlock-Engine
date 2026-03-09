@@ -1,0 +1,51 @@
+{
+  "components": [
+    {
+        "type": "Transform",
+        "PosX": 1798.034912109375,
+        "PosY": 334.3251647949219,
+        "ScaleX": 200.0,
+        "ScaleY": 200.0,
+        "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "Font_Sheet",
+      "Cols": 16,
+      "Rows": 6,
+      "DrawOrder": 1
+    },
+    {
+        "type": "ColliderEnvironment",
+        "cRidgidBody": 0,
+        "cType": 2,
+        "Width": 1500.0,
+        "Height": 1500.0,
+        "OffsetX": 0.0,
+        "OffsetY": 0.0
+    },
+    {
+        "type": "Spawner",
+        "Max": 20,
+        "Rate": 0,
+        "Radius": 500.0,
+        "Active": 0
+        
+    },
+    {
+        "type": "BehaviourRoom",
+        "Curr": -1,
+        "Next": 0,
+        "roomNumber": 5
+    },
+    {
+        "type": "Tag",
+        "Tag": "Room",
+        "SecondaryTags": {}
+    }
+  ]
+}
+
+    

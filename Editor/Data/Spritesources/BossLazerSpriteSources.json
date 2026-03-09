@@ -1,0 +1,27 @@
+{
+    "Entry": "PowerOn",
+    "SpriteSource": [
+      {
+        "Name": "PowerOn",
+        "Texture": "fx_anim_ss_BossLazerStart",
+        "Cols": 2,
+        "Rows": 3,
+        "Transparent": true
+      },
+      {
+        "Name": "Idle",
+        "Texture": "fx_anim_ss_BossLazerIdle",
+        "Cols": 2,
+        "Rows": 3,
+        "Transparent": true
+      },
+      {
+        "Name": "PowerOff",
+        "Texture": "fx_anim_ss_BossLazerEnd",
+        "Cols": 2,
+        "Rows": 4,
+        "Transparent": true
+      }
+    ]
+}
+  

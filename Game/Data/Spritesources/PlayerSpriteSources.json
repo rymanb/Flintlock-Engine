@@ -1,0 +1,27 @@
+{
+    "Entry": "PlayerWalk",
+    "SpriteSource": [
+      {
+        "Name": "PlayerWalk",
+        "Texture": "ch_anim_ss_PlayerWalk",
+        "Cols": 20,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerStrafe",
+        "Texture": "ch_anim_ss_PlayerStrafe",
+        "Cols": 20,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerDeath",
+        "Texture": "ch_anim_ss_PlayerDeath",
+        "Cols": 7,
+        "Rows": 5,
+        "Transparent": true
+      }
+    ]
+}
+  

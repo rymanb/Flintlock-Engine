@@ -1,0 +1,13 @@
+{
+    "Entry": "BossBasicAnim",
+    "SpriteSource": [
+      {
+        "Name": "BossBasicAnim",
+        "Texture": "LaserHazard",
+        "Cols": 4,
+        "Rows": 8,
+        "Transparent": true
+      }
+    ]
+}
+  

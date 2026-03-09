@@ -1,0 +1,13 @@
+{
+  "SpriteSheet": "Idle",
+  "Animation": [
+    {
+      "Name": "Idle",
+      "StartingFrame": 0,
+      "FrameCount": 6,
+      "Duration": 0.01,
+      "Reverse": false,
+      "Loop": true
+    }
+  ]
+}

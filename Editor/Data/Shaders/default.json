@@ -1,0 +1,5 @@
+{
+  "name": "default",
+  "vertex": "defaultV",
+  "fragment": "defaultF"
+}

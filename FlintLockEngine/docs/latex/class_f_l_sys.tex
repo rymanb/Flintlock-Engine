@@ -1,0 +1,94 @@
+\hypertarget{class_f_l_sys}{}\section{F\+L\+Sys Class Reference}
+\label{class_f_l_sys}\index{FLSys@{FLSys}}
+
+
+Class for the FL systems.  
+
+
+
+
+{\ttfamily \#include $<$F\+L\+System.\+h$>$}
+
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static int \mbox{\hyperlink{class_f_l_sys_a62c66bbfcbb141a5f24c67f5db19c311}{Init}} (\mbox{\hyperlink{class_f_l_sys_init_info}{F\+L\+Sys\+Init\+Info}} $\ast$sys\+Info)
+\begin{DoxyCompactList}\small\item\em Initialize engine systems. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{class_f_l_sys_a991e44d82dde56b9db70d4bc4d46f51c}\label{class_f_l_sys_a991e44d82dde56b9db70d4bc4d46f51c}} 
+static void \mbox{\hyperlink{class_f_l_sys_a991e44d82dde56b9db70d4bc4d46f51c}{Frame\+Start}} ()
+\begin{DoxyCompactList}\small\item\em Start the next frame of engine. \end{DoxyCompactList}\item 
+static G\+L\+F\+Wwindow $\ast$ \mbox{\hyperlink{class_f_l_sys_aa2fe8e398364172c9f13541aa0a86301}{Window}} ()
+\begin{DoxyCompactList}\small\item\em Get window. \end{DoxyCompactList}\item 
+static bool \mbox{\hyperlink{class_f_l_sys_a5837976f3c38aecb071f4fc9b223d088}{Should\+Exit}} ()
+\begin{DoxyCompactList}\small\item\em Check if the window exit. \end{DoxyCompactList}\item 
+static \mbox{\hyperlink{class_f_l_sys}{F\+L\+Sys}} $\ast$ \mbox{\hyperlink{class_f_l_sys_a26d4c79225619a09f100fe3619f8fbab}{Instance}} ()
+\begin{DoxyCompactList}\small\item\em Return or create Instance of system. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Class for the FL systems. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{class_f_l_sys_a62c66bbfcbb141a5f24c67f5db19c311}\label{class_f_l_sys_a62c66bbfcbb141a5f24c67f5db19c311}} 
+\index{FLSys@{FLSys}!Init@{Init}}
+\index{Init@{Init}!FLSys@{FLSys}}
+\subsubsection{\texorpdfstring{Init()}{Init()}}
+{\footnotesize\ttfamily int F\+L\+Sys\+::\+Init (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_f_l_sys_init_info}{F\+L\+Sys\+Init\+Info}} $\ast$}]{sys\+Info }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Initialize engine systems. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sys\+Info} & information on how to create window \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 if succeded, 0 if failed 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_f_l_sys_a26d4c79225619a09f100fe3619f8fbab}\label{class_f_l_sys_a26d4c79225619a09f100fe3619f8fbab}} 
+\index{FLSys@{FLSys}!Instance@{Instance}}
+\index{Instance@{Instance}!FLSys@{FLSys}}
+\subsubsection{\texorpdfstring{Instance()}{Instance()}}
+{\footnotesize\ttfamily static \mbox{\hyperlink{class_f_l_sys}{F\+L\+Sys}}$\ast$ F\+L\+Sys\+::\+Instance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Return or create Instance of system. 
+
+\begin{DoxyReturn}{Returns}
+static Instance of system 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_f_l_sys_a5837976f3c38aecb071f4fc9b223d088}\label{class_f_l_sys_a5837976f3c38aecb071f4fc9b223d088}} 
+\index{FLSys@{FLSys}!ShouldExit@{ShouldExit}}
+\index{ShouldExit@{ShouldExit}!FLSys@{FLSys}}
+\subsubsection{\texorpdfstring{ShouldExit()}{ShouldExit()}}
+{\footnotesize\ttfamily static bool F\+L\+Sys\+::\+Should\+Exit (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Check if the window exit. 
+
+\begin{DoxyReturn}{Returns}
+true if should exit, false if not 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_f_l_sys_aa2fe8e398364172c9f13541aa0a86301}\label{class_f_l_sys_aa2fe8e398364172c9f13541aa0a86301}} 
+\index{FLSys@{FLSys}!Window@{Window}}
+\index{Window@{Window}!FLSys@{FLSys}}
+\subsubsection{\texorpdfstring{Window()}{Window()}}
+{\footnotesize\ttfamily G\+L\+F\+Wwindow $\ast$ F\+L\+Sys\+::\+Window (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Get window. 
+
+\begin{DoxyReturn}{Returns}
+Engine window pointer 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/F\+L\+System.\+h\item 
+src/F\+L\+System.\+cpp\end{DoxyCompactItemize}

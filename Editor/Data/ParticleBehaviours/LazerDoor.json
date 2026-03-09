@@ -1,0 +1,55 @@
+{
+    "ParticleComponents": [
+        {
+            "type": "AlphaMod",
+            "initValue": 1.0,
+            "endValue": 0.0,
+            "rate": -0.4000000059604645
+        },
+        {
+            "type": "TransformMod",
+            "Offset": [
+                10.0,
+                50.0
+            ],
+            "EmitterType": "Line",
+            "Point1": [
+                -100,
+                0
+            ],
+            "Point2": [
+                100,
+                0
+            ]
+        },
+        {
+            "type": "PhysicsMod",
+            "StartSpeed": 100.0,
+            "EndSpeed": 0.0,
+            "Acceleration": [
+                0,
+                0
+            ],
+            "Angle": 30.0,
+            "AngleRange": 180.0,
+            "Explode": true
+        },
+        {
+            "type": "LifetimeMod",
+            "MaxLifetime": 1.0,
+            "MinLifetime": 0.75,
+            "Randomize": true
+        },
+        {
+            "type": "SizeMod",
+            "InitSize": [
+                7,
+                7
+            ],
+            "EndSize": [
+                0,
+                0
+            ]
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+{ "columns":3,
+ "image":"..\/Textures\/Tile_Moss_Overlay.png",
+ "imageheight":1024,
+ "imagewidth":768,
+ "margin":0,
+ "name":"Tile_Moss_Overlay",
+ "properties":[
+        {
+         "name":"background",
+         "type":"bool",
+         "value":true
+        }, 
+        {
+         "name":"transparent",
+         "type":"bool",
+         "value":false
+        }],
+ "spacing":0,
+ "tilecount":12,
+ "tiledversion":"1.8.2",
+ "tileheight":256,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.8"
+}

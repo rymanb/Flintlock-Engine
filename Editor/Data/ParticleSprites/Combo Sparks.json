@@ -1,0 +1,13 @@
+{
+    "Texture": "debugRect",
+    "Rows": 1,
+    "Cols": 1,
+    "Alpha": 1.0,
+    "TintColorR": 1.0,
+    "TintColorG": 0.7876448035240173,
+    "TintColorB": 0.0,
+    "TintColorA": 1.0,
+    "Transparent": false,
+    "DrawOrder": 2,
+    "FrameIndex": 0
+}

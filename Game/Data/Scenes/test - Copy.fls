@@ -1,0 +1,28 @@
+{
+  "active": 1,
+  "list": [
+    {
+      "archetype": "Background",
+      "name": "Nuts"
+    },
+    {
+      "archetype": "Player",
+      "name": "Deez",
+      "components": [
+        {
+          "type": "Transform",
+          "PosY": 0.0,
+          "PosX": 200.0
+        },
+        {
+          "type": "Sprite",
+          "Alpha": 1.0,
+          "Frame Index": 0,
+          "Texture": "Ch_Ani_Sp_WalkCyclePrototype1_12FPS",
+          "Cols": 12,
+          "Rows": 8
+        }
+      ]
+    }
+  ]
+}

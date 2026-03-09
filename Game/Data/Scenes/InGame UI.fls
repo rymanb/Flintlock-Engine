@@ -1,0 +1,90 @@
+{
+    "active": 0,
+    "list": [
+        {
+            "name": "Charge Frame",
+            "archetype": "AmmoChargeFrame",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -659.9999389648438,
+                    "PosY": -350.5,
+                    "ScaleX": 512.0,
+                    "ScaleY": 128.0,
+                    "Rotation": 0.0
+                }
+            ]
+        },
+        {
+            "name": "ExplosionBar",
+            "archetype": "AmmoExplosionBar",
+            "components": []
+        },
+        {
+            "name": "ShieldBar",
+            "archetype": "AmmoShieldBar",
+            "components": []
+        },
+        {
+            "name": "SlowBar",
+            "archetype": "AmmoSlowBar",
+            "components": []
+        },
+        {
+            "name": "Charge Icon",
+            "archetype": "ChargeIcon",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -1009.9999389648438,
+                    "PosY": -350.5,
+                    "ScaleX": 128.0,
+                    "ScaleY": 128.0,
+                    "Rotation": 0.0
+                }
+            ]
+        },
+        {
+            "name": "AmmoCountIndicator",
+            "archetype": "AmmoCountIndicator",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 702.0000610351563,
+                    "PosY": -414.5,
+                    "ScaleX": 32.0,
+                    "ScaleY": 64.0,
+                    "Rotation": 0.0
+                }
+            ]
+        },
+        {
+            "name": "AmmoSprite",
+            "archetype": "AmmoSprite",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 410.00006103515625,
+                    "PosY": -350.5,
+                    "ScaleX": 128.0,
+                    "ScaleY": 128.0,
+                    "Rotation": 0.0
+                }
+            ]
+        },
+        {
+            "name": "Ammo Indicator",
+            "archetype": "AmmoIndicator",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -859.9999389648438,
+                    "PosY": -250.5,
+                    "ScaleX": 64.0,
+                    "ScaleY": 64.0,
+                    "Rotation": 0.0
+                }
+            ]
+        }
+    ]
+}

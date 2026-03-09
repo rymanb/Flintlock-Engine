@@ -1,0 +1,15 @@
+{
+  "AutoPlay": true,
+  "Entry": "Passed_Reload",
+  "Animation": [
+    {
+      "Name": "Passed_Reload",
+      "StartingFrame": 0,
+      "FrameCount": 6,
+      "Duration": 0.1,
+      "Reverse": false,
+      "Loop": false,
+      "Next": "Exit"
+    }
+  ]
+}

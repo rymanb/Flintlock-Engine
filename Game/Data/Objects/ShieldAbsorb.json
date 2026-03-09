@@ -1,0 +1,33 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": 0.0,
+      "PosY": 0.0,
+      "ScaleX": 375.0,
+      "ScaleY": 375.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "fx_anim_ss_ShieldSteal",
+      "Cols": 5,
+      "Rows": 5
+    },
+    {
+      "type": "Animation"
+    },
+    {
+      "type": "Animator",
+      "filename": ["ShieldStealAnimator"]
+    },
+    {
+      "type": "Tag",
+      "Tag": "VFX"
+    }
+  ]
+}
+
+    

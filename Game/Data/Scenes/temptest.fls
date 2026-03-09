@@ -1,0 +1,146 @@
+{
+    "active": 1,
+    "list": [
+        {
+            "name": "Background",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": 0.0,
+                    "ScaleX": 1200.0,
+                    "ScaleY": 800.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "concept_environment1",
+                    "Cols": 1,
+                    "Rows": 1
+                }
+            ]
+        },
+        {
+            "name": "PlayerParent",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": 0.0,
+                    "ScaleX": 100.0,
+                    "ScaleY": 100.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Physics"
+                },
+                {
+                    "type": "Script",
+                    "name": "Player"
+                }
+            ]
+        },
+        {
+            "name": "PlayerLowerBody",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": 0.0,
+                    "ScaleX": 100.0,
+                    "ScaleY": 100.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 48,
+                    "Texture": "Ch_Ani_Sp_WalkCyclePrototype1_12FPS",
+                    "Cols": 12,
+                    "Rows": 8
+                },
+                {
+                    "type": "Physics"
+                }
+            ]
+        },
+        {
+            "name": "PlayerUpperBody",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": 0.0,
+                    "ScaleX": 100.0,
+                    "ScaleY": 100.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 13,
+                    "Texture": "AnglemanHead",
+                    "Cols": 4,
+                    "Rows": 4
+                },
+                {
+                    "type": "Physics"
+                }
+            ]
+        },
+        {
+            "name": "PlayerCamera",
+            "components": []
+        },
+        {
+            "name": "Enemy1",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -50.0,
+                    "PosY": 0.0,
+                    "ScaleX": 100.0,
+                    "ScaleY": 100.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 24,
+                    "Texture": "Ch_Ani_Sp_WalkCyclePrototype1_12FPS",
+                    "Cols": 12,
+                    "Rows": 8
+                },
+                {
+                    "type": "Physics"
+                }
+            ]
+        },
+        {
+            "name": "WallSeg",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 500.0,
+                    "PosY": 0.0,
+                    "ScaleX": 100.0,
+                    "ScaleY": 100.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "platform",
+                    "Cols": 1,
+                    "Rows": 1
+                },
+                {
+                    "type": "Physics"
+                }
+            ]
+        }
+    ]
+}

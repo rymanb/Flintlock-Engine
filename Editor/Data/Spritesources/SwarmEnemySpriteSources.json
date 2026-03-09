@@ -1,0 +1,27 @@
+{
+    "Entry": "EnemyWalk",
+    "SpriteSource": [
+      {
+        "Name": "EnemyWalk",
+        "Texture": "en_anim_ss_Drone",
+        "Cols": 4,
+        "Rows": 4,
+        "Transparent": true
+      },
+      {
+        "Name": "EnemyDeath",
+        "Texture": "en_anim_ss_SwarmDeath",
+        "Cols": 16,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "EnemySpawn",
+        "Texture": "en_anim_ss_SwarmDeath",
+        "Cols": 16,
+        "Rows": 16,
+        "Transparent": true
+      }
+    ]
+}
+  

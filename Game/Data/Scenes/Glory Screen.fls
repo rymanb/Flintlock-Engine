@@ -1,0 +1,134 @@
+{
+    "active": 0,
+    "list": [
+        {
+            "name": "Win Background",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": -40.0,
+                    "ScaleX": 1920.0,
+                    "ScaleY": 1080.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "prx_ui_WinScreen",
+                    "Cols": 1,
+                    "Rows": 1
+                }
+            ]
+        },
+        {
+            "name": "Restart Button",
+            "archetype": "StartButton",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -620.0,
+                    "PosY": -300.0,
+                    "ScaleX": 450.0,
+                    "ScaleY": 300.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "prx_ui_RestartButton",
+                    "Cols": 1,
+                    "Rows": 1
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": -1,
+                    "cType": 2,
+                    "Width": 450.0,
+                    "Height": 300.0,
+                    "OffsetX": 0.0,
+                    "OffsetY": 0.0
+                },
+                {
+                    "type": "Button",
+                    "OnHover": "Grow",
+                    "OnHold": "Shrink, TintGrey",
+                    "OnRelease": "RestartGame"
+                }
+            ]
+        },
+        {
+            "name": "Close Button",
+            "archetype": "CloseButton",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 620.0,
+                    "PosY": -300.0,
+                    "ScaleX": 450.0,
+                    "ScaleY": 300.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "prx_ui_CloseButton",
+                    "Cols": 1,
+                    "Rows": 1
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": -1,
+                    "cType": 2,
+                    "Width": 450.0,
+                    "Height": 300.0,
+                    "OffsetX": 0.0,
+                    "OffsetY": 0.0
+                }
+            ]
+        },
+        {
+            "name": "Cursor  Win",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -852.0,
+                    "PosY": -284.5,
+                    "ScaleX": 0.0,
+                    "ScaleY": 0.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": 1,
+                    "cType": 1,
+                    "Width": 5.0,
+                    "Height": 5.0,
+                    "OffsetX": 0.0,
+                    "OffsetY": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 0.0,
+                    "Frame Index": 0,
+                    "Texture": "HollowCircle",
+                    "Cols": 1,
+                    "Rows": 1
+                },
+                {
+                    "type": "BehaviourCursor",
+                    "Curr": -1,
+                    "Next": 0
+                },
+                {
+                    "type": "Tag",
+                    "Tag": "Cursor",
+                    "SecondaryTags": {}
+                }
+            ]
+        }
+    ]
+}

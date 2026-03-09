@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{BB16B992-A5D5-4EB4-96B9-93F31F4A20EB}" SchemaVersion="103">
+	<MixingSessions>
+		<WorkUnit Name="Default Work Unit" ID="{BB16B992-A5D5-4EB4-96B9-93F31F4A20EB}" PersistMode="Standalone"/>
+	</MixingSessions>
+</WwiseDocument>

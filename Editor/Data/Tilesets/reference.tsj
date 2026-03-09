@@ -1,0 +1,36 @@
+{ "columns":0,
+ "grid":
+    {
+     "height":1,
+     "orientation":"orthogonal",
+     "width":1
+    },
+ "margin":0,
+ "name":"reference",
+ "spacing":0,
+ "tilecount":3,
+ "tiledversion":"1.8.2",
+ "tileheight":107,
+ "tiles":[
+        {
+         "id":0,
+         "image":"..\/Textures\/player reference resized.png",
+         "imageheight":100,
+         "imagewidth":79
+        }, 
+        {
+         "id":1,
+         "image":"..\/Textures\/enemy_melee_reference.png",
+         "imageheight":103,
+         "imagewidth":100
+        }, 
+        {
+         "id":2,
+         "image":"..\/Textures\/enemy_shooter_reference.png",
+         "imageheight":107,
+         "imagewidth":100
+        }],
+ "tilewidth":100,
+ "type":"tileset",
+ "version":"1.8"
+}

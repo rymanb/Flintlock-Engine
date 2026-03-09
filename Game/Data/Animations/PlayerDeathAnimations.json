@@ -1,0 +1,13 @@
+{
+  "SpriteSheet": "PlayerDeath",
+  "Animation": [
+    {
+      "Name": "Death_Anim",
+      "StartingFrame": 0,
+      "FrameCount": 35,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+    "ParticleComponents": [
+        {
+            "type": "AlphaMod",
+            "initValue": 1.0,
+            "endValue": 0.0,
+            "rate": -0.4000000059604645
+        },
+        {
+            "type": "TransformMod",
+            "FollowParent": true,
+            "Offset": [
+                0.0,
+                0.0
+            ],
+            "EmitterType": "Point",
+            "Point": [
+                0,
+                0
+            ]
+        },
+        {
+            "type": "PhysicsMod",
+            "StartSpeed": 112.30000305175781,
+            "EndSpeed": 0.0,
+            "Acceleration": [
+                0,
+                0
+            ],
+            "Angle": 0.0,
+            "AngleRange": 360.0,
+            "Explode": true,
+            "Implode": false
+        },
+        {
+            "type": "LifetimeMod",
+            "MaxLifetime": 1.600000023841858,
+            "MinLifetime": 0.4000000059604645,
+            "Randomize": true
+        },
+        {
+            "type": "SizeMod",
+            "InitSize": [
+                70,
+                70
+            ],
+            "EndSize": [
+                0,
+                0
+            ]
+        },
+        {
+            "type": "RotationMod",
+            "RotateWithParentVelocity": false,
+            "RotateTowardsParent": false,
+            "InitRotation": 0.0,
+            "EndRotation": 0.0,
+            "RotationOffset": 0.0
+        },
+        {
+            "type": "ParticleSettings",
+            "EmitRate": 14,
+            "MaxParticles": 188,
+            "EmitLimit": 0,
+            "EmitCooldown": 0,
+            "ShaderName": "default",
+            "Texture": "Combo Timer Fuze"
+        }
+    ]
+}

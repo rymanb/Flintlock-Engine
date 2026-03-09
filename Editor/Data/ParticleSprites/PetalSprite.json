@@ -1,0 +1,13 @@
+{
+    "Texture": "leafgreyscale",
+    "Rows": 1,
+    "Cols": 1,
+    "Alpha": 1.0,
+    "TintColorR": 0.0,
+    "TintColorG": 0.9884171485900879,
+    "TintColorB": 1.0,
+    "TintColorA": 1.0,
+    "Transparent": true,
+    "DrawOrder": 1,
+    "FrameIndex": 0
+}

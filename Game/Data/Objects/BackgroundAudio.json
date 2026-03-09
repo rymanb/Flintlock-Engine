@@ -1,0 +1,25 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": -100.0,
+      "PosY": 0.0,
+      "ScaleX": 100.0,
+      "ScaleY": 100.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "TestmanSprite",
+      "Cols": 4,
+      "Rows": 2
+    },
+    {
+      "type": "BehaviourBackgroundAudio",
+      "Curr": -1,
+      "Next": 0
+    }
+  ]
+}

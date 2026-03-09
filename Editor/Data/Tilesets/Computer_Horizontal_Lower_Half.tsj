@@ -1,0 +1,14 @@
+{ "columns":2,
+ "image":"..\/Textures\/Computer_Horizontal_Lower_Half.png",
+ "imageheight":768,
+ "imagewidth":512,
+ "margin":0,
+ "name":"Computer_Horizontal_Lower_Half",
+ "spacing":0,
+ "tilecount":12,
+ "tiledversion":"1.9.2",
+ "tileheight":128,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.9"
+}

@@ -1,0 +1,133 @@
+{
+  "SpriteSheet": "EnemyAttack",
+  "Animation": [
+    {
+      "Name": "EnemyAttack_0",
+      "StartingFrame": 0,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_1",
+      "StartingFrame": 13,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_2",
+      "StartingFrame": 26,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_3",
+      "StartingFrame": 39,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_4",
+      "StartingFrame": 52,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_5",
+      "StartingFrame": 65,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_6",
+      "StartingFrame": 78,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_7",
+      "StartingFrame": 91,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_8",
+      "StartingFrame": 104,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_9",
+      "StartingFrame": 117,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_10",
+      "StartingFrame": 130,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_11",
+      "StartingFrame": 143,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_12",
+      "StartingFrame": 156,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_13",
+      "StartingFrame": 169,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_14",
+      "StartingFrame": 182,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    },
+    {
+      "Name": "EnemyAttack_15",
+      "StartingFrame": 195,
+      "FrameCount": 13,
+      "Duration": 0.05,
+      "Reverse": false,
+      "Loop": false
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+    "branchType": "Succeeder",
+    "Succeeder":
+    {
+        "branchType": "EnemyIsAlive",
+        "EnemyIsAlive": {
+            "branchType": "SequenceBranch",
+            "SequenceBranch": [
+                {
+                    "branchType": "EnemyIsHurt",
+                    "EnemyIsHurt": {
+                        "branchType": "UpdateHitTimer",
+                        "UpdateHitTimer": []
+                    }
+                },
+                {
+                    "branchType": "EnemyIsAffected",
+                    "EnemyIsAffected": {
+                        "branchType": "UpdateEffectTimer",
+                        "UpdateEffectTimer": {
+                            "branchType": "ApplySlowEffect",
+                            "ApplySlowEffect": []
+                        }
+                    }
+                },
+                {
+                    "branchType": "Succeeder",
+                    "Succeeder": 
+                    {
+                        "branchType": "SequenceBranch",
+                        "SequenceBranch": [
+                        
+                            {
+                                "branchType": "SelectWaypoint",
+                                "SelectWaypoint": []
+                            },
+                            {
+                                "branchType": "CalculatePath",
+                                "CalculatePath": []
+                            },
+                            {
+                                "branchType": "SetPathVelocity",
+                                "SetPathVelocity": []
+                            },
+                            {
+                                "branchType": "UpdateVelocity",
+                                "UpdateVelocity": []
+                            },
+                            {
+                                "branchType": "MoveTowards",
+                                "MoveTowards": []
+                            },
+                            {
+                                "branchType": "SetDirection",
+                                "SetDirection": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}
+
+
+
+
+{
+    "branchType": "PlayerLocationKnown",
+    "PlayerLocationKnown": 
+    {
+        "branchType": "SequenceBranch",
+        "SequenceBranch": 
+        [
+            {
+                "branchType": "PathToPlayer",
+                "PathToPlayer": []
+            },
+            {
+                "branchType": "CalculatePath",
+                "CalculatePath": []
+            },
+            {
+                "branchType": "SetPathVelocity",
+                "SetPathVelocity": []
+            },
+            {
+                "branchType": "UpdateVelocity",
+                "UpdateVelocity": []
+            },
+            {
+                "branchType": "MoveTowards",
+                "MoveTowards": []
+            },
+            {
+                "branchType": "SetDirection",
+                "SetDirection": []
+            },
+            {
+                "branchType": "DestinationReached",
+                "DestinationReached": 
+                {
+                    "branchType": "UpdateSeekTimer",
+                    "UpdateSeekTimer": []
+                }
+            }
+        ]
+    }
+}

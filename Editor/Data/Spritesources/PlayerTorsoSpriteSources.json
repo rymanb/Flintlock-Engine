@@ -1,0 +1,61 @@
+{
+    "Entry": "PlayerWalk",
+    "SpriteSource": [
+      {
+        "Name": "PlayerWalk",
+        "Texture": "ch_anim_ss_PlayerWalk_Ver2_Head_Clean",
+        "Cols": 15, 
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerStrafe",
+        "Texture": "ch_anim_ss_Playerstrafe_V2",
+        "Cols": 15,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerDeath",
+        "Texture": "ch_anim_ss_PlayerDeath_Ver2",
+        "Cols": 6,
+        "Rows": 6,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerIdle",
+        "Texture": "ch_anim_ss_PlayerStand_Head",
+        "Cols": 4,
+        "Rows": 4,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerReloadPass",
+        "Texture": "ch_anim_ss_PlayerReload_Pass",
+        "Cols": 15,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerReloadStart",
+        "Texture": "ch_anim_ss_PlayerReload_Start",
+        "Cols": 8,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerReloadFail",
+        "Texture": "ch_anim_ss_PlayerReload_Fail",
+        "Cols": 15,
+        "Rows": 16,
+        "Transparent": true
+      },
+      {
+        "Name": "PlayerReloadSuccess",
+        "Texture": "ch_anim_ss_PlayerReload_Success",
+        "Cols": 15,
+        "Rows": 16,
+        "Transparent": true
+      }
+    ]
+}

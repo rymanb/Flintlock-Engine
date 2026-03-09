@@ -1,0 +1,21 @@
+{
+  "Name" : "Deez",
+  "object": [
+    {
+      "type": "Transform",
+      "PosX": 200,
+      "PosY": 500,
+      "Rotation": 0,
+      "ScaleX": 100,
+      "ScaleY": 100
+
+    },
+    {
+      "type": "Physics",
+      "AccelerationX": 0,
+      "AccelerationY": 0,
+      "VelocityX": 300,
+      "VelocityY": 0
+    }
+  ]
+}

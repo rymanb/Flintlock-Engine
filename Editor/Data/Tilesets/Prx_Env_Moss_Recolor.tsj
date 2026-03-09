@@ -1,0 +1,20 @@
+{ "columns":5,
+ "image":"..\/Textures\/Prx_Env_Moss_Recolor.png",
+ "imageheight":1280,
+ "imagewidth":1280,
+ "margin":0,
+ "name":"Prx_Env_Moss_Recolor",
+ "properties":[
+        {
+         "name":"background",
+         "type":"bool",
+         "value":true
+        }],
+ "spacing":0,
+ "tilecount":25,
+ "tiledversion":"1.8.2",
+ "tileheight":256,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.8"
+}

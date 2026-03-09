@@ -1,0 +1,58 @@
+{
+    "active": 1,
+    "list": [
+        {
+            "name": "PlayerParent",
+            "archetype": "Player",
+            "components": [
+                {
+                    "type": "Script",
+                    "name": "PlayerScript",
+                    "vars": {
+                        "mAction": 0.0,
+                        "speed": 200.0
+                    }
+                },
+                {
+                    "type": "Children",
+                    "children": [
+                        {
+                            "archetype": "PlayerLowerBody",
+                            "name": "PlayerLowerBody",
+                            "components": []
+                        },
+                        {
+                            "archetype": "PlayerUpperBody",
+                            "name": "PlayerUpperBody",
+                            "components": []
+                        },
+                        {
+                            "archetype": "Camera",
+                            "name": "PlayerCamera",
+                            "components": [
+                                {
+                                    "type": "CameraHandler"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "SpawnPoint",
+            "archetype": "Spawner",
+            "components": []
+        },
+        {
+            "name": "Pushing Block",
+            "archetype": "Block",
+            "components": []
+        },
+        {
+            "name": "TestSpeaker",
+            "archetype": "Speaker",
+            "components": []
+        }
+    ]
+}

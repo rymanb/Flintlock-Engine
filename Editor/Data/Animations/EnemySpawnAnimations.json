@@ -1,0 +1,133 @@
+{
+  "SpriteSheet": "EnemySpawn",
+  "Animation": [
+    {
+      "Name": "EnemySpawn_0",
+      "StartingFrame": 0,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_1",
+      "StartingFrame": 16,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_2",
+      "StartingFrame": 32,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_3",
+      "StartingFrame": 48,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_4",
+      "StartingFrame": 64,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_5",
+      "StartingFrame": 80,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_6",
+      "StartingFrame": 96,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_7",
+      "StartingFrame": 112,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_8",
+      "StartingFrame": 128,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_9",
+      "StartingFrame": 144,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_10",
+      "StartingFrame": 160,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_11",
+      "StartingFrame": 176,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_12",
+      "StartingFrame": 192,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_13",
+      "StartingFrame": 208,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_14",
+      "StartingFrame": 224,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    },
+    {
+      "Name": "EnemySpawn_15",
+      "StartingFrame": 140,
+      "FrameCount": 16,
+      "Duration": 0.05,
+      "Reverse": true,
+      "Loop": false
+    }
+  ]
+}

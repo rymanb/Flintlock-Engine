@@ -1,0 +1,67 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": 0.0,
+      "PosY": 0.0,
+      "ScaleX": 40.0,
+      "ScaleY": 40.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "Sprite",
+      "Alpha": 1.0,
+      "Frame Index": 0,
+      "Texture": "fx_anim_ss_BulletShield",
+      "Cols": 2,
+      "Rows": 2
+    },
+    {
+      "type": "Animation"
+    },
+    {
+      "type": "Physics"
+    },
+    {
+      "type": "BehaviourBullet",
+      "Curr": -1,
+      "Next": 0,
+      "speed": 1500,
+      "lifeTimer": 5.0
+    },
+    {
+      "type": "ColliderHurt",
+      "cType": 4,
+      "cRidgidBody": 1
+    },
+    {
+      "type": "Collider",
+      "cType": 1,
+      "cRidgidBody": 1
+    },
+    {
+      "type": "BulletManager",
+      "bType": 1,
+      "OnDeath" : [
+        {
+          "type": "Impact",
+           "name": "EnemyImpact"
+        },
+        {
+          "type": "Environment",
+           "name": "EnvironmentImpact"
+        },
+        {
+          "type": "Explosion",
+           "name": "ShieldAbsorb"
+        }
+      ]
+    },
+    {
+      "type": "Tag",
+      "Tag": "Player Bullet"
+    }
+  ]
+}
+
+    

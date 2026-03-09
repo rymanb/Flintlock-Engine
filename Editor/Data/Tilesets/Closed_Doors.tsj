@@ -1,0 +1,14 @@
+{ "columns":2,
+ "image":"..\/Textures\/Closed_Doors.png",
+ "imageheight":512,
+ "imagewidth":512,
+ "margin":0,
+ "name":"Closed_Doors",
+ "spacing":0,
+ "tilecount":4,
+ "tiledversion":"1.9.2",
+ "tileheight":256,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.9"
+}

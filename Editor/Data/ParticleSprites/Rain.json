@@ -1,0 +1,13 @@
+{
+  "Texture": "chargeParticle",
+  "Rows": 1,
+  "Cols": 1,
+  "mAlpha": 1,
+  "TintColorR": 1,
+  "TintColorG": 0.20,
+  "TintColorB": 0.2,
+  "TintColorA": 1.0,
+  "Transparent": true,
+  "DrawOrder": 2,
+  "Frame Index": 0
+}

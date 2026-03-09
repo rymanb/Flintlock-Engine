@@ -1,0 +1,1327 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Externals">
+      <UniqueIdentifier>{2fe742fb-aaa4-49a2-83f4-cdeccec7750c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tools">
+      <UniqueIdentifier>{b3befdf1-127d-47e6-96a1-7bf938ed5d79}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Math">
+      <UniqueIdentifier>{01c70bbb-ee00-44db-8187-6027e2828e83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Externals\Engine\Components">
+      <UniqueIdentifier>{91ebd5bc-8ce3-4702-9bd4-0991320ed223}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Systems">
+      <UniqueIdentifier>{ad5cd78e-703d-4529-89f3-6ec1dd84ba01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Managers">
+      <UniqueIdentifier>{32b4c22c-56a1-48d5-b7ab-58df6ba96fe3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Scenes">
+      <UniqueIdentifier>{f8464534-5815-42bb-888b-e9254faefd40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ImGui">
+      <UniqueIdentifier>{e8201ec6-a6cc-4d88-baf4-e38f96cd57f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Managers\Components">
+      <UniqueIdentifier>{bddd0414-dd09-4574-a59d-a36e6c96db84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Managers\Entity">
+      <UniqueIdentifier>{66fd9093-5767-46e8-bc91-ea299483fe3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Entity">
+      <UniqueIdentifier>{26a2c497-ddcf-4a89-8c73-7d4c5387f5e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\ECS">
+      <UniqueIdentifier>{e44a1921-4a0a-4ae0-a833-ff10fdccf554}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="WWISE">
+      <UniqueIdentifier>{14b8888f-0d17-4734-8370-6556191cdd96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Editor">
+      <UniqueIdentifier>{dfd635f7-cbad-4d5e-b098-36f2ab15fec1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Managers\Graphics">
+      <UniqueIdentifier>{3d032f06-6549-41be-9ea3-1e1b6c2cab83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Physics">
+      <UniqueIdentifier>{52949249-2d27-4c9c-9aeb-0a9e0efa2fae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Random">
+      <UniqueIdentifier>{e00fe8f5-d203-47bb-a04f-99e1436607d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\GameObjects">
+      <UniqueIdentifier>{ad1aade5-5a86-4af8-bcfa-1636ffaebca9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Systems\Graphics">
+      <UniqueIdentifier>{2b5de881-bf9f-4763-88c7-51c8049f1988}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Graphics Classes">
+      <UniqueIdentifier>{4a31b7ae-9ef8-465b-8e18-7088c779b040}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Audio">
+      <UniqueIdentifier>{be175593-1345-4d6b-a61e-c500550e7172}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors">
+      <UniqueIdentifier>{2f9c9e1e-bce1-409a-bbe7-d089bc833a0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\Audio">
+      <UniqueIdentifier>{9e38ed99-baa4-48ea-b48a-2a8e5419efd4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Pool">
+      <UniqueIdentifier>{41f2d41e-de1a-452a-9766-cb56b997271c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Particles">
+      <UniqueIdentifier>{f5cdbcd3-f9b9-4d51-bd0b-203ea4665cd1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Graphics Classes\Meshes">
+      <UniqueIdentifier>{13ea5aff-63c4-4eb4-998b-c5f1e2258862}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Misc">
+      <UniqueIdentifier>{80884af2-c0ab-4ff2-b345-a1139c943dce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\Base">
+      <UniqueIdentifier>{21a0b1d5-2624-45f0-a095-1ff4d054b678}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\BehaviourTrees">
+      <UniqueIdentifier>{00421cf2-9737-4400-8d8a-e38564835a8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\BehaviourTrees\Branches">
+      <UniqueIdentifier>{a2acbcee-952c-49f8-80d0-b61d5c353aed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\BehaviourTrees\Branches\Composites">
+      <UniqueIdentifier>{c41d6f24-ca5d-4299-8ed1-58267d10a62a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\BehaviourTrees\Branches\Composites\Selectors">
+      <UniqueIdentifier>{84b5274b-6f84-4c09-8a19-aa75c22e7a41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\BehaviourTrees\Branches\Composites\Sequences">
+      <UniqueIdentifier>{fdf3b046-04dc-475d-80de-9abd15521d27}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\BehaviourTrees\Branches\Decorators">
+      <UniqueIdentifier>{42a7f05a-bce7-490b-9ac9-45587a06c587}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\BehaviourTrees\Branches\Leaf">
+      <UniqueIdentifier>{741e4fab-e459-44e6-8024-c5d716f08ded}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\BehaviourTrees\Branches\Root">
+      <UniqueIdentifier>{40ea9f84-cc16-4102-a24e-cedd8b388e3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\Camera">
+      <UniqueIdentifier>{9f6e73d9-2e92-4e4d-9f5e-73ef4ba0138a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\UI">
+      <UniqueIdentifier>{7d80fb1c-ddaf-4d87-ac8a-0c027f6f6b30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Managers\EventManager">
+      <UniqueIdentifier>{e9ec408d-2ca3-43aa-8f1b-8c6859cd6e3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Audio">
+      <UniqueIdentifier>{e287060f-c7d8-4716-a75b-cff03852609f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Animation">
+      <UniqueIdentifier>{bb6fd477-b707-4db1-a82d-ae8e3186fae6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Camera">
+      <UniqueIdentifier>{8d45e7f1-bbbb-440d-84d8-50c39ecacdee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Children">
+      <UniqueIdentifier>{d1913530-5f86-41e9-a65d-63a75e9982ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Collider">
+      <UniqueIdentifier>{a65f2845-f6b6-4ba6-a322-9e2290a7d390}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Physics">
+      <UniqueIdentifier>{e26d9432-012e-413d-a186-50a0f637582b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Scripts">
+      <UniqueIdentifier>{6e245df4-aede-4374-9f2d-7af9d5248c11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Tiles">
+      <UniqueIdentifier>{ea84ab22-97b3-43ea-936d-afe9d5d3e136}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Systems\Event">
+      <UniqueIdentifier>{cd5d2954-58c9-4f1a-aad6-d89ef4edc792}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Systems\Sound">
+      <UniqueIdentifier>{815be68c-7706-422d-a984-50dff230276a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Editor\Nodes">
+      <UniqueIdentifier>{3454b9cd-3576-4307-8af8-220097b7ce67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\MemoryManager">
+      <UniqueIdentifier>{f167feb5-f9a9-464c-869e-b0ba1d786e01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\BehaviourTrees\Branches\Blackboard">
+      <UniqueIdentifier>{ecbb454e-bfea-4738-b2d0-c13a8641c454}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Editor\Pannels">
+      <UniqueIdentifier>{216fb36f-a08c-464c-8b48-b87f6f8bed56}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Editor\Action">
+      <UniqueIdentifier>{13b60a73-0706-42e5-b506-5ed50e11b1b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Editor\Layers">
+      <UniqueIdentifier>{ac5f45fe-a1ed-4b3d-9dae-03af726a2810}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Systems\Factory">
+      <UniqueIdentifier>{591e13f5-0441-4eda-ab90-4478a11608c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Button">
+      <UniqueIdentifier>{3c96d20a-f902-49f7-ba76-b2c08a5e1894}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Pathfinding">
+      <UniqueIdentifier>{8d4ec107-4524-4791-8520-a316bdb4c96c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Pathfinder">
+      <UniqueIdentifier>{c5af4c61-d9b7-4795-b3ff-62455526bc09}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Animator">
+      <UniqueIdentifier>{db7f904b-df9f-4366-affd-bd5b5d4d4377}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Owner">
+      <UniqueIdentifier>{c98d6821-eeee-46a1-9bf1-3b72a45ef7af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\Splash">
+      <UniqueIdentifier>{324082bd-9a08-40d0-b8e8-0605ef8b3804}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\Door">
+      <UniqueIdentifier>{db55c164-8917-4539-873b-eee7efe7c44a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Particles">
+      <UniqueIdentifier>{f07af387-e4b2-405a-9323-5ba788524c76}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Tag">
+      <UniqueIdentifier>{d8362b8f-b1fd-4489-89ec-f76610470bd1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Transforrm">
+      <UniqueIdentifier>{722a5fbf-e6dc-476b-92bb-3bdf59188e7b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Sprite">
+      <UniqueIdentifier>{5e2eb8b8-27b3-4fec-9940-b4acc767ce3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\RadialForce">
+      <UniqueIdentifier>{472059cf-91dd-4d91-b815-58b54e9e1404}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Controller">
+      <UniqueIdentifier>{2f4a5422-408f-401f-99af-42785816d82c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\BehaviourTree">
+      <UniqueIdentifier>{6fcc9e81-4a17-4e6e-a970-9e7e50b60f45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Pathfinding\A%2a">
+      <UniqueIdentifier>{e5b054e7-c567-46f5-a4a1-913a3f7a4280}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Pathfinding\NavMesh">
+      <UniqueIdentifier>{1726ea32-a19e-4816-bee2-a252590c8492}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Pathfinding\Grid">
+      <UniqueIdentifier>{00516615-6009-446f-b369-21d3a7e28f41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Pathfinding\Grid\Nodes">
+      <UniqueIdentifier>{ad4e8600-a655-442a-a13e-2a64880c757f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Pathfinding\Propagation">
+      <UniqueIdentifier>{e8fa6dea-b8fb-4d39-9e3f-d0658e3b7a8f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\LOS">
+      <UniqueIdentifier>{9a9ce23a-5ada-45cd-a7b3-65d1ca8d8fc5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Managers\Spawner">
+      <UniqueIdentifier>{33bc00ba-1077-4423-b38d-faca386f09c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\CharacterController">
+      <UniqueIdentifier>{9694e20d-9e84-4083-9ac6-735df0be2c6b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Pathfinding\Raycast">
+      <UniqueIdentifier>{cb39db83-6c1d-4f50-90db-3eed99276b72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Shadowcasting">
+      <UniqueIdentifier>{a90580c6-0fd6-4bd7-b5d0-01fc9e5ab299}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\CrashHandler">
+      <UniqueIdentifier>{6d2de12a-ef87-4a0a-ac50-c60d39c3f00b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\ScreenShake">
+      <UniqueIdentifier>{bb52ca5f-6808-4dba-ae0c-a3dc5cd66c76}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Particle Behaviours">
+      <UniqueIdentifier>{d3a431ab-1952-43d4-9f01-9df0f7dceb8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Particle Behaviours\Update">
+      <UniqueIdentifier>{ba419d18-271e-4c62-a785-a520b458c41f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Particle Behaviours\Spawn">
+      <UniqueIdentifier>{4e6b6a7c-4980-4e8f-ba54-5cc1926f53e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Particle Behaviours\Death">
+      <UniqueIdentifier>{11235bc4-8d3e-4ce9-b9da-811dfe22a261}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Particles\Components">
+      <UniqueIdentifier>{7f2f920f-caaf-44ed-aa7e-89a5982291cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Particles\Components\Alpha">
+      <UniqueIdentifier>{55881418-bb32-42f5-b0b8-715749eb99d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Particles\Components\Physics">
+      <UniqueIdentifier>{526ebbc1-0dc9-4c13-999d-002fe4d6c88c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Pathfinding\Flowfield">
+      <UniqueIdentifier>{3aa06920-5e42-4694-9c06-3ffd9bb4f9c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Particles\Components\Transform">
+      <UniqueIdentifier>{e3d603b4-cfcb-4695-a5f4-6271c55bf1e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Particles\Components\Lifetime">
+      <UniqueIdentifier>{2962ea6f-9354-4da3-a3bd-6cffe62df909}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\MapModifier">
+      <UniqueIdentifier>{bfc889d1-d027-4f41-a378-868194503474}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\Movement">
+      <UniqueIdentifier>{327aa52a-7ea6-4261-9017-3431464524c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Particles\Components\Rotation">
+      <UniqueIdentifier>{90be0f09-fdf3-44f1-8f06-71d829d123a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Managers\PlayerAnalytics">
+      <UniqueIdentifier>{1db701b4-79e7-4ebf-aabc-7d829333891c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Managers\Tutorial">
+      <UniqueIdentifier>{0bde05a6-f8cb-496d-a748-79ef441d6587}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Tutorial">
+      <UniqueIdentifier>{ade63dd4-4e60-4ef2-bab9-99011e40206e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Particles\Components\Animation">
+      <UniqueIdentifier>{48b64d50-cc03-417f-8dec-fb556c3b09da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\Parallax">
+      <UniqueIdentifier>{0c948937-2f9c-454a-8d42-78bccae1632e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Externals\Engine\Components\Behaviors\Doors">
+      <UniqueIdentifier>{cac9926b-21c9-427a-a241-ef001b8966b5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\glad.cpp">
+      <Filter>Externals</Filter>
+    </ClCompile>
+    <ClCompile Include="src\stdafx.cpp">
+      <Filter>Externals</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Trace.cpp">
+      <Filter>Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLSystem.cpp">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLEngine.cpp">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scene.cpp">
+      <Filter>Externals\Engine\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_demo.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_draw.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_impl_glfw.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_impl_opengl3.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_tables.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_widgets.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\IComponentManager.cpp">
+      <Filter>Externals\Engine\Managers\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ComponentManager.cpp">
+      <Filter>Externals\Engine\Managers\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="src\EntityManager.cpp">
+      <Filter>Externals\Engine\Managers\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Entity.cpp">
+      <Filter>Externals\Engine\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ECS.cpp">
+      <Filter>Externals\Engine\ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLEntityFactory.cpp">
+      <Filter>Externals\Engine\Systems\Factory</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Win32\AkDefaultIOHookBlocking.cpp">
+      <Filter>WWISE</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Win32\AkDefaultIOHookDeferred.cpp">
+      <Filter>WWISE</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Common\AkDefaultLowLevelIODispatcher.cpp">
+      <Filter>WWISE</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Common\AkFileLocationBase.cpp">
+      <Filter>WWISE</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Common\AkFilePackage.cpp">
+      <Filter>WWISE</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Common\AkFilePackageLUT.cpp">
+      <Filter>WWISE</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\Wwise\AK\samples\Common\AkMultipleFileLocation.cpp">
+      <Filter>WWISE</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ImGuiPannel.cpp">
+      <Filter>Externals\Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\ImGui\imgui_stdlib.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FrameBuffer.cpp">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Camera.cpp">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Mesh.cpp">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Shader.cpp">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SpriteSource.cpp">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Texture.cpp">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\VAO.cpp">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLGraphics.cpp">
+      <Filter>Externals\Engine\Systems\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLRenderer.cpp">
+      <Filter>Externals\Engine\Systems\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLSpriteSourceManager.cpp">
+      <Filter>Externals\Engine\Managers\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLShaderManager.cpp">
+      <Filter>Externals\Engine\Managers\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLMeshManager.cpp">
+      <Filter>Externals\Engine\Managers\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLCameraController.cpp">
+      <Filter>Externals\Engine\Managers\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CollisionTypes.cpp">
+      <Filter>Externals\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLTime.cpp">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Random.cpp">
+      <Filter>Externals\Random</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourBackgroundAudio.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AudioEvent.cpp">
+      <Filter>Externals\Engine\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ECSArchetype.cpp">
+      <Filter>Externals\Engine\ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourSpeaker.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLInput.cpp">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AmmoPool.cpp">
+      <Filter>Externals\Engine\Components\Pool</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Pool.cpp">
+      <Filter>Externals\Engine\Components\Pool</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ShieldPool.cpp">
+      <Filter>Externals\Engine\Components\Pool</Filter>
+    </ClCompile>
+    <ClCompile Include="src\HealthPool.cpp">
+      <Filter>Externals\Engine\Components\Pool</Filter>
+    </ClCompile>
+    <ClCompile Include="src\EBO.cpp">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\VBO.cpp">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SquareMesh.cpp">
+      <Filter>Externals\Engine\Graphics Classes\Meshes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLTilesetManager.cpp">
+      <Filter>Externals\Engine\Systems\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Behaviour.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\Base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\StubBehaviour.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\Base</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BTBranch.cpp">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Root</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourCamera.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourCursor.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Audio.cpp">
+      <Filter>Externals\Engine\Components\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Animation.cpp">
+      <Filter>Externals\Engine\Components\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CameraHandler.cpp">
+      <Filter>Externals\Engine\Components\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Children.cpp">
+      <Filter>Externals\Engine\Components\Children</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Collider.cpp">
+      <Filter>Externals\Engine\Components\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Physics.cpp">
+      <Filter>Externals\Engine\Components\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Script.cpp">
+      <Filter>Externals\Engine\Components\Scripts</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Tilemap.cpp">
+      <Filter>Externals\Engine\Components\Tiles</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Tileset.cpp">
+      <Filter>Externals\Engine\Components\Tiles</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BTSequence.cpp">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Composites\Sequences</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BTDecorator.cpp">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Decorators</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BTComposite.cpp">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Composites</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BTSelector.cpp">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Composites\Selectors</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BTLeaf.cpp">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Leaf</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLBranchFactory.cpp">
+      <Filter>Externals\Engine\Systems\Factory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLComponentFactory.cpp">
+      <Filter>Externals\Engine\Systems\Factory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLEvent.cpp">
+      <Filter>Externals\Engine\Systems\Event</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BezierCurve.cpp">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Node.cpp">
+      <Filter>Externals\Editor\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourNode.cpp">
+      <Filter>Externals\Editor\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLEventList.cpp">
+      <Filter>Externals\Engine\Systems\Event</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Component.cpp">
+      <Filter>Externals\Engine\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLOptions.cpp">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CommonDecorators.cpp">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Decorators</Filter>
+    </ClCompile>
+    <ClCompile Include="src\IBlackboard.cpp">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Blackboard</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FrameIndex.cpp">
+      <Filter>Externals\Engine\Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SceneHierarchyPannel.cpp">
+      <Filter>Externals\Editor\Pannels</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SceneViewPannel.cpp">
+      <Filter>Externals\Editor\Pannels</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ObjectComponentPannel.cpp">
+      <Filter>Externals\Editor\Pannels</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ComponentViews.cpp">
+      <Filter>Externals\Editor\Pannels</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ImGuiLayer.cpp">
+      <Filter>Externals\Editor\Layers</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ActionRecord.cpp">
+      <Filter>Externals\Editor\Action</Filter>
+    </ClCompile>
+    <ClCompile Include="src\GuiNodes.cpp">
+      <Filter>Externals\Editor\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ContentBrowser.cpp">
+      <Filter>Externals\Editor\Pannels</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Button.cpp">
+      <Filter>Externals\Engine\Components\Button</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ButtonFunction.cpp">
+      <Filter>Externals\Engine\Components\Button</Filter>
+    </ClCompile>
+    <ClCompile Include="src\JsonHelper.cpp">
+      <Filter>Tools</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ColliderEnvironment.cpp">
+      <Filter>Externals\Engine\Components\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Animator.cpp">
+      <Filter>Externals\Engine\Components\Animator</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ColliderHurt.cpp">
+      <Filter>Externals\Engine\Components\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Owner.cpp">
+      <Filter>Externals\Engine\Components\Owner</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourSplashScreen.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\Splash</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourExitDoor.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\Door</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ParticleEmitter.cpp">
+      <Filter>Externals\Engine\Components\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Transform.cpp">
+      <Filter>Externals\Engine\Components\Transforrm</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Tag.cpp">
+      <Filter>Externals\Engine\Components\Tag</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Sprite.cpp">
+      <Filter>Externals\Engine\Components\Sprite</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourRadialForce.cpp">
+      <Filter>Externals\Engine\Components\RadialForce</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLControllerInput.cpp">
+      <Filter>Externals\Engine\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourTree.cpp">
+      <Filter>Externals\Engine\Components\BehaviourTree</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vector.cpp">
+      <Filter>Math</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AStar.cpp">
+      <Filter>Externals\Engine\Pathfinding\A%2a</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLNavigationMesh.cpp">
+      <Filter>Externals\Engine\Pathfinding\NavMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Propagation.cpp">
+      <Filter>Externals\Engine\Pathfinding\Propagation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NodeBase.cpp">
+      <Filter>Externals\Engine\Pathfinding\Grid\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NavigationGrid.cpp">
+      <Filter>Externals\Engine\Pathfinding\Grid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Pathfinder.cpp">
+      <Filter>Externals\Engine\Components\Pathfinder</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Sight.cpp">
+      <Filter>Externals\Engine\Components\LOS</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BitArray.cpp">
+      <Filter>Externals\Engine\MemoryManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FixedSizeAllocator.cpp">
+      <Filter>Externals\Engine\MemoryManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MemorySystem.cpp">
+      <Filter>Externals\Engine\MemoryManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PoolAllocator.cpp">
+      <Filter>Externals\Engine\MemoryManager</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLSceneManager.cpp">
+      <Filter>Externals\Engine\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ParticleInstance.cpp">
+      <Filter>Externals\Particles</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Dependancies\include\ImGui\ImGuizmo.cpp">
+      <Filter>ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CharacterController.cpp">
+      <Filter>Externals\Engine\Components\CharacterController</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Raycasting.cpp">
+      <Filter>Externals\Engine\Pathfinding\Raycast</Filter>
+    </ClCompile>
+    <ClCompile Include="src\CrashHandler.cpp">
+      <Filter>Externals\Engine\CrashHandler</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourScreenShake.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\ScreenShake</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Polymap.cpp">
+      <Filter>Externals\Engine\Shadowcasting</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLInputEvent.cpp">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLSound.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ParticleEditor.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLParticleComponentFactory.cpp">
+      <Filter>Externals\Engine\Systems\Factory</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AlphaMod.cpp">
+      <Filter>Externals\Engine\Components\Particles\Components\Alpha</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PhysicsMod.cpp">
+      <Filter>Externals\Engine\Components\Particles\Components\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLSound.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UIDisplay.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UIFunction.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ThreadPool.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Flowfield.cpp">
+      <Filter>Externals\Engine\Pathfinding\Flowfield</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ModableStat.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TransformMod.cpp">
+      <Filter>Externals\Engine\Components\Particles\Components\Transform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\LifetimeMod.cpp">
+      <Filter>Externals\Engine\Components\Particles\Components\Lifetime</Filter>
+    </ClCompile>
+    <ClCompile Include="src\LightSource.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourMapModifier.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\MapModifier</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLMenuManager.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MenuLayout.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Rewind.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SizeMod.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourRideAlong.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\Movement</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ParticleSettings.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RotationMod.cpp">
+      <Filter>Externals\Engine\Components\Particles\Components\Rotation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PointLight.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MemoryDebugger.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MemoryInterface.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\WindowsController.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLPlayerAnalytics.cpp">
+      <Filter>Externals\Engine\Managers\PlayerAnalytics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FLTutorialManager.cpp">
+      <Filter>Externals\Engine\Managers\Tutorial</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourTutorial.cpp">
+      <Filter>Externals\Engine\Components\Tutorial</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourShadow.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TintMod.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PulseMod.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AnimationMod.cpp">
+      <Filter>Externals\Engine\Components\Particles\Components\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourParallax.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\Parallax</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourAudioTrigger.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourCredits.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourFadeIn.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourFadeOut.cpp">
+      <Filter>Externals\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\BehaviourSettingView.cpp">
+      <Filter>Externals\Engine\Components\Behaviors\UI</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\stdafx.h">
+      <Filter>Externals</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Core.h">
+      <Filter>Externals</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FlintLock.h">
+      <Filter>Externals</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Stream.h">
+      <Filter>Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Trace.h">
+      <Filter>Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vector.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Matrix.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Component.h">
+      <Filter>Externals\Engine\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLSystem.h">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLInput.h">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLEngine.h">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLTime.h">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scene.h">
+      <Filter>Externals\Engine\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\imconfig.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui_impl_glfw.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui_impl_opengl3.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui_impl_opengl3_loader.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui_internal.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\imstb_rectpack.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\imstb_textedit.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\imstb_truetype.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\stdafx.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ImGuiPannel.h">
+      <Filter>Externals\Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\imgui_stdlib.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\IComponentManager.h">
+      <Filter>Externals\Engine\Managers\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ComponentManager.h">
+      <Filter>Externals\Engine\Managers\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="src\EntityManager.h">
+      <Filter>Externals\Engine\Managers\Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Entity.h">
+      <Filter>Externals\Engine\Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ECS.h">
+      <Filter>Externals\Engine\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLEntityFactory.h">
+      <Filter>Externals\Engine\Systems\Factory</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Module.h">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FrameBuffer.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\VAO.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Camera.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Mesh.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Shader.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SpriteSource.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Texture.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLGraphics.h">
+      <Filter>Externals\Engine\Systems\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLRenderer.h">
+      <Filter>Externals\Engine\Systems\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLSpriteSourceManager.h">
+      <Filter>Externals\Engine\Managers\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLShaderManager.h">
+      <Filter>Externals\Engine\Managers\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLMeshManager.h">
+      <Filter>Externals\Engine\Managers\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLCameraController.h">
+      <Filter>Externals\Engine\Managers\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CollisionTypes.h">
+      <Filter>Externals\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Random.h">
+      <Filter>Externals\Random</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourBackgroundAudio.h">
+      <Filter>Externals\Engine\Components\Behaviors\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AudioEvent.h">
+      <Filter>Externals\Engine\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ECSArchetype.h">
+      <Filter>Externals\Engine\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourSpeaker.h">
+      <Filter>Externals\Engine\Components\Behaviors\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AmmoPool.h">
+      <Filter>Externals\Engine\Components\Pool</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Pool.h">
+      <Filter>Externals\Engine\Components\Pool</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ShieldPool.h">
+      <Filter>Externals\Engine\Components\Pool</Filter>
+    </ClInclude>
+    <ClInclude Include="src\HealthPool.h">
+      <Filter>Externals\Engine\Components\Pool</Filter>
+    </ClInclude>
+    <ClInclude Include="src\EBO.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\VBO.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SquareMesh.h">
+      <Filter>Externals\Engine\Graphics Classes\Meshes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLTilesetManager.h">
+      <Filter>Externals\Engine\Systems\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Layout.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\GraphicsTypes.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Behaviour.h">
+      <Filter>Externals\Engine\Components\Behaviors\Base</Filter>
+    </ClInclude>
+    <ClInclude Include="src\StubBehaviour.h">
+      <Filter>Externals\Engine\Components\Behaviors\Base</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BTBranch.h">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Root</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourCamera.h">
+      <Filter>Externals\Engine\Components\Behaviors\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourCursor.h">
+      <Filter>Externals\Engine\Components\Behaviors\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Audio.h">
+      <Filter>Externals\Engine\Components\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Animation.h">
+      <Filter>Externals\Engine\Components\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CameraHandler.h">
+      <Filter>Externals\Engine\Components\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Children.h">
+      <Filter>Externals\Engine\Components\Children</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Collider.h">
+      <Filter>Externals\Engine\Components\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Physics.h">
+      <Filter>Externals\Engine\Components\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Script.h">
+      <Filter>Externals\Engine\Components\Scripts</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Tilemap.h">
+      <Filter>Externals\Engine\Components\Tiles</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Tileset.h">
+      <Filter>Externals\Engine\Components\Tiles</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BTSequence.h">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Composites\Sequences</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BTDecorator.h">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Decorators</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BTComposite.h">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Composites</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BTSelector.h">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Composites\Selectors</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BTLeaf.h">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Leaf</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLBranchFactory.h">
+      <Filter>Externals\Engine\Systems\Factory</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLComponentFactory.h">
+      <Filter>Externals\Engine\Systems\Factory</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLEvent.h">
+      <Filter>Externals\Engine\Systems\Event</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BezierCurve.h">
+      <Filter>Externals\Engine\Graphics Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourNode.h">
+      <Filter>Externals\Editor\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Node.h">
+      <Filter>Externals\Editor\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLEventList.h">
+      <Filter>Externals\Engine\Systems\Event</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLOptions.h">
+      <Filter>Externals\Engine\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CommonDecorators.h">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Decorators</Filter>
+    </ClInclude>
+    <ClInclude Include="src\IBlackboard.h">
+      <Filter>Externals\Engine\BehaviourTrees\Branches\Blackboard</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FrameIndex.h">
+      <Filter>Externals\Engine\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SceneHierarchyPannel.h">
+      <Filter>Externals\Editor\Pannels</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SceneViewPannel.h">
+      <Filter>Externals\Editor\Pannels</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ObjectComponentPannel.h">
+      <Filter>Externals\Editor\Pannels</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ComponentViews.h">
+      <Filter>Externals\Editor\Pannels</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ImGuiLayer.h">
+      <Filter>Externals\Editor\Layers</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ActionRecord.h">
+      <Filter>Externals\Editor\Action</Filter>
+    </ClInclude>
+    <ClInclude Include="src\GuiNodes.h">
+      <Filter>Externals\Editor\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ContentBrowser.h">
+      <Filter>Externals\Editor\Pannels</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ButtonFunction.h">
+      <Filter>Externals\Engine\Components\Button</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Button.h">
+      <Filter>Externals\Engine\Components\Button</Filter>
+    </ClInclude>
+    <ClInclude Include="src\JsonHelper.h">
+      <Filter>Tools</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ColliderEnvironment.h">
+      <Filter>Externals\Engine\Components\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Animator.h">
+      <Filter>Externals\Engine\Components\Animator</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ColliderHurt.h">
+      <Filter>Externals\Engine\Components\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Owner.h">
+      <Filter>Externals\Engine\Components\Owner</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourSplashScreen.h">
+      <Filter>Externals\Engine\Components\Behaviors\Splash</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourExitDoor.h">
+      <Filter>Externals\Engine\Components\Behaviors\Door</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ParticleEmitter.h">
+      <Filter>Externals\Engine\Components\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Transform.h">
+      <Filter>Externals\Engine\Components\Transforrm</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Tag.h">
+      <Filter>Externals\Engine\Components\Tag</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Sprite.h">
+      <Filter>Externals\Engine\Components\Sprite</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourRadialForce.h">
+      <Filter>Externals\Engine\Components\RadialForce</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLControllerInput.h">
+      <Filter>Externals\Engine\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourTree.h">
+      <Filter>Externals\Engine\Components\BehaviourTree</Filter>
+    </ClInclude>
+    <ClInclude Include="src\EventManager.h">
+      <Filter>Externals\Engine\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AStar.h">
+      <Filter>Externals\Engine\Pathfinding\A%2a</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLNavigationMesh.h">
+      <Filter>Externals\Engine\Pathfinding\NavMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Propagation.h">
+      <Filter>Externals\Engine\Pathfinding\Propagation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NodeBase.h">
+      <Filter>Externals\Engine\Pathfinding\Grid\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NavigationGrid.h">
+      <Filter>Externals\Engine\Pathfinding\Grid</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Pathfinder.h">
+      <Filter>Externals\Engine\Components\Pathfinder</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Sight.h">
+      <Filter>Externals\Engine\Components\LOS</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLSceneManager.h">
+      <Filter>Externals\Engine\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ParticleInstance.h">
+      <Filter>Externals\Particles</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Dependancies\include\ImGui\ImGuizmo.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\PoolAllocator.h">
+      <Filter>Externals\Engine\MemoryManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MemorySystem.h">
+      <Filter>Externals\Engine\MemoryManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Location.h">
+      <Filter>Externals\Engine\MemoryManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLInputEvent.h">
+      <Filter>Externals\Engine\MemoryManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FixedSizeAllocator.h">
+      <Filter>Externals\Engine\MemoryManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BitArray.h">
+      <Filter>Externals\Engine\MemoryManager</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CharacterController.h">
+      <Filter>Externals\Engine\Components\CharacterController</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Raycasting.h">
+      <Filter>Externals\Engine\Pathfinding\Raycast</Filter>
+    </ClInclude>
+    <ClInclude Include="src\CrashHandler.h">
+      <Filter>Externals\Engine\CrashHandler</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourScreenShake.h">
+      <Filter>Externals\Engine\Components\Behaviors\ScreenShake</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Polymap.h">
+      <Filter>Externals\Engine\Shadowcasting</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLSound.h" />
+    <ClInclude Include="src\ParticleEditor.h" />
+    <ClInclude Include="src\FLParticleComponentFactory.h">
+      <Filter>Externals\Engine\Systems\Factory</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AlphaMod.h">
+      <Filter>Externals\Engine\Components\Particles\Components\Alpha</Filter>
+    </ClInclude>
+    <ClInclude Include="src\PhysicsMod.h">
+      <Filter>Externals\Engine\Components\Particles\Components\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLSound.h" />
+    <ClInclude Include="src\UIDisplay.h">
+      <Filter>Externals\Engine\Components\Behaviors\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UIFunction.h">
+      <Filter>Externals\Engine\Components\Behaviors\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ThreadPool.h" />
+    <ClInclude Include="src\Flowfield.h">
+      <Filter>Externals\Engine\Pathfinding\Flowfield</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Editor\Data\Audio\Wwise_IDs.h" />
+    <ClInclude Include="src\ModableStat.h" />
+    <ClInclude Include="src\TransformMod.h">
+      <Filter>Externals\Engine\Components\Particles\Components\Transform</Filter>
+    </ClInclude>
+    <ClInclude Include="src\LifetimeMod.h">
+      <Filter>Externals\Engine\Components\Particles\Components\Lifetime</Filter>
+    </ClInclude>
+    <ClInclude Include="src\LightSource.h" />
+    <ClInclude Include="src\BehaviourMapModifier.h">
+      <Filter>Externals\Engine\Components\Behaviors\MapModifier</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLMenuManager.h" />
+    <ClInclude Include="src\MenuLayout.h" />
+    <ClInclude Include="src\Rewind.h" />
+    <ClInclude Include="src\SizeMod.h" />
+    <ClInclude Include="src\BehaviourRideAlong.h">
+      <Filter>Externals\Engine\Components\Behaviors\Movement</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ParticleSettings.h" />
+    <ClInclude Include="src\RotationMod.h">
+      <Filter>Externals\Engine\Components\Particles\Components\Rotation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\PointLight.h" />
+    <ClInclude Include="src\Common.h" />
+    <ClInclude Include="src\LookupTable.h" />
+    <ClInclude Include="src\mallocator.h" />
+    <ClInclude Include="src\MemoryDebugger.h" />
+    <ClInclude Include="src\MemoryInterface.h" />
+    <ClInclude Include="src\OSIntermidiary.h" />
+    <ClInclude Include="src\WindowsController.h" />
+    <ClInclude Include="src\FLPlayerAnalytics.h">
+      <Filter>Externals\Engine\Managers\PlayerAnalytics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\FLTutorialManager.h">
+      <Filter>Externals\Engine\Managers\Tutorial</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourTutorial.h">
+      <Filter>Externals\Engine\Components\Tutorial</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourShadow.h" />
+    <ClInclude Include="src\TintMod.h" />
+    <ClInclude Include="src\PulseMod.h" />
+    <ClInclude Include="src\AnimationMod.h">
+      <Filter>Externals\Engine\Components\Particles\Components\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourParallax.h">
+      <Filter>Externals\Engine\Components\Behaviors\Parallax</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourFadeIn.h">
+      <Filter>Externals\Engine\Components\Behaviors</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourFadeOut.h">
+      <Filter>Externals\Engine\Components\Behaviors</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourAudioTrigger.h">
+      <Filter>Externals\Engine\Components\Behaviors\Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="src\BehaviourCredits.h" />
+    <ClInclude Include="src\BehaviourSettingView.h">
+      <Filter>Externals\Engine\Components\Behaviors\UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

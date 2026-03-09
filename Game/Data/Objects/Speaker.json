@@ -1,0 +1,21 @@
+{
+  "components": [
+    {
+      "type": "Transform",
+      "PosX": -100.0,
+      "PosY": 0.0,
+      "ScaleX": 100.0,
+      "ScaleY": 100.0,
+      "Rotation": 0.0
+    },
+    {
+      "type": "BehaviourSpeaker",
+      "Curr": -1,
+      "Next": 0
+    },
+    {
+      "type": "Audio",
+      "Name": "TestSpeaker"
+    }
+  ]
+}

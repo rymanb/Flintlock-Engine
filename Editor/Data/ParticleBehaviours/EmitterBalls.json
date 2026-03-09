@@ -1,0 +1,64 @@
+{
+    "ParticleComponents": [
+        {
+            "type": "AlphaMod",
+            "initValue": 1.0,
+            "endValue": 0.0,
+            "rate": 1.0
+        },
+        {
+            "type": "TransformMod",
+            "FollowParent": true,
+            "Offset": [
+                0.0,
+                500
+            ],
+            "EmitterType": "Line",
+            "Point1": [
+                -1000,
+                0
+            ],
+            "Point2": [
+                1000,
+                0
+            ]
+        },
+        {
+            "type": "PhysicsMod",
+            "StartSpeed": 1000.0,
+            "EndSpeed": 1000.0,
+            "Acceleration": [
+                10,
+                -300
+            ],
+            "Angle": 220.0,
+            "AngleRange": 50.0,
+            "Explode": false,
+            "Implode": false
+        },
+        {
+            "type": "LifetimeMod",
+            "MaxLifetime": 1.5,
+            "MinLifetime": 0.75,
+            "Randomize": false
+        },
+        {
+            "type": "SizeMod",
+            "InitSize": [
+                1,
+                10
+            ],
+            "EndSize": [
+                1,
+                1
+            ]
+        },
+        {
+            "type": "ParticleSettings",
+            "EmitRate": 100,
+            "MaxParticles": 200,
+            "ShaderName": "default",
+            "Texture": "Rain"
+        }
+    ]
+}

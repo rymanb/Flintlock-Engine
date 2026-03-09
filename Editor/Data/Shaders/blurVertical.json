@@ -1,0 +1,5 @@
+{
+  "name": "blurVertical",
+  "vertex": "blurVerticalV",
+  "fragment": "blurVerticalF"
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{F993D2B4-F54C-45DD-8776-86F360D111BD}" SchemaVersion="103">
+	<States>
+		<WorkUnit Name="Default Work Unit" ID="{F993D2B4-F54C-45DD-8776-86F360D111BD}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="BGM_Test_States" ID="{94E54138-FF42-45F8-9A83-15407A283087}">
+					<ChildrenList>
+						<State Name="None" ID="{43EE2296-CDD4-48D3-AC81-7FCE0B0379DF}"/>
+						<State Name="Normal" ID="{043C6BF0-6D25-4E4C-8BF5-A2A500640F3A}"/>
+						<State Name="Spooky" ID="{EFF6E8A0-5C74-49C0-AE64-D126EF78C79B}"/>
+						<State Name="Bright" ID="{0DBEDD8E-4092-4248-95A1-3717D63D465A}"/>
+					</ChildrenList>
+					<TransitionList>
+						<Transition>
+							<StartState Name="Normal" ID="{043C6BF0-6D25-4E4C-8BF5-A2A500640F3A}"/>
+							<EndState Name="Bright" ID="{0DBEDD8E-4092-4248-95A1-3717D63D465A}"/>
+							<Time>0.25</Time>
+							<IsShared>false</IsShared>
+						</Transition>
+						<Transition>
+							<StartState Name="Normal" ID="{043C6BF0-6D25-4E4C-8BF5-A2A500640F3A}"/>
+							<EndState Name="Spooky" ID="{EFF6E8A0-5C74-49C0-AE64-D126EF78C79B}"/>
+							<Time>0.25</Time>
+							<IsShared>false</IsShared>
+						</Transition>
+						<Transition>
+							<StartState Name="Spooky" ID="{EFF6E8A0-5C74-49C0-AE64-D126EF78C79B}"/>
+							<EndState Name="Normal" ID="{043C6BF0-6D25-4E4C-8BF5-A2A500640F3A}"/>
+							<Time>0.25</Time>
+							<IsShared>false</IsShared>
+						</Transition>
+						<Transition>
+							<StartState Name="Spooky" ID="{EFF6E8A0-5C74-49C0-AE64-D126EF78C79B}"/>
+							<EndState Name="Bright" ID="{0DBEDD8E-4092-4248-95A1-3717D63D465A}"/>
+							<Time>0.25</Time>
+							<IsShared>false</IsShared>
+						</Transition>
+						<Transition>
+							<StartState Name="Bright" ID="{0DBEDD8E-4092-4248-95A1-3717D63D465A}"/>
+							<EndState Name="Normal" ID="{043C6BF0-6D25-4E4C-8BF5-A2A500640F3A}"/>
+							<Time>0.25</Time>
+							<IsShared>false</IsShared>
+						</Transition>
+						<Transition>
+							<StartState Name="Bright" ID="{0DBEDD8E-4092-4248-95A1-3717D63D465A}"/>
+							<EndState Name="Spooky" ID="{EFF6E8A0-5C74-49C0-AE64-D126EF78C79B}"/>
+							<Time>0.25</Time>
+							<IsShared>false</IsShared>
+						</Transition>
+					</TransitionList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>

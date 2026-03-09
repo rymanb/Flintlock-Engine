@@ -1,0 +1,14 @@
+{ "columns":3,
+ "image":"..\/Textures\/env_ss_walls2.png",
+ "imageheight":768,
+ "imagewidth":768,
+ "margin":0,
+ "name":"env_walls2",
+ "spacing":0,
+ "tilecount":9,
+ "tiledversion":"1.8.4",
+ "tileheight":256,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.8"
+}

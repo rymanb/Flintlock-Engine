@@ -1,0 +1,105 @@
+{
+    "active": 0,
+    "list": [
+        {
+            "name": "SickBackground",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 0.0,
+                    "PosY": 0.0,
+                    "ScaleX": 1920.0,
+                    "ScaleY": 1080.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 0,
+                    "Texture": "ui_SplashScreen",
+                    "Cols": 1,
+                    "Rows": 1
+                }
+            ]
+        },
+        {
+            "name": "StartButton",
+            "archetype": "StartButton",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 44.0,
+                    "PosY": -396.0,
+                    "ScaleX": 299.0,
+                    "ScaleY": 300.0,
+                    "Rotation": 0.0
+                }
+            ]
+        },
+        {
+            "name": "PlayerCursor",
+            "archetype": "Cursor",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": -944.5,
+                    "PosY": -360.03125,
+                    "ScaleX": 0.0,
+                    "ScaleY": 0.0,
+                    "Rotation": 0.0
+                }
+            ]
+        },
+        {
+            "name": "CloseButton",
+            "components": [
+                {
+                    "type": "Transform",
+                    "PosX": 711.0,
+                    "PosY": -396.0,
+                    "ScaleX": 300.0,
+                    "ScaleY": 300.0,
+                    "Rotation": 0.0
+                },
+                {
+                    "type": "Collider",
+                    "cRidgidBody": -1,
+                    "cType": 2,
+                    "Width": 190.0,
+                    "Height": 142.0,
+                    "OffsetX": 0.0,
+                    "OffsetY": 0.0
+                },
+                {
+                    "type": "Sprite",
+                    "Alpha": 1.0,
+                    "Frame Index": 1,
+                    "Texture": "prx_ui_MenuCloseButton",
+                    "Cols": 1,
+                    "Rows": 1
+                },
+                {
+                    "type": "Button",
+                    "OnHover": "Grow",
+                    "OnHold": "Shrink, TintGrey",
+                    "OnRelease": "StopGame"
+                }
+            ]
+        },
+        {
+            "name": "MainMenuMusic",
+            "components": [
+                {
+                    "type": "BehaviourBackgroundAudio",
+                    "Curr": -1,
+                    "Next": 0,
+                    "EventName": "PLAY_MAIN_MENU_BGM"
+                },
+                {
+                    "type": "Audio",
+                    "Name": "MainMenuMusic"
+                }
+            ]
+        }
+    ]
+}

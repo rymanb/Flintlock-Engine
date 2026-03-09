@@ -1,0 +1,6 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2674313649	Play_art			\Default Work Unit\Play_art	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	15425866	Wwise Test Music	C:\Users\epicm\OneDrive - DigiPen Institute of Technology\Desktop\Laughing Stock Git\laughingstock\Wwise project\FlintLockWise\FlintLockEngine\WwiseAudio\Cache\Windows\SFX\Wwise Test Music_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\Wwise Test Music		37412928
+

@@ -1,0 +1,20 @@
+{ "columns":4,
+ "image":"..\/Textures\/Prx_Petrolium Tank_Horizontal.png",
+ "imageheight":1536,
+ "imagewidth":1024,
+ "margin":0,
+ "name":"Prx_Petrolium Tank_Horizontal",
+ "properties":[
+        {
+         "name":"background",
+         "type":"bool",
+         "value":true
+        }],
+ "spacing":0,
+ "tilecount":24,
+ "tiledversion":"1.8.2",
+ "tileheight":256,
+ "tilewidth":256,
+ "type":"tileset",
+ "version":"1.8"
+}

@@ -1,0 +1,1 @@
+print("KILL ALL HUMANS!");

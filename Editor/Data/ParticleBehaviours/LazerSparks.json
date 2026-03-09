@@ -1,0 +1,95 @@
+{
+    "ParticleComponents": [
+        {
+            "type": "AlphaMod",
+            "initValue": 1.0,
+            "endValue": 0.0,
+            "rate": -1.0
+        },
+        {
+            "type": "TransformMod",
+            "FollowParent": true,
+            "Offset": [
+                0.0,
+                0.0
+            ],
+            "EmitterType": "Line",
+            "Point1": [
+                -100,
+                0
+            ],
+            "Point2": [
+                100,
+                0
+            ]
+        },
+        {
+            "type": "PhysicsMod",
+            "StartSpeed": 200.0,
+            "EndSpeed": 0.0,
+            "Acceleration": [
+                0,
+                -500
+            ],
+            "Angle": 220.0,
+            "AngleRange": 120.0,
+            "Explode": false,
+            "Implode": false
+        },
+        {
+            "type": "LifetimeMod",
+            "MaxLifetime": 1.0,
+            "MinLifetime": 0.20000000298023224,
+            "Randomize": true
+        },
+        {
+            "type": "RotationMod",
+            "RotateWithParentVelocity": false,
+            "RotateTowardsParent": true,
+            "InitRotation": 0.0,
+            "EndRotation": 0.0,
+            "RotationOffset": 0.0
+        },
+        {
+            "type": "ParticleSettings",
+            "EmitRate": 50,
+            "MaxParticles": 200,
+            "EmitLimit": 0,
+            "EmitCooldown": 0,
+            "ShaderName": "default",
+            "Burst": true,
+            "Texture": "LazerSparks"
+        },
+        {
+            "type": "AnimationMod",
+            "FrameCount": 4,
+            "RepeatNum": 0
+        },
+        {
+            "type": "SizeMod",
+            "InitSize": [
+                10,
+                25
+            ],
+            "EndSize": [
+                0,
+                0
+            ]
+        },
+        {
+            "type": "TintMod",
+            "InitTint": [
+                1.0,
+                0.0,
+                0.06949806213378906,
+                1.0
+            ],
+            "EndTint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ]
+        }
+    ]
+}

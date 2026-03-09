@@ -1,0 +1,284 @@
+{
+    "branchType": "Succeeder",
+    "Succeeder": {
+        "branchType": "EnemyIsAlive",
+        "EnemyIsAlive": {
+            "branchType": "SequenceBranch",
+            "SequenceBranch": [
+                {
+                    "branchType": "EnemyIsHurt",
+                    "EnemyIsHurt": {
+                        "branchType": "UpdateHitTimer",
+                        "UpdateHitTimer": []
+                    }
+                },
+                {
+                    "branchType": "EnemyIsAffected",
+                    "EnemyIsAffected": {
+                        "branchType": "UpdateEffectTimer",
+                        "UpdateEffectTimer": {
+                            "branchType": "ApplySlowEffect",
+                            "ApplySlowEffect": []
+                        }
+                    }
+                },
+                {
+                    "branchType": "Succeeder",
+                    "Succeeder": {
+                        "branchType": "SelectorBranch",
+                        "SelectorBranch": [
+                            {
+                                "branchType": "SeekCover",
+                                "SeekCover": {
+                                    "branchType": "SequenceBranch",
+                                    "SequenceBranch": [
+                                        {
+                                            "branchType": "FindValidCover",
+                                            "FindValidCover": []
+                                        },
+                                        {
+                                            "branchType": "CalculatePath",
+                                            "CalculatePath": []
+                                        },
+                                        {
+                                            "branchType": "SetPathVelocity",
+                                            "SetPathVelocity": []
+                                        },
+                                        {
+                                            "branchType": "UpdateVelocity",
+                                            "UpdateVelocity": []
+                                        },
+                                        {
+                                            "branchType": "MoveTowards",
+                                            "MoveTowards": []
+                                        },
+                                        {
+                                            "branchType": "SetDirection",
+                                            "SetDirection": []
+                                        },
+                                        {
+                                            "branchType": "DestinationReached",
+                                            "DestinationReached": 
+                                            {
+                                                "branchType": "UpdateCoverTimer",
+                                                "UpdateCoverTimer": 
+                                                {
+                                                    "branchType": "PlayerHidingInVision",
+                                                    "PlayerHidingInVision":
+                                                    {
+                                                        "branchType": "AttackPlayer",
+                                                        "AttackPlayer": 
+                                                        {
+                                                            "branchType": "SequenceBranch",
+                                                            "SequenceBranch": [
+                                                                {
+                                                                    "branchType": "Succeeder",
+                                                                    "Succeeder": {
+                                                                        "branchType": "UpdateAttackTimer",
+                                                                        "UpdateAttackTimer": {
+                                                                            "branchType": "SetEnemyShooting",
+                                                                            "SetEnemyShooting": []
+                                                                        }
+                                                                    }
+                                                                },
+                                                                {
+                                                                    "branchType": "UpdateAngle",
+                                                                    "UpdateAngle": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "branchType": "AreaSecure",
+                                "AreaSecure": {
+                                    "branchType": "SequenceBranch",
+                                    "SequenceBranch": [
+                                        {
+                                            "branchType": "SelectWaypoint",
+                                            "SelectWaypoint": []
+                                        },
+                                        {
+                                            "branchType": "CalculatePath",
+                                            "CalculatePath": []
+                                        },
+                                        {
+                                            "branchType": "SetPathVelocity",
+                                            "SetPathVelocity": []
+                                        },
+                                        {
+                                            "branchType": "UpdateVelocity",
+                                            "UpdateVelocity": []
+                                        },
+                                        {
+                                            "branchType": "MoveTowards",
+                                            "MoveTowards": []
+                                        },
+                                        {
+                                            "branchType": "SetDirection",
+                                            "SetDirection": []
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "branchType": "PlayerSpotted",
+                                "PlayerSpotted": {
+                                    "branchType": "FindPlayer",
+                                    "FindPlayer": [
+                                        {
+                                            "branchType": "PlayerInLineOfSight",
+                                            "PlayerInLineOfSight": {
+                                                "branchType": "SelectorBranch",
+                                                "SelectorBranch": [
+                                                    {
+                                                        "branchType": "SelectorBranch",
+                                                        "SelectorBranch": [
+                                                            {
+                                                                "branchType": "FlankPlayer",
+                                                                "FlankPlayer": {
+                                                                    "branchType": "SequenceBranch",
+                                                                    "SequenceBranch": [
+                                                                        {
+                                                                            "branchType": "CalculateFlankingPath",
+                                                                            "CalculateFlankingPath": []
+                                                                        },
+                                                                        {
+                                                                            "branchType": "CalculatePath",
+                                                                            "CalculatePath": []
+                                                                        },
+                                                                        {
+                                                                            "branchType": "SetPathVelocity",
+                                                                            "SetPathVelocity": []
+                                                                        },
+                                                                        {
+                                                                            "branchType": "UpdateVelocity",
+                                                                            "UpdateVelocity": []
+                                                                        },
+                                                                        {
+                                                                            "branchType": "MoveTowards",
+                                                                            "MoveTowards": []
+                                                                        },
+                                                                        {
+                                                                            "branchType": "SetDirection",
+                                                                            "SetDirection": []
+                                                                        },
+                                                                        {
+                                                                            "branchType": "DestinationReached",
+                                                                            "DestinationReached": {
+                                                                                "branchType": "UpdateSeekTimer",
+                                                                                "UpdateSeekTimer": []
+                                                                            }
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            },
+                                                            {
+                                                                "branchType": "ChasePlayer",
+                                                                "ChasePlayer": {
+                                                                    "branchType": "SequenceBranch",
+                                                                    "SequenceBranch": [
+                                                                        {
+                                                                            "branchType": "SetAngle",
+                                                                            "SetAngle": []
+                                                                        },
+                                                                        {
+                                                                            "branchType": "MoveTowards",
+                                                                            "MoveTowards": []
+                                                                        },
+                                                                        {
+                                                                            "branchType": "SetDirection",
+                                                                            "SetDirection": []
+                                                                        },
+                                                                        {
+                                                                            "branchType": "UpdateVelocity",
+                                                                            "UpdateVelocity": []
+                                                                        },
+                                                                        {
+                                                                            "branchType": "UpdateAngle",
+                                                                            "UpdateAngle": []
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "branchType": "AttackPlayer",
+                                                        "AttackPlayer": {
+                                                            "branchType": "SequenceBranch",
+                                                            "SequenceBranch": [
+                                                                {
+                                                                    "branchType": "Succeeder",
+                                                                    "Succeeder": {
+                                                                        "branchType": "UpdateAttackTimer",
+                                                                        "UpdateAttackTimer": {
+                                                                            "branchType": "SetEnemyShooting",
+                                                                            "SetEnemyShooting": []
+                                                                        }
+                                                                    }
+                                                                },
+                                                                {
+                                                                    "branchType": "UpdateAngle",
+                                                                    "UpdateAngle": []
+                                                                }
+                                                            ]
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        },
+                                        {
+                                            "branchType": "PlayerIsHidden",
+                                            "PlayerIsHidden": {
+                                                "branchType": "SequenceBranch",
+                                                "SequenceBranch": [
+                                                    {
+                                                        "branchType": "SearchDestination",
+                                                        "SearchDestination": []
+                                                    },
+                                                    {
+                                                        "branchType": "CalculatePath",
+                                                        "CalculatePath": []
+                                                    },
+                                                    {
+                                                        "branchType": "SetPathVelocity",
+                                                        "SetPathVelocity": []
+                                                    },
+                                                    {
+                                                        "branchType": "UpdateVelocity",
+                                                        "UpdateVelocity": []
+                                                    },
+                                                    {
+                                                        "branchType": "MoveTowards",
+                                                        "MoveTowards": []
+                                                    },
+                                                    {
+                                                        "branchType": "SetDirection",
+                                                        "SetDirection": []
+                                                    },
+                                                    {
+                                                        "branchType": "DestinationReached",
+                                                        "DestinationReached": {
+                                                            "branchType": "UpdateSeekTimer",
+                                                            "UpdateSeekTimer": []
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}
